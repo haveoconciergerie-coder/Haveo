@@ -1597,22 +1597,33 @@
       color: var(--text-muted);
       line-height: 1.6;
     }
+    .audit-success-header {
+      margin-bottom: 28px;
+    }
     @media (min-width: 769px) {
       .audit-card.has-result {
         max-width: 100%;
       }
-      .audit-result-grid {
+      .audit-reassurance-row {
         display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 40px;
-        align-items: start;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 24px;
+        text-align: left;
       }
+      .audit-reassurance-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+        padding: 20px;
+        border-bottom: none;
+        background: var(--surface);
+        border-radius: var(--radius);
+      }
+      .audit-reassurance-item:last-child { border-bottom: none; }
     }
     @media (max-width: 768px) {
-      .audit-result-right { display: none !important; }
-    }
-    .audit-result-right {
-      text-align: left;
+      .audit-reassurance-row { display: none !important; }
     }
     .audit-reassurance-item {
       display: flex;
@@ -2151,7 +2162,7 @@
   </section>
 
   <!-- ============================================
-       SIMULATEUR DE REVENUS (5 étapes)
+       SIMULATEUR DE REVENUS
        ============================================ -->
   <section class="sim-section" id="simulateur">
     <div class="container">
@@ -2166,16 +2177,34 @@
           <div class="sim-progress-bar" data-step="3"></div>
           <div class="sim-progress-bar" data-step="4"></div>
           <div class="sim-progress-bar" data-step="5"></div>
-          <div class="sim-progress-bar" data-step="6"></div>
         </div>
 
         <form id="simForm" novalidate>
           <div class="hp-field" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
-          <!-- Étape 1 : Statut du bien -->
+          <!-- Étape 1 : Localisation, type et statut -->
           <div class="sim-step active" data-step="1">
-            <h3>Statut de votre bien</h3>
+            <h3>Votre logement</h3>
             <div class="form-group">
-              <label>Quel est le statut de ce logement ?</label>
+              <label for="sim-city">Commune / quartier</label>
+              <select id="sim-city" required>
+                <option value="">Sélectionnez une ville</option>
+              </select>
+              <div class="form-error" id="err-city">Veuillez sélectionner une ville.</div>
+            </div>
+            <div class="form-group">
+              <label for="sim-type">Type de bien</label>
+              <select id="sim-type" required>
+                <option value="">Sélectionnez un type</option>
+                <option value="studio">Studio</option>
+                <option value="appartement">Appartement</option>
+                <option value="maison">Maison</option>
+                <option value="duplex">Duplex</option>
+                <option value="loft">Loft</option>
+              </select>
+              <div class="form-error" id="err-type">Veuillez sélectionner un type de bien.</div>
+            </div>
+            <div class="form-group">
+              <label>Statut du bien</label>
               <div class="status-cards">
                 <div class="status-card">
                   <input type="radio" name="property_status" id="status-principale" value="residence_principale">
@@ -2198,36 +2227,8 @@
             </div>
           </div>
 
-          <!-- Étape 2 : Localisation et type -->
+          <!-- Étape 2 : Caractéristiques -->
           <div class="sim-step" data-step="2">
-            <h3>Votre logement</h3>
-            <div class="form-group">
-              <label for="sim-city">Commune / quartier</label>
-              <select id="sim-city" required>
-                <option value="">Sélectionnez une ville</option>
-              </select>
-              <div class="form-error" id="err-city">Veuillez sélectionner une ville.</div>
-            </div>
-            <div class="form-group">
-              <label for="sim-type">Type de bien</label>
-              <select id="sim-type" required>
-                <option value="">Sélectionnez un type</option>
-                <option value="studio">Studio</option>
-                <option value="appartement">Appartement</option>
-                <option value="maison">Maison</option>
-                <option value="duplex">Duplex</option>
-                <option value="loft">Loft</option>
-              </select>
-              <div class="form-error" id="err-type">Veuillez sélectionner un type de bien.</div>
-            </div>
-            <div class="sim-nav">
-              <button type="button" class="btn btn-prev sim-prev">Retour</button>
-              <button type="button" class="btn btn-coral sim-next">Suivant</button>
-            </div>
-          </div>
-
-          <!-- Étape 3 : Caractéristiques -->
-          <div class="sim-step" data-step="3">
             <h3>Caractéristiques</h3>
             <div class="form-row">
               <div class="form-group">
@@ -2255,8 +2256,8 @@
             </div>
           </div>
 
-          <!-- Étape 4 : Extérieur -->
-          <div class="sim-step" data-step="4">
+          <!-- Étape 3 : Extérieur -->
+          <div class="sim-step" data-step="3">
             <h3>Espaces extérieurs</h3>
             <div class="form-group">
               <label>Votre logement dispose de :</label>
@@ -2285,8 +2286,8 @@
             </div>
           </div>
 
-          <!-- Étape 5 : Équipements et standing -->
-          <div class="sim-step" data-step="5">
+          <!-- Étape 4 : Équipements et standing -->
+          <div class="sim-step" data-step="4">
             <h3>Équipements et standing</h3>
             <div class="form-group">
               <label>Niveau de décoration</label>
@@ -2353,8 +2354,8 @@
             </div>
           </div>
 
-          <!-- Étape 6 : Coordonnées -->
-          <div class="sim-step" data-step="6">
+          <!-- Étape 5 : Coordonnées -->
+          <div class="sim-step" data-step="5">
             <h3>Vos coordonnées</h3>
             <div class="form-row">
               <div class="form-group">
@@ -2744,16 +2745,15 @@
         </form>
 
         <div class="audit-success" id="auditSuccess">
-          <div class="audit-result-grid">
-            <div class="audit-result-left">
-              <svg width="56" height="56" viewBox="0 0 56 56" fill="none" style="margin:0 auto 12px;">
-                <circle cx="28" cy="28" r="28" fill="#F6F8F7"/>
-                <path d="M17 28l6 6 16-16" stroke="#0F4C4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-              <h3>Merci !</h3>
-              <p>Un expert Haveo vous contacte sous 24 h pour analyser le potentiel de votre logement.</p>
-            </div>
-            <div class="audit-result-right" id="auditResultRight">
+          <div class="audit-success-header">
+            <svg width="56" height="56" viewBox="0 0 56 56" fill="none" style="margin:0 auto 12px;">
+              <circle cx="28" cy="28" r="28" fill="#F6F8F7"/>
+              <path d="M17 28l6 6 16-16" stroke="#0F4C4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3>Merci !</h3>
+            <p>Un expert Haveo vous contacte sous 24 h pour analyser le potentiel de votre logement.</p>
+          </div>
+          <div class="audit-reassurance-row" id="auditResultRight">
               <div class="audit-reassurance-item">
                 <div class="audit-reassurance-icon">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#0F4C4C" stroke-width="1.5"/><path d="M12 7v5l3 3" stroke="#0F4C4C" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -3646,12 +3646,12 @@
     }
 
     /* ============================================
-       SIMULATEUR MULTI-ÉTAPES (6 étapes)
+       SIMULATEUR MULTI-ÉTAPES (5 étapes)
        ============================================ */
     function initSimulator() {
       const form = document.getElementById('simForm');
       let currentStep = 1;
-      const totalSteps = 6;
+      const totalSteps = 5;
 
       function showStep(n) {
         currentStep = n;
@@ -3669,29 +3669,24 @@
       function validateStep(n) {
         let valid = true;
         if (n === 1) {
-          const status = document.querySelector('input[name="property_status"]:checked');
-          if (!status) {
-            document.getElementById('err-status').style.display = 'block'; valid = false;
-          } else {
-            document.getElementById('err-status').style.display = 'none';
-          }
-        }
-        if (n === 2) {
           const city = document.getElementById('sim-city');
           const type = document.getElementById('sim-type');
+          const status = document.querySelector('input[name="property_status"]:checked');
           if (!city.value) { document.getElementById('err-city').style.display = 'block'; valid = false; }
           else document.getElementById('err-city').style.display = 'none';
           if (!type.value) { document.getElementById('err-type').style.display = 'block'; valid = false; }
           else document.getElementById('err-type').style.display = 'none';
+          if (!status) { document.getElementById('err-status').style.display = 'block'; valid = false; }
+          else document.getElementById('err-status').style.display = 'none';
         }
-        if (n === 3) {
+        if (n === 2) {
           ['sim-surface', 'sim-guests', 'sim-bedrooms', 'sim-bathrooms'].forEach(id => {
             const el = document.getElementById(id);
             if (!el.value || parseInt(el.value) < parseInt(el.min)) { el.style.borderColor = 'var(--coral)'; valid = false; }
             else el.style.borderColor = '';
           });
         }
-        if (n === 6) {
+        if (n === 5) {
           const email = document.getElementById('sim-email');
           const consent = document.getElementById('sim-consent');
           const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -3721,7 +3716,7 @@
 
       form.addEventListener('submit', (e) => {
         e.preventDefault();
-        if (!validateStep(6)) return;
+        if (!validateStep(5)) return;
 
         const data = collectFormData();
         const revenue = calculateRevenue(data);
