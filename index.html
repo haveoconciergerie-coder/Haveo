@@ -839,47 +839,6 @@
     .sim-result .btn { margin-top: 24px; }
 
     /* Status cards (step 1 - type de bien) */
-    .status-cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin-top: 8px;
-    }
-    @media (max-width: 520px) {
-      .status-cards { grid-template-columns: 1fr; }
-    }
-    .status-card { position: relative; }
-    .status-card input {
-      position: absolute;
-      opacity: 0;
-      width: 0;
-      height: 0;
-    }
-    .status-card label {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px 12px;
-      border: 2px solid var(--border);
-      border-radius: var(--radius);
-      text-align: center;
-      cursor: pointer;
-      transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
-      font-weight: 600;
-      font-size: 0.9rem;
-      color: var(--text-muted);
-    }
-    .status-card input:checked + label {
-      border-color: var(--green);
-      background: var(--surface);
-      color: var(--text);
-      box-shadow: 0 4px 12px rgba(15, 76, 76, 0.08);
-    }
-    .status-card input:focus-visible + label {
-      outline: 2px solid var(--coral);
-      outline-offset: 2px;
-    }
-
     /* Desktop two-column result layout */
     @media (min-width: 769px) {
       .sim-card.has-result {
@@ -1565,13 +1524,9 @@
     }
     .audit-section h2 {
       color: var(--white);
-      font-size: clamp(1.6rem, 3.5vw, 2.2rem);
-      max-width: 700px;
-      text-wrap: balance;
     }
     .audit-section .section-intro {
       color: rgba(255,255,255,0.85);
-      max-width: 600px;
       margin-top: 12px;
     }
     .audit-card {
@@ -1591,39 +1546,28 @@
       padding: 20px 0;
     }
     .audit-success.active { display: block; }
-    .audit-success h3 { font-size: 1.2rem; margin-bottom: 8px; }
+    .audit-success h3 { font-size: 1.3rem; margin-bottom: 8px; }
     .audit-success p {
       font-size: 0.95rem;
       color: var(--text-muted);
       line-height: 1.6;
     }
-    .audit-success-header {
-      margin-bottom: 28px;
-    }
     @media (min-width: 769px) {
       .audit-card.has-result {
         max-width: 100%;
       }
-      .audit-reassurance-row {
+      .audit-result-grid {
         display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-        gap: 24px;
-        text-align: left;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: start;
       }
-      .audit-reassurance-item {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 10px;
-        padding: 20px;
-        border-bottom: none;
-        background: var(--surface);
-        border-radius: var(--radius);
-      }
-      .audit-reassurance-item:last-child { border-bottom: none; }
     }
     @media (max-width: 768px) {
-      .audit-reassurance-row { display: none !important; }
+      .audit-result-right { display: none !important; }
+    }
+    .audit-result-right {
+      text-align: left;
     }
     .audit-reassurance-item {
       display: flex;
@@ -2204,21 +2148,14 @@
               <div class="form-error" id="err-type">Veuillez sélectionner un type de bien.</div>
             </div>
             <div class="form-group">
-              <label>Statut du bien</label>
-              <div class="status-cards">
-                <div class="status-card">
-                  <input type="radio" name="property_status" id="status-principale" value="residence_principale">
-                  <label for="status-principale">Résidence principale</label>
-                </div>
-                <div class="status-card">
-                  <input type="radio" name="property_status" id="status-secondaire" value="residence_secondaire">
-                  <label for="status-secondaire">Résidence secondaire</label>
-                </div>
-                <div class="status-card">
-                  <input type="radio" name="property_status" id="status-tourisme" value="meuble_tourisme">
-                  <label for="status-tourisme">Meublé de tourisme</label>
-                </div>
-              </div>
+              <label for="sim-status">Statut du bien</label>
+              <select id="sim-status" required>
+                <option value="">Sélectionner un statut</option>
+                <option value="residence_principale">Résidence principale</option>
+                <option value="residence_secondaire">Résidence secondaire</option>
+                <option value="bien_investissement">Bien d'investissement</option>
+                <option value="meuble_tourisme">Meublé de tourisme</option>
+              </select>
               <div class="form-error" id="err-status">Veuillez sélectionner le statut de votre bien.</div>
             </div>
             <div class="sim-nav">
@@ -2745,15 +2682,16 @@
         </form>
 
         <div class="audit-success" id="auditSuccess">
-          <div class="audit-success-header">
-            <svg width="56" height="56" viewBox="0 0 56 56" fill="none" style="margin:0 auto 12px;">
-              <circle cx="28" cy="28" r="28" fill="#F6F8F7"/>
-              <path d="M17 28l6 6 16-16" stroke="#0F4C4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <h3>Merci !</h3>
-            <p>Un expert Haveo vous contacte sous 24 h pour analyser le potentiel de votre logement.</p>
-          </div>
-          <div class="audit-reassurance-row" id="auditResultRight">
+          <div class="audit-result-grid">
+            <div class="audit-result-left">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none" style="margin:0 auto 12px;">
+                <circle cx="28" cy="28" r="28" fill="#F6F8F7"/>
+                <path d="M17 28l6 6 16-16" stroke="#0F4C4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <h3>Merci !</h3>
+              <p>Un expert Haveo vous contacte sous 24 h pour analyser le potentiel de votre logement.</p>
+            </div>
+            <div class="audit-result-right" id="auditResultRight">
               <div class="audit-reassurance-item">
                 <div class="audit-reassurance-icon">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#0F4C4C" stroke-width="1.5"/><path d="M12 7v5l3 3" stroke="#0F4C4C" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -2782,6 +2720,7 @@
                 </div>
               </div>
             </div>
+          </div>
           </div>
         </div>
       </div>
@@ -3671,12 +3610,12 @@
         if (n === 1) {
           const city = document.getElementById('sim-city');
           const type = document.getElementById('sim-type');
-          const status = document.querySelector('input[name="property_status"]:checked');
+          const status = document.getElementById('sim-status');
           if (!city.value) { document.getElementById('err-city').style.display = 'block'; valid = false; }
           else document.getElementById('err-city').style.display = 'none';
           if (!type.value) { document.getElementById('err-type').style.display = 'block'; valid = false; }
           else document.getElementById('err-type').style.display = 'none';
-          if (!status) { document.getElementById('err-status').style.display = 'block'; valid = false; }
+          if (!status.value) { document.getElementById('err-status').style.display = 'block'; valid = false; }
           else document.getElementById('err-status').style.display = 'none';
         }
         if (n === 2) {
@@ -3747,7 +3686,7 @@
     function collectFormData() {
       const equipmentIds = ['eq-parking', 'eq-clim', 'eq-jacuzzi', 'eq-piscine', 'eq-cheminee', 'eq-vue', 'eq-transports'];
       return {
-        property_status: document.querySelector('input[name="property_status"]:checked')?.value || '',
+        property_status: document.getElementById('sim-status').value,
         city: document.getElementById('sim-city').value,
         type: document.getElementById('sim-type').value,
         surface: parseInt(document.getElementById('sim-surface').value) || 30,
