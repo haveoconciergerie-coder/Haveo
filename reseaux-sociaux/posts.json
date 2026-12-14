@@ -653,22 +653,22 @@
           {
             "phrase": "Les voyageurs Airbnb font la fête dans les logements.",
             "verdict": "faux",
-            "explication": "Airbnb interdit les fêtes, et les règles de votre logement sont affichées avant chaque réservation."
+            "explication": "Airbnb interdit les fêtes. Et on peut aller plus loin avec un capteur de bruit, sans micro ni caméra : si le volume monte, on est prévenus et on intervient."
           },
           {
             "phrase": "La courte durée rapporte toujours plus que la location classique.",
             "verdict": "depend",
-            "explication": "Le quartier, la saison et le type de logement changent tout. C'est pour ça qu'on commence par une estimation."
+            "explication": "Le quartier, la saison et le type de logement changent tout. C'est pour ça qu'on commence par une estimation de vos revenus, puis une étude de marché de votre logement."
           },
           {
-            "phrase": "On peut louer sa résidence principale en courte durée toute l'année.",
+            "phrase": "On ne peut pas louer sa résidence principale en courte durée.",
             "verdict": "faux",
-            "explication": "Une résidence principale ne se loue en courte durée qu'un nombre de jours limité par an, fixé par la loi et par votre commune."
+            "explication": "Vous pouvez la louer jusqu'à 120 jours par an, et certaines villes, comme Paris, ont baissé la limite à 90 jours. On vérifie avec vous les règles de votre commune."
           },
           {
-            "phrase": "Louer en courte durée, il faut être disponible tout le temps.",
+            "phrase": "Pour louer en courte durée, il faut être disponible tout le temps.",
             "verdict": "vrai",
-            "explication": "Arrivées, ménage, messages des voyageurs : c'est un vrai travail. Sauf si quelqu'un s'en occupe pour vous."
+            "explication": "Arrivées, ménage, messages des voyageurs : c'est un vrai travail. Sauf si on s'en occupe pour vous."
           }
         ],
         "fin": {
@@ -693,7 +693,7 @@
         "proprietaire",
         "conciergerieairbnb"
       ],
-      "alt": "Carrousel vert Haveo, Mythe ou réalité ? Cinq idées reçues sur la location courte durée : il faut un appartement de luxe (faux), les voyageurs font la fête (faux), ça rapporte toujours plus (ça dépend), on peut louer sa résidence principale toute l'année (faux), il faut être disponible tout le temps (vrai, sauf si quelqu'un s'en occupe pour vous).",
+      "alt": "Carrousel vert Haveo, Mythe ou réalité ? Cinq idées reçues sur la location courte durée : appartement de luxe obligatoire (faux), voyageurs qui font la fête (faux), ça rapporte toujours plus (ça dépend), résidence principale impossible à louer (faux, jusqu'à 120 jours par an, 90 à Paris), disponible tout le temps (vrai, sauf si on s'en occupe pour vous).",
       "contrat": ""
     },
     {
