@@ -646,9 +646,9 @@
         "texte": "5 idées reçues des propriétaires, vraies ou fausses.",
         "mythes": [
           {
-            "phrase": "Il faut un appartement de luxe pour louer en courte durée.",
+            "phrase": "La location courte durée ne marche que dans les quartiers touristiques.",
             "verdict": "faux",
-            "explication": "Un studio bien placé, propre et bien présenté trouve aussi ses voyageurs. L'emplacement, les photos et l'accueil comptent plus que le standing."
+            "explication": "Les voyageurs viennent aussi pour le travail, un salon, la famille ou un week-end au calme. Un logement proche d'une gare ou d'un RER trouve lui aussi ses voyageurs. On regarde avec vous le potentiel de votre quartier."
           },
           {
             "phrase": "Les voyageurs Airbnb font la fête dans les logements.",
@@ -693,7 +693,7 @@
         "proprietaire",
         "conciergerieairbnb"
       ],
-      "alt": "Carrousel vert Haveo, Mythe ou réalité ? Cinq idées reçues sur la location courte durée : appartement de luxe obligatoire (faux), voyageurs qui font la fête (faux), ça rapporte toujours plus (ça dépend), résidence principale impossible à louer (faux, jusqu'à 120 jours par an, 90 à Paris), disponible tout le temps (vrai, sauf si on s'en occupe pour vous).",
+      "alt": "Carrousel vert Haveo, Mythe ou réalité ? Cinq idées reçues sur la location courte durée : ça ne marche que dans les quartiers touristiques (faux), voyageurs qui font la fête (faux), ça rapporte toujours plus (ça dépend), résidence principale impossible à louer (faux, jusqu'à 120 jours par an, 90 à Paris), disponible tout le temps (vrai, sauf si on s'en occupe pour vous).",
       "contrat": ""
     },
     {
