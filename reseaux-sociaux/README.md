@@ -71,7 +71,7 @@ Le plus simple, dans Claude Code :
 
 | Champ | Rôle |
 |---|---|
-| `modele` | `presentation`, `grille`, `etapes`, `checklist`, `offre`, `liste`, `methode`, `estimation`, `zone`, `logement` |
+| `modele` | `presentation`, `grille`, `etapes`, `checklist`, `offre`, `liste`, `methode`, `estimation`, `zone`, `logement`, `mythes` (carrousel « Mythe ou réalité ? »), `coulisses` (carrousel étape par étape) |
 | `jour` | Nombre de jours après `reglages.lancement` (la date est calculée) |
 | `contenu.titre` | `\n` = retour à la ligne, `**…**` = partie en couleur, le point final devient le point du logo |
 | `legende` | Une ligne par élément, `""` pour une ligne vide. La 1re ligne est l'accroche : moins de 125 caractères, c'est tout ce qu'on voit avant « … plus » |

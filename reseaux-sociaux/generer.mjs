@@ -274,6 +274,39 @@ ${c.photos?.length ? `<p class="swipe">Faites défiler ${ic('arrow', 24)}</p>` :
     if (slides.length > 20) err(`Post ${p.numero} (${p.id}) : ${slides.length} images, Instagram en accepte 20 par carrousel`);
     return { slides };
   },
+
+  // Carrousel « Mythe ou réalité ? » : couverture, une idée reçue par image (verdict bien visible), image de fin
+  mythes: (c, t) => {
+    const n = c.mythes.length;
+    const VERDICT = { faux: 'Faux', vrai: 'Vrai', depend: 'Ça dépend' };
+    const slides = [{ wm: true, cls: 'couv', html: `
+${c.badge ? `<p class="pill">${texte(c.badge)}</p>` : ''}
+<h1>${titre(c.titre)}</h1>
+${c.texte ? `<p class="lead">${texte(c.texte)}</p>` : ''}
+<p class="swipe">Faites défiler ${ic('arrow', 28)}</p>` }];
+    c.mythes.forEach((m, k) => slides.push({ cls: 'mythe', html: `
+<p class="label">Idée reçue · ${k + 1}/${n}</p>
+<p class="citation">« ${texte(m.phrase)} »</p>
+<span class="verdict ${m.verdict}">${VERDICT[m.verdict] || texte(m.verdict)}</span>
+<p class="explication">${texte(m.explication)}</p>` }));
+    if (c.fin) slides.push(imageFin(c.fin, t));
+    return { slides };
+  },
+
+  // Carrousel « coulisses » : grande couverture, une étape par image (gros repère, titre, une phrase), image de fin
+  coulisses: (c, t) => {
+    const slides = [{ wm: true, cls: 'couv', html: `
+${c.badge ? `<p class="pill">${texte(c.badge)}</p>` : ''}
+<h1 class="geant">${titre(c.titre)}</h1>
+${c.texte ? `<p class="lead">${texte(c.texte)}</p>` : ''}
+<p class="swipe">Faites défiler ${ic('arrow', 28)}</p>` }];
+    for (const e of c.etapes) slides.push({ cls: 'etape-g', html: `
+<div class="eg-top"><span class="repere">${texte(e.repere)}</span>${e.icone ? `<span class="tile">${ic(e.icone, 52)}</span>` : ''}</div>
+<h1>${titre(e.titre)}</h1>
+<p class="lead">${texte(e.texte)}</p>` });
+    if (c.fin) slides.push(imageFin(c.fin, t));
+    return { slides };
+  },
 };
 
 // Image de fin d'un carrousel : un seul appel à l'action
@@ -431,6 +464,22 @@ i.basse{background:${C.vert}} i.moyenne{background:${C.or}} i.forte{background:$
 .post.centre .inner{justify-content:center}
 .fin-cta{margin-top:16px}
 .detail-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:56px}
+.post.couv .inner,.post.mythe .inner,.post.etape-g .inner{justify-content:center}
+.post.couv h1{font-size:150px;line-height:.95;letter-spacing:-.05em;margin-bottom:40px}
+.post.couv h1.geant{font-size:190px}
+.post.couv .lead{font-size:44px;line-height:1.3;max-width:none;margin-bottom:56px;font-weight:500}
+.post.couv .swipe{margin:0;font-size:30px}
+.post.mythe .label{font-size:32px;margin-bottom:36px}
+.citation{font-size:68px;line-height:1.12;font-weight:600;letter-spacing:-.03em;margin-bottom:56px;color:var(--ink)}
+.verdict{align-self:flex-start;display:inline-block;font-size:92px;font-weight:700;letter-spacing:-.03em;line-height:1;padding:18px 44px 24px;border-radius:28px;transform:rotate(-4deg);margin-bottom:56px}
+.verdict.faux{background:${C.corail};color:${C.papier}} .verdict.vrai{background:${C.creme};color:${C.vert}} .verdict.depend{background:${C.or};color:${C.vert}}
+.coral .verdict.faux{background:${C.encre}}
+.explication{font-size:38px;line-height:1.4;color:var(--muted)}
+.eg-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px}
+.repere{font-size:120px;font-weight:600;letter-spacing:-.05em;line-height:1;color:var(--hl);font-variant-numeric:tabular-nums}
+.eg-top .tile{width:112px;height:112px;border-radius:28px;background:${C.papier}}
+.post.etape-g h1{font-size:104px;margin-bottom:40px}
+.post.etape-g .lead{font-size:40px;line-height:1.4;max-width:none}
 .detail-top .tile{width:112px;height:112px;border-radius:28px}
 .sand .detail-top .tile{background:${C.papier}}
 .compteur{font-size:30px;font-weight:600;color:var(--label);font-variant-numeric:tabular-nums}

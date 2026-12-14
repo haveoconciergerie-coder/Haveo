@@ -637,107 +637,129 @@
       "contrat": "art. 8.2, 8.3, 9, 10, art. 3 (audit)"
     },
     {
-      "id": "vos-regles",
-      "modele": "liste",
+      "id": "mythes",
+      "modele": "mythes",
       "jour": 7,
       "contenu": {
-        "label": "Transparence",
-        "titre": "Votre logement,\n**vos règles.**",
-        "cartes": [
+        "badge": "Location courte durée",
+        "titre": "Mythe ou\n**réalité ?**",
+        "texte": "5 idées reçues des propriétaires, vraies ou fausses.",
+        "mythes": [
           {
-            "icone": "user",
-            "titre": "Vos comptes",
-            "texte": "L'annonce reste sur votre compte Airbnb ou Booking. Haveo y intervient en co-hôte."
+            "phrase": "Il faut un appartement de luxe pour louer en courte durée.",
+            "verdict": "faux",
+            "explication": "Un studio bien placé, propre et bien présenté trouve aussi ses voyageurs. L'emplacement, les photos et l'accueil comptent plus que le standing."
           },
           {
-            "icone": "euro",
-            "titre": "Vos revenus",
-            "texte": "Ils vous sont versés directement. Haveo n'encaisse jamais l'argent de vos séjours."
+            "phrase": "Les voyageurs Airbnb font la fête dans les logements.",
+            "verdict": "faux",
+            "explication": "Airbnb interdit les fêtes, et les règles de votre logement sont affichées avant chaque réservation."
           },
           {
-            "icone": "sliders",
-            "titre": "Vos prix",
-            "texte": "Vous fixez la grille de prix. Nos ajustements restent dans ces limites."
+            "phrase": "La courte durée rapporte toujours plus que la location classique.",
+            "verdict": "depend",
+            "explication": "Le quartier, la saison et le type de logement changent tout. C'est pour ça qu'on commence par une estimation."
           },
           {
-            "icone": "calendar",
-            "titre": "Votre calendrier",
-            "texte": "Besoin du logement ? Prévenez-nous 7 jours avant, on bloque les dates."
+            "phrase": "On peut louer sa résidence principale en courte durée toute l'année.",
+            "verdict": "faux",
+            "explication": "Une résidence principale ne se loue en courte durée qu'un nombre de jours limité par an, fixé par la loi et par votre commune."
+          },
+          {
+            "phrase": "Louer en courte durée, il faut être disponible tout le temps.",
+            "verdict": "vrai",
+            "explication": "Arrivées, ménage, messages des voyageurs : c'est un vrai travail. Sauf si quelqu'un s'en occupe pour vous."
           }
         ],
-        "apres": "Chaque mois, une facture détaillée, séjour par séjour."
+        "fin": {
+          "label": "À vous",
+          "titre": "Une autre idée reçue\n**en tête ?**",
+          "texte": "Posez-la en commentaire, on y répondra dans un prochain post.",
+          "bouton": "Commenter",
+          "fleche": false
+        }
       },
       "legende": [
-        "Et si vous avez besoin de votre logement un week-end ? Prévenez-nous 7 jours avant, on bloque les dates.",
+        "Vous louez déjà, ou vous y pensez ? Voici 5 idées reçues qu'on entend souvent sur la location courte durée.",
         "",
-        "Beaucoup de propriétaires hésitent à confier leur location parce qu'ils ont peur de ne plus se sentir chez eux. Chez Haveo, c'est vous qui décidez. L'annonce est sur votre compte Airbnb ou Booking, où nous intervenons en co-hôte. Vos revenus vous sont versés directement, nous n'encaissons jamais l'argent de vos séjours. Et les prix suivent la grille que vous avez fixée.",
+        "Certaines sont fausses, une est vraie, et une dépend vraiment de votre logement. Faites défiler pour voir lesquelles.",
         "",
-        "Chaque mois, une facture détaillée vous montre ce qui s'est passé, séjour par séjour.",
-        "",
-        "→ Une question sur ce qui reste entre vos mains ? Posez-la en commentaire ou en message privé."
+        "Laquelle vous pensiez vraie ? Dites-le-nous en commentaire, et posez-nous les questions qui vous trottent dans la tête : on y répondra dans un prochain post."
       ],
       "hashtags": [
+        "locationcourteduree",
         "conciergerieparis",
-        "conciergerieairbnb",
-        "proprietaire",
         "airbnbparis",
-        "locationcourteduree"
+        "proprietaire",
+        "conciergerieairbnb"
       ],
-      "alt": "Visuel vert Haveo. Titre : Votre logement, vos règles. Vos comptes restent les vôtres, vos revenus vous sont versés directement, vous fixez la grille de prix, et vous bloquez vos dates avec 7 jours de préavis.",
-      "contrat": "art. 3 (dernier §), art. 4.1 à 4.3, art. 7, art. 11, art. 16"
+      "alt": "Carrousel vert Haveo, Mythe ou réalité ? Cinq idées reçues sur la location courte durée : il faut un appartement de luxe (faux), les voyageurs font la fête (faux), ça rapporte toujours plus (ça dépend), on peut louer sa résidence principale toute l'année (faux), il faut être disponible tout le temps (vrai, sauf si quelqu'un s'en occupe pour vous).",
+      "contrat": ""
     },
     {
-      "id": "demarrer",
-      "modele": "methode",
+      "id": "entre-deux-voyageurs",
+      "modele": "coulisses",
       "jour": 9,
       "contenu": {
-        "label": "Notre méthode",
-        "titre": "**Démarrer avec Haveo,**\nen 4 étapes.",
+        "badge": "Les coulisses",
+        "titre": "11 h → 16 h.",
+        "texte": "Ce qui se passe entre deux voyageurs.",
         "etapes": [
           {
-            "icone": "message",
-            "titre": "Premier échange",
-            "texte": "Sur WhatsApp ou par téléphone : votre logement et vos attentes."
+            "repere": "11 h",
+            "icone": "key",
+            "titre": "Le voyageur\n**part.**",
+            "texte": "Il laisse les clés dans la boîte. On fait le tour du logement pour vérifier son état."
           },
           {
-            "icone": "search",
-            "titre": "Visite et audit",
-            "texte": "Offerts, sur rendez-vous : potentiel de location et premières recommandations."
-          },
-          {
-            "icone": "filetext",
-            "titre": "Contrat et mise en valeur",
-            "texte": "Un contrat clair, puis photos, annonce et livret d'accueil, validés par vous."
-          },
-          {
+            "repere": "01",
             "icone": "house",
-            "titre": "Premiers voyageurs",
-            "texte": "Accueil, ménage et suivi. Une facture claire chaque mois."
+            "titre": "Le ménage,\n**pièce par pièce.**",
+            "texte": "Salle de bain, cuisine, sols, poubelles. Rien n'est laissé de côté."
+          },
+          {
+            "repere": "02",
+            "icone": "bed",
+            "titre": "Le linge\n**changé.**",
+            "texte": "Draps et serviettes propres, lit refait comme dans une chambre d'hôtel."
+          },
+          {
+            "repere": "03",
+            "icone": "filecheck",
+            "titre": "Le dernier\n**contrôle.**",
+            "texte": "Plus de 10 points vérifiés, produits d'accueil en place, Wi-Fi testé."
+          },
+          {
+            "repere": "16 h",
+            "icone": "check",
+            "titre": "Le logement\n**est prêt.**",
+            "texte": "Le voyageur suivant a reçu ses codes. Il n'a plus qu'à pousser la porte."
           }
         ],
-        "bouton": "Nous écrire",
-        "note": "Sur WhatsApp, en un clic"
+        "fin": {
+          "label": "Propriétaires",
+          "titre": "Vous faites encore\n**tout ça vous-même ?**",
+          "texte": "On peut s'en occuper pour vous, à Paris et dans toute l'Île-de-France.",
+          "bouton": "Nous écrire",
+          "note": "En message privé ou sur WhatsApp"
+        }
       },
       "legende": [
-        "Vous hésitez à vous lancer ? Voici ce qui se passe entre votre premier message et vos premiers voyageurs.",
+        "11 h, le voyageur part. 16 h, le suivant arrive. Entre les deux, cinq heures pour que tout soit parfait.",
         "",
-        "Tout commence par un échange, sur WhatsApp ou par téléphone. Vous nous parlez de votre logement et de ce que vous attendez, et ça ne vous engage à rien.",
+        "Faites défiler pour voir ce qui se passe pendant ce temps : le ménage pièce par pièce, le linge changé, le lit refait, puis un dernier contrôle avant que le voyageur suivant ne pousse la porte.",
         "",
-        "Si on sent que ça peut coller, on vient le visiter sur rendez-vous, et on vous remet un audit avec son potentiel de location et nos premières recommandations. C'est offert.",
-        "",
-        "Ensuite seulement vient le contrat, résiliable à tout moment. Puis les photos, l'annonce et le livret d'accueil, que vous validez avant toute publication. Il reste alors à accueillir vos premiers voyageurs, et à vous envoyer chaque mois une facture claire.",
-        "",
-        "→ Écrivez-nous en message privé, ou sur WhatsApp : {lien}."
+        "→ Vous préférez ne plus vous en occuper ? Écrivez-nous en message privé ou sur WhatsApp : {lien}."
       ],
       "hashtags": [
+        "menageairbnb",
         "conciergerieparis",
-        "conciergerieairbnb",
+        "airbnbparis",
         "locationcourteduree",
-        "locationsaisonniere",
         "proprietaire"
       ],
-      "alt": "Visuel corail Haveo. Titre : Démarrer avec Haveo, en 4 étapes. 01 premier échange, 02 visite et audit offerts sur rendez-vous, 03 contrat et mise en valeur, 04 premiers voyageurs. Bouton : nous écrire.",
-      "contrat": "art. 3, art. 8.3, art. 11"
+      "alt": "Carrousel corail Haveo, 11 h à 16 h, ce qui se passe entre deux voyageurs : départ du voyageur et état des lieux, ménage pièce par pièce, linge changé, dernier contrôle de plus de 10 points, logement prêt pour le voyageur suivant.",
+      "contrat": "art. 3 (ménage et linge, consommables), art. 5"
     },
     {
       "id": "estimation",
