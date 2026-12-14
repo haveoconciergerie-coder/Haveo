@@ -646,7 +646,7 @@
         "texte": "5 idées reçues des propriétaires, vraies ou fausses.",
         "mythes": [
           {
-            "phrase": "La location courte durée ne marche que dans les zones touristiques.",
+            "phrase": "La location courte durée ne fonctionne que dans les zones touristiques.",
             "verdict": "faux",
             "explication": "Déplacements professionnels, salons, visites en famille, week-ends au calme : en Île-de-France, on voyage pour bien d'autres raisons que le tourisme. Un logement bien desservi a toute sa place sur Airbnb. On évalue avec vous le potentiel du vôtre."
           },
@@ -693,7 +693,7 @@
         "proprietaire",
         "conciergerieairbnb"
       ],
-      "alt": "Carrousel vert Haveo, Mythe ou réalité ? Cinq idées reçues sur la location courte durée : ça ne marche que dans les zones touristiques (faux), voyageurs qui font la fête (faux), ça rapporte toujours plus (ça dépend), résidence principale impossible à louer (faux, jusqu'à 120 jours par an, 90 à Paris), disponible tout le temps (vrai, sauf si on s'en occupe pour vous).",
+      "alt": "Carrousel vert Haveo, Mythe ou réalité ? Cinq idées reçues sur la location courte durée : ça ne fonctionne que dans les zones touristiques (faux), voyageurs qui font la fête (faux), ça rapporte toujours plus (ça dépend), résidence principale impossible à louer (faux, jusqu'à 120 jours par an, 90 à Paris), disponible tout le temps (vrai, sauf si on s'en occupe pour vous).",
       "contrat": ""
     },
     {

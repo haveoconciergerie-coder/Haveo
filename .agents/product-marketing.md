@@ -66,7 +66,7 @@
 **How they describe the problem :** [à collecter : phrases exactes entendues pendant les premiers échanges et visites.]
 **How they describe us :** [à collecter : premiers retours clients.]
 **Words to use :** conciergerie, location courte durée, prestations, conseils, vous validez, co-hôte, visite et audit offerts sur rendez-vous, estimation gratuite, à Paris et dans toute l'Île-de-France.
-**Words to avoid :** gestion locative, gestion immobilière, mandat, piloter, garanti, 7j/7, « audit gratuit » comme bouton ou accroche.
+**Words to avoid :** registre familier dans les textes publiés (« marcher » → « fonctionner », « truc », « super »), gestion locative, gestion immobilière, mandat, piloter, garanti, 7j/7, « audit gratuit » comme bouton ou accroche.
 **Glossary:**
 | Term | Meaning |
 |------|---------|
