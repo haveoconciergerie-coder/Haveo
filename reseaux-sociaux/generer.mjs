@@ -300,7 +300,10 @@ ${c.badge ? `<p class="pill">${texte(c.badge)}</p>` : ''}
 <h1 class="geant">${titre(c.titre)}</h1>
 ${c.texte ? `<p class="lead">${texte(c.texte)}</p>` : ''}
 <p class="swipe">Faites défiler ${ic('arrow', 28)}</p>` }];
-    for (const e of c.etapes) slides.push({ cls: 'etape-g', html: `
+    const n = c.etapes.length;
+    const piste = (k) => c.debut && c.fin_heure ? `<div class="piste"><span>${texte(c.debut)}</span><div class="segs">${c.etapes.map((_, i) => `<i${i <= k ? ' class="on"' : ''}></i>`).join('')}</div><span>${texte(c.fin_heure)}</span></div>` : '';
+    for (const [k, e] of c.etapes.entries()) slides.push({ cls: 'etape-g', html: `
+${piste(k)}
 <div class="eg-top"><span class="repere">${texte(e.repere)}</span>${e.icone ? `<span class="tile">${ic(e.icone, 52)}</span>` : ''}</div>
 <h1>${titre(e.titre)}</h1>
 <p class="lead">${texte(e.texte)}</p>` });
@@ -480,6 +483,10 @@ i.basse{background:${C.vert}} i.moyenne{background:${C.or}} i.forte{background:$
 .eg-top .tile{width:112px;height:112px;border-radius:28px;background:${C.papier}}
 .post.etape-g h1{font-size:104px;margin-bottom:40px}
 .post.etape-g .lead{font-size:40px;line-height:1.4;max-width:none}
+.piste{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:22px;font-size:28px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.segs{flex:1;display:flex;gap:8px}
+.segs i{flex:1;height:10px;border-radius:5px;background:var(--soft)}
+.segs i.on{background:var(--ink)}
 .detail-top .tile{width:112px;height:112px;border-radius:28px}
 .sand .detail-top .tile{background:${C.papier}}
 .compteur{font-size:30px;font-weight:600;color:var(--label);font-variant-numeric:tabular-nums}
