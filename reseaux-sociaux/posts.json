@@ -703,9 +703,10 @@
       "contenu": {
         "badge": "Les coulisses",
         "titre": "11 h → 16 h.",
-        "texte": "Ce qui se passe entre deux voyageurs.",
+        "texte": "Ce qui se passe **entre deux voyageurs.**",
         "debut": "11 h",
         "fin_heure": "16 h",
+        "duree": "5 heures",
         "etapes": [
           {
             "repere": "11 h",
@@ -734,8 +735,8 @@
           {
             "repere": "04",
             "icone": "camera",
-            "titre": "Le rapport\n**photo.**",
-            "texte": "Photos et vidéos horodatées du logement, avant et après chaque séjour. En cas de casse, de vol ou de litige, vous avez des preuves."
+            "titre": "L'état des lieux\n**en photos.**",
+            "texte": "Photos et vidéos horodatées après chaque départ. En cas de casse ou de litige, c'est nous qui montons le dossier et faisons la réclamation auprès de la plateforme."
           },
           {
             "repere": "16 h",
@@ -755,7 +756,7 @@
       "legende": [
         "11 h, le voyageur part. 16 h, le suivant arrive. Entre les deux, cinq heures pour que tout soit parfait.",
         "",
-        "Faites défiler pour voir ce qui se passe pendant ce temps : le ménage pièce par pièce, le linge changé, un dernier contrôle, puis le rapport photo, avant que le voyageur suivant ne pousse la porte.",
+        "Faites défiler pour voir ce qui se passe pendant ce temps : le ménage pièce par pièce, le linge changé, un dernier contrôle, puis l'état des lieux en photos, avant que le voyageur suivant ne pousse la porte.",
         "",
         "→ Vous préférez ne plus vous en occuper ? Écrivez-nous en message privé ou sur WhatsApp : {lien}."
       ],
@@ -766,7 +767,7 @@
         "locationcourteduree",
         "proprietaire"
       ],
-      "alt": "Carrousel corail Haveo, 11 h à 16 h, ce qui se passe entre deux voyageurs : départ du voyageur et état des lieux, ménage pièce par pièce, linge changé, dernier contrôle de plus de 10 points, rapport photo et vidéo horodaté, logement prêt pour le voyageur suivant.",
+      "alt": "Carrousel corail Haveo, 11 h à 16 h, ce qui se passe entre deux voyageurs : départ du voyageur et état des lieux, ménage pièce par pièce, linge changé, dernier contrôle de plus de 10 points, état des lieux en photos et vidéos horodatées, avec la réclamation gérée par Haveo en cas de litige, logement prêt pour le voyageur suivant.",
       "contrat": "art. 3 (ménage et linge, consommables), art. 5"
     },
     {

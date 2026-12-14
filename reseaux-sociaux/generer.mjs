@@ -295,7 +295,12 @@ ${c.texte ? `<p class="lead">${texte(c.texte)}</p>` : ''}
 
   // Carrousel « coulisses » : grande couverture, une étape par image (gros repère, titre, une phrase), image de fin
   coulisses: (c, t) => {
-    const slides = [{ wm: true, cls: 'couv', html: `
+    const couvHoraire = c.debut && c.fin_heure ? { cls: 'couv couv-h', html: `
+${c.badge ? `<p class="pill grand">${texte(c.badge)}</p>` : ''}
+<div class="horloge"><span class="h">${texte(c.debut)}</span><div class="trajet"><i></i><span>${texte(c.duree || '')}</span><i></i></div><span class="h fin">${texte(c.fin_heure)}</span></div>
+<p class="accroche">${texte(c.texte)}</p>
+<p class="swipe">Faites défiler ${ic('arrow', 30)}</p>` } : null;
+    const slides = couvHoraire ? [couvHoraire] : [{ wm: true, cls: 'couv', html: `
 ${c.badge ? `<p class="pill">${texte(c.badge)}</p>` : ''}
 <h1 class="geant">${titre(c.titre)}</h1>
 ${c.texte ? `<p class="lead">${texte(c.texte)}</p>` : ''}
@@ -479,7 +484,7 @@ i.basse{background:${C.vert}} i.moyenne{background:${C.or}} i.forte{background:$
 .coral .verdict.faux{background:${C.encre}}
 .explication{font-size:38px;line-height:1.4;color:var(--muted)}
 .eg-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px}
-.repere{font-size:120px;font-weight:600;letter-spacing:-.05em;line-height:1;color:var(--hl);font-variant-numeric:tabular-nums}
+.repere{font-size:120px;font-weight:600;letter-spacing:-.05em;line-height:1;color:var(--hl)}
 .eg-top .tile{width:112px;height:112px;border-radius:28px;background:${C.papier}}
 .post.etape-g h1{font-size:104px;margin-bottom:40px}
 .post.etape-g .lead{font-size:40px;line-height:1.4;max-width:none}
@@ -487,6 +492,15 @@ i.basse{background:${C.vert}} i.moyenne{background:${C.or}} i.forte{background:$
 .segs{flex:1;display:flex;gap:8px}
 .segs i{flex:1;height:10px;border-radius:5px;background:var(--soft)}
 .segs i.on{background:var(--ink)}
+.pill.grand{font-size:36px;padding:16px 38px;border-radius:44px;margin-bottom:72px}
+.horloge{display:flex;flex-direction:column;margin-bottom:64px}
+.horloge .h{font-size:240px;font-weight:600;letter-spacing:-.06em;line-height:.88;color:var(--ink)}
+.horloge .h.fin{align-self:flex-end;color:var(--hl)}
+.trajet{display:flex;align-items:center;gap:24px;margin:36px 0;font-size:34px;font-weight:600;color:var(--ink);white-space:nowrap}
+.trajet i{flex:1;height:8px;border-radius:4px;background:var(--ink);opacity:.35}
+.accroche{font-size:60px;line-height:1.12;font-weight:600;letter-spacing:-.03em;color:var(--ink);margin-bottom:48px}
+.accroche b{color:var(--hl);font-weight:600}
+.post.couv-h .swipe{font-size:32px}
 .detail-top .tile{width:112px;height:112px;border-radius:28px}
 .sand .detail-top .tile{background:${C.papier}}
 .compteur{font-size:30px;font-weight:600;color:var(--label);font-variant-numeric:tabular-nums}
