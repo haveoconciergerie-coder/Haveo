@@ -3228,7 +3228,7 @@
     /* ---- Dropdown villes (simulateur) ---- */
     function initCitySelect() {
       const select = document.getElementById('sim-city');
-      CITIES.forEach(city => {
+      CITIES.slice().sort((a, b) => a.localeCompare(b, 'fr', { sensitivity: 'base' })).forEach(city => {
         const opt = document.createElement('option');
         opt.value = city;
         opt.textContent = city;
