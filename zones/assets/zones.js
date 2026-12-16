@@ -243,7 +243,19 @@
     root.querySelector('.zc-next').addEventListener('click', function () { go(1); });
     var ro = new ResizeObserver(function (en) { var r = en[0].contentRect; resize(r.width, r.height); }); ro.observe(root);
     var io = new IntersectionObserver(function (en) { visible = en[0].isIntersecting; if (visible) kick(); }); io.observe(root);
-    window.addEventListener('pagehide', function () { disposed = true; });
+    // Retour arrière : le navigateur peut remettre la page telle quelle (cache avant/arrière). On ne « jette » donc le carrousel
+    // que si la page est vraiment quittée, et on le relance quand la page réapparaît.
+    window.addEventListener('pagehide', function (e) {
+      if (raf) { cancelAnimationFrame(raf); raf = 0; }
+      dragging = false;
+      if (!e.persisted) disposed = true;
+    });
+    window.addEventListener('pageshow', function (e) {
+      if (!e.persisted) return;
+      if (gl.isContextLost && gl.isContextLost()) { window.location.reload(); return; }
+      disposed = false; dragging = false; last = 0; raf = 0;
+      resize(root.clientWidth, root.clientHeight); kick();
+    });
   }
 
   document.addEventListener('DOMContentLoaded', function () {
