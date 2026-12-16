@@ -367,3 +367,35 @@ html.zh-still .zh-spacer { height: 78vh; }
 .cookie-btn-refuse:hover { background: #EEF2F0; }
 @media (max-width: 639px) { .cookie-inner { flex-direction: column; align-items: stretch; } .cookie-buttons { justify-content: stretch; } .cookie-btn { flex: 1; text-align: center; } }
 .photo-note { margin-top: 14px; font-size: .78rem; color: rgba(255,255,255,.45); }
+
+/* VARIANTE « clair sous l'image » (aperçu privé).
+   Reste vert : le carrousel du hub, le fond derrière l'image des pages zone/ville, le pied de page.
+   Passe en clair : tout ce qui suit le carrousel (marché, liste des zones, bandeau d'appel). */
+:root { --lt-bg: #F6F8F7; --lt-card: #FFFFFF; --lt-line: #E8ECEA; --lt-muted: #3d7272; }
+
+/* Hub : du « Marché en Île-de-France » jusqu'au pied de page */
+.hub-list { background: var(--lt-card); }
+.hub-list h2 { color: var(--green); }
+.hub-list .section-intro { color: var(--lt-muted); }
+.dep-grid a { background: var(--lt-bg); border: 1px solid var(--lt-line); color: var(--green); }
+.dep-grid a:hover { background: var(--lt-card); border-color: var(--green); box-shadow: 0 8px 24px rgba(15,76,76,.08); }
+.dep-num { color: var(--coral); }
+.dep-cities { color: var(--lt-muted); }
+.hub-note { color: var(--lt-muted); }
+.hub-list .market { border-bottom: 1px solid var(--lt-line); }
+.hub-list .market h2 { color: var(--green); }
+.hub-list .market .facts li { background: var(--lt-bg); border: 1px solid var(--lt-line); }
+.hub-list .market .facts strong { color: var(--green); }
+.hub-list .market .facts span { color: var(--lt-muted); }
+.hub-list .market .faq-src, .hub-list .market .faq-src a { color: var(--lt-muted); }
+.hub-list .btn-outline-white, .cta-band .btn-outline-white { color: var(--green); border-color: var(--green); }
+.hub-list .btn-outline-white:hover, .cta-band .btn-outline-white:hover { background: var(--green); color: var(--white); }
+
+/* Pages zone / ville : bandeau d'appel à l'action en clair (pied de page vert conservé) */
+.cta-band { background: var(--lt-bg); color: var(--green); border-top: 1px solid var(--lt-line); }
+.cta-band h2 { color: var(--green); }
+.cta-band p { color: var(--lt-muted); }
+.cta-band--more .more-zones { border-top: 1px solid rgba(15,76,76,.14); }
+.cta-band--more .more-zones h3 { color: var(--green); }
+.cta-band--more .chips a { background: var(--lt-card); color: var(--green); border-color: var(--lt-line); }
+.cta-band--more .chips a:hover { background: var(--green); color: var(--white); border-color: var(--green); }
