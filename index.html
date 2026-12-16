@@ -2438,7 +2438,7 @@
       <div class="method-pin-card mpc-card-left mpc-rotate-pos mpc-theme-coral reveal" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-1" aria-label="Étape 1 sur 6">
         <picture class="mob-method-photo mob-photo-right" aria-hidden="true">
           <source srcset="images/methode/salon.webp" type="image/webp">
-          <img src="images/methode/salon.jpg" alt="" loading="lazy" decoding="async">
+          <img src="images/methode/salon.jpg" alt="" width="1000" height="750" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -2461,7 +2461,7 @@
       <div class="method-pin-card mpc-card-right mpc-rotate-neg mpc-theme-green reveal reveal-delay-1" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-2" aria-label="Étape 2 sur 6">
         <picture class="mob-method-photo mob-photo-left" aria-hidden="true">
           <source srcset="images/methode/couloir.webp" type="image/webp">
-          <img src="images/methode/couloir.jpg" alt="" loading="lazy" decoding="async">
+          <img src="images/methode/couloir.jpg" alt="" width="667" height="1000" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -2484,7 +2484,7 @@
       <div class="method-pin-card mpc-card-left mpc-rotate-pos mpc-theme-gold reveal reveal-delay-2" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-3" aria-label="Étape 3 sur 6">
         <picture class="mob-method-photo mob-photo-right" aria-hidden="true">
           <source srcset="images/methode/etageres-terracotta.webp" type="image/webp">
-          <img src="images/methode/etageres-terracotta.jpg" alt="" loading="lazy" decoding="async">
+          <img src="images/methode/etageres-terracotta.jpg" alt="" width="333" height="500" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -2507,7 +2507,7 @@
       <div class="method-pin-card mpc-card-right mpc-rotate-neg mpc-theme-coral reveal reveal-delay-1" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-4" aria-label="Étape 4 sur 6">
         <picture class="mob-method-photo mob-photo-left" aria-hidden="true">
           <source srcset="images/methode/chambre.webp" type="image/webp">
-          <img src="images/methode/chambre.jpg" alt="" loading="lazy" decoding="async">
+          <img src="images/methode/chambre.jpg" alt="" width="1000" height="667" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -2530,7 +2530,7 @@
       <div class="method-pin-card mpc-card-left mpc-rotate-pos mpc-theme-green reveal reveal-delay-2" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-5" aria-label="Étape 5 sur 6">
         <picture class="mob-method-photo mob-photo-right" aria-hidden="true">
           <source srcset="images/methode/lit-serviettes.webp" type="image/webp">
-          <img src="images/methode/lit-serviettes.jpg" alt="" loading="lazy" decoding="async">
+          <img src="images/methode/lit-serviettes.jpg" alt="" width="667" height="1000" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -2553,7 +2553,7 @@
       <div class="method-pin-card mpc-card-right mpc-rotate-neg mpc-theme-gold reveal reveal-delay-1" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-6" aria-label="Étape 6 sur 6">
         <picture class="mob-method-photo mob-photo-left" aria-hidden="true">
           <source srcset="images/methode/etagere-gris.webp" type="image/webp">
-          <img src="images/methode/etagere-gris.jpg" alt="" loading="lazy" decoding="async">
+          <img src="images/methode/etagere-gris.jpg" alt="" width="800" height="1000" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -3540,6 +3540,17 @@
         window.addEventListener('resize', onResize);
         positionPhotos();
         drawMobileLine();
+        /* Les photos sont chargées en différé : on les recentre dès que chacune est arrivée
+           (sinon leur hauteur vaut 0 au calcul et elles restent décalées vers le bas, cachées
+           derrière la carte suivante, jusqu'au premier clic). */
+        cards.forEach(function(card) {
+          var img = card.querySelector('.mob-method-photo img');
+          if (img && !img.complete) {
+            img.addEventListener('load', function() { positionPhotos(); drawMobileLine(); }, { once: true });
+          }
+        });
+        window.addEventListener('load', function() { positionPhotos(); drawMobileLine(); }, { once: true });
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(function() { positionPhotos(); drawMobileLine(); });
       }
 
       function deactivate() {
