@@ -251,11 +251,11 @@
       if (!e.persisted) disposed = true;
     });
     window.addEventListener('pageshow', function (e) {
-      if (!e.persisted) return;
-      if (gl.isContextLost && gl.isContextLost()) { window.location.reload(); return; }
-      disposed = false; dragging = false; last = 0; raf = 0;
-      resize(root.clientWidth, root.clientHeight); kick();
+      // Page remise telle quelle par le navigateur (retour arrière) : le plus fiable est de la recharger,
+      // ce qui repart sur un carrousel neuf (le contexte WebGL peut avoir été perdu entre-temps).
+      if (e.persisted) window.location.reload();
     });
+    canvas.addEventListener('webglcontextlost', function (ev) { ev.preventDefault(); if (document.visibilityState === 'visible') window.location.reload(); });
   }
 
   document.addEventListener('DOMContentLoaded', function () {
