@@ -263,12 +263,11 @@ def city_faq(d, c):
              "Oui, en règle générale. Depuis la loi Le Meur, un meublé de tourisme doit être enregistré auprès de sa commune et l'annonce doit afficher le numéro d'enregistrement (obligation généralisée à toutes les communes en 2026). "
              "Nous vérifions avec vous la démarche qui s'applique à votre logement avant la mise en ligne.")
     return [
-        (f"Quelle période rapporte le plus {at} ?",
-         f"{PERIOD[c['slug']]} Les dates précises changent chaque année : nous ajustons vos tarifs au fil de la saison pour suivre la demande."),
         (f"Faut-il un numéro d'enregistrement pour louer {at} ?", enreg),
         (f"Combien de jours puis-je louer ma résidence principale {at} ?", jours),
         (f"Ai-je besoin d'une attestation de changement d'usage {at} ?", usage),
-        (f"Quelle période est la plus calme {at} ?", f"{CALM[c['slug']]} Nous ajustons les tarifs et les durées de séjour pour garder le logement occupé."),
+        (f"Quelle période rapporte le plus {at} ?",
+         f"{PERIOD[c['slug']]} {CALM[c['slug']]} Les dates précises changent chaque année : nous ajustons vos tarifs au fil de la saison pour suivre la demande."),
         (f"Combien peut rapporter mon logement {at} ?",
          "Cela dépend de la surface, du type de bien, de l'étage et de la saison. Le simulateur donne une fourchette indicative : choisissez la zone la plus proche de votre logement, puis nous affinons ensemble lors d'un premier échange."),
     ]
