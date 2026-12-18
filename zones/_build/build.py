@@ -8,6 +8,7 @@ import json, os, html
 from data import DEPS, ORDER, LEGAL_DATE, LEGAL_SOURCES, SERVICES
 from figs import FIGS, MARKET_IDF
 from biens import BIENS
+from d_period import PERIOD, CALM
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.abspath(os.path.join(HERE, ".."))
@@ -235,19 +236,42 @@ def dep_faq(d):
     return out
 
 def city_faq(d, c):
+    """6 questions identiques pour toutes les villes, adaptées au lieu (voir aussi rule_note)."""
     paris = d["slug"] == "paris"
     at, of = at_of(d, c)
+    s = d["slug"]
+    mairie = MAIRIE.get(c["slug"]) or f"la mairie {of}"
+    de_mairie = ("des " + mairie[4:]) if mairie.startswith("les ") else ("de " + mairie)
     leads = [low(w[0]) for w in c["who"][:3]]
-    out = [
-        (f"Quels voyageurs réservent {at} ?",
-         f"{cap(at)}, la demande vient surtout {join_fr(leads)}. Nous adaptons l'annonce, les photos et l'accueil à ce public."),
-        (f"Faut-il un numéro d'enregistrement ou une autorisation pour louer {at} ?", legal_answer(paris)),
+    if paris:
+        jours = ("Une résidence principale se loue au maximum 90 jours par an à Paris (limite appliquée depuis le 1er janvier 2025). "
+                 "Ce plafond concerne la résidence principale : une résidence secondaire n'y est pas soumise, mais elle demande une autorisation de changement d'usage. "
+                 "Vérifiez votre situation auprès de la Ville de Paris : nous vous aidons à y voir clair lors du premier échange.")
+        usage = ("Pas pour votre résidence principale louée dans la limite de 90 jours par an. Pour une résidence secondaire, oui : à Paris, la location courte durée demande une autorisation de changement d'usage, "
+                 "dont les conditions sont fixées par la Ville (on parle d'autorisation plus que d'attestation). Nous vous accompagnons dans la démarche avant la mise en ligne.")
+    else:
+        jours = ("Une résidence principale se loue au maximum 120 jours par an en courte durée, et la commune peut avoir abaissé ce plafond à 90 jours. "
+                 f"Ce plafond concerne la résidence principale : une résidence secondaire n'y est pas soumise, mais ses démarches sont différentes (voir le changement d'usage). Nous vérifions auprès {de_mairie} ce qui s'applique à votre logement.")
+        if s in PETITE_COURONNE:
+            usage = ("Pas pour votre résidence principale louée dans la limite annuelle. Pour un autre logement (résidence secondaire), oui : "
+                     f"dans {PETITE_COURONNE[s]}, la location courte durée demande une autorisation de changement d'usage, dont les conditions dépendent {de_mairie}. "
+                     "Nous vous accompagnons dans la démarche avant la mise en ligne.")
+        else:
+            usage = ("Pas pour votre résidence principale louée dans la limite annuelle. Pour une résidence secondaire, cela dépend de la commune : "
+                     f"elle peut soumettre la location courte durée à une autorisation de changement d'usage. Nous vérifions auprès {de_mairie} ce qui s'applique avant la mise en ligne.")
+    enreg = ("Oui. À Paris, le logement doit être enregistré auprès de la Ville et le numéro d'enregistrement doit apparaître dans l'annonce. Nous vous aidons à faire la démarche avant la mise en ligne." if paris else
+             "Oui, en règle générale. Depuis la loi Le Meur, un meublé de tourisme doit être enregistré auprès de sa commune et l'annonce doit afficher le numéro d'enregistrement (obligation généralisée à toutes les communes en 2026). "
+             "Nous vérifions avec vous la démarche qui s'applique à votre logement avant la mise en ligne.")
+    return [
+        (f"Quelle période rapporte le plus {at} ?",
+         f"{PERIOD[c['slug']]} Les dates précises changent chaque année : nous ajustons vos tarifs au fil de la saison pour suivre la demande."),
+        (f"Faut-il un numéro d'enregistrement pour louer {at} ?", enreg),
+        (f"Combien de jours puis-je louer ma résidence principale {at} ?", jours),
+        (f"Ai-je besoin d'une attestation de changement d'usage {at} ?", usage),
+        (f"Quelle période est la plus calme {at} ?", f"{CALM[c['slug']]} Nous ajustons les tarifs et les durées de séjour pour garder le logement occupé."),
         (f"Combien peut rapporter mon logement {at} ?",
          "Cela dépend de la surface, du type de bien, de l'étage et de la saison. Le simulateur donne une fourchette indicative : choisissez la zone la plus proche de votre logement, puis nous affinons ensemble lors d'un premier échange."),
-        (("Haveo intervient-il dans tout le quartier ?" if paris else f"Haveo intervient-il dans toute la commune {of} ?"),
-         f"Haveo accompagne les propriétaires {'de ce quartier et des environs' if paris else of + ' et des communes voisines'}. Indiquez votre adresse lors du premier échange : nous confirmons ensemble si votre logement entre dans notre zone."),
     ]
-    return c["faq"] + out
 
 def faq_html(items):
     return "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in items)
