@@ -49,6 +49,12 @@ def head(title, desc, zroot, canonical_path, jsonld=None, extra=""):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/svg+xml" href="{zroot}../images/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="{zroot}../images/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="{zroot}../images/favicon-192.png">
+<link rel="apple-touch-icon" href="{zroot}../images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="{zroot}assets/zones.css?v=4">
 <script>document.documentElement.classList.add('js')</script>
@@ -235,6 +241,31 @@ def dep_faq(d):
     out.append((f"Comment estimer mes revenus {loc(d)} ?", ESTIM_A))
     return out
 
+DEP_DESC = {
+  "hauts-de-seine": "Conciergerie Airbnb à Boulogne-Billancourt, Neuilly, Issy-les-Moulineaux et La Défense. Haveo accompagne les propriétaires du 92.",
+  "val-d-oise": "Conciergerie Airbnb à Enghien-les-Bains, L'Isle-Adam, Auvers-sur-Oise, Montmorency et Cergy-Pontoise. Haveo accompagne les propriétaires du 95.",
+  "val-de-marne": "Conciergerie Airbnb à Vincennes, Nogent-sur-Marne, Saint-Mandé, Charenton et Villejuif. Haveo accompagne les propriétaires du 94.",
+  "yvelines": "Conciergerie Airbnb à Versailles, Saint-Germain-en-Laye, Maisons-Laffitte, Rambouillet et Chatou. Haveo accompagne les propriétaires du 78.",
+}
+TITRE_VILLE = {
+  "ile-de-la-cite": "Conciergerie Airbnb sur l'île de la Cité | Haveo",
+  "courbevoie-puteaux": "Conciergerie Airbnb à Courbevoie et Puteaux | Haveo",
+  "tour-eiffel": "Conciergerie Airbnb près de la tour Eiffel | Haveo",
+}
+DESC_VILLE = "{lieu} : annonce, arrivée autonome, ménage et linge. Règles locales, questions fréquentes et estimation de vos revenus."
+
+def city_desc(d, c):
+    """Description des pages ville/quartier (155 caractères maximum, sans « … »)."""
+    at = at_of(d, c)[0]
+    if d["slug"] != "paris":
+        at = "à " + {"courbevoie-puteaux": "Courbevoie et Puteaux", "val-d-europe": "Val d'Europe et Chessy", "saint-ouen": "Saint-Ouen-sur-Seine",
+                     "cergy-pontoise": "Cergy et Pontoise", "saint-germain-en-laye": "Saint-Germain-en-Laye"}.get(c["slug"], at[2:])
+    out = DESC_VILLE.format(lieu=f"Conciergerie Airbnb {at}")
+    if len(out) > 155:                      # repli : nom court du lieu
+        out = DESC_VILLE.format(lieu=f"Conciergerie Airbnb {at_of(d, c)[0]}")
+    assert len(out) <= 155, (c["slug"], len(out), out)
+    return out
+
 def city_faq(d, c):
     """6 questions identiques pour toutes les villes, adaptées au lieu (voir aussi rule_note)."""
     paris = d["slug"] == "paris"
@@ -366,8 +397,8 @@ def build_hub():
     grid = "".join(
         f'<li><a href="{s}/index.html"><span class="dep-name">{e(BY[s]["name"])}</span>'
         f'<span class="dep-cities">{e(", ".join(c["short"] for c in BY[s]["cities"][:4]))}…</span></a></li>' for s in ORDER)
-    title = "Zones d'intervention : conciergerie Airbnb à Paris et en Île-de-France | Haveo"
-    desc = "Haveo accompagne les propriétaires à Paris et dans toute l'Île-de-France. Choisissez votre zone pour découvrir les villes et quartiers couverts, et simuler vos revenus."
+    title = "Zones d'intervention en Île-de-France | Haveo"
+    desc = "Haveo intervient à Paris et dans toute l'Île-de-France. Choisissez votre ville et estimez vos revenus en location courte durée."
     ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": "Zones d'intervention Haveo",
            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": BY[s]["name"], "url": f"{SITE_URL}/zones/{s}/"} for i, s in enumerate(ORDER)]}]
     page = head(title, desc, "", "zones/", ld) + f"""<body class="hub">
@@ -436,8 +467,8 @@ def build_dep(d):
   </div>
 </article>
 """
-    title = f"Conciergerie Airbnb {loc(d)} : location courte durée | Haveo"
-    desc = d["meta"]
+    title = "Conciergerie Airbnb à Paris : location courte durée | Haveo" if s == "paris" else f"Conciergerie Airbnb {loc(d)} | Haveo"
+    desc = DEP_DESC.get(s, d["meta"])
     items = [("Accueil", ""), ("Zones d'intervention", "zones/"), (d["name"], f"zones/{s}/")]
     ld = [breadcrumb_ld(items), faq_ld(faq_items),
           {"@context": "https://schema.org", "@type": "Service", "name": f"Conciergerie Airbnb {loc(d)}",
@@ -492,11 +523,12 @@ def build_city(d, i):
     sibs = "".join(f'<li><a href="{x["slug"]}.html">{e(x["short"])}</a></li>' for j, x in enumerate(d["cities"]) if j != i)
     others = "".join(f'<li><a href="{zroot}{o}/index.html">{e(BY[o]["name"])}</a></li>' for o in ORDER if o != s)
     faq_items = city_faq(d, c)
-    title = f"Conciergerie Airbnb à {c['name']} | Haveo"
-    desc = short(f"Location courte durée à {c['name']} : {c['tag']} Repères locaux, voyageurs accueillis et simulation de revenus avec Haveo.")
+    title = TITRE_VILLE.get(c["slug"]) or f"Conciergerie Airbnb à {c['name']} | Haveo"
+    desc = city_desc(d, c)
+    svc_name = title.replace(" | Haveo", "")
     items = [("Accueil", ""), ("Zones d'intervention", "zones/"), (d["name"], f"zones/{s}/"), (c["name"], f"zones/{s}/{c['slug']}.html")]
     ld = [breadcrumb_ld(items), faq_ld(faq_items),
-          {"@context": "https://schema.org", "@type": "Service", "name": f"Conciergerie Airbnb à {c['name']}",
+          {"@context": "https://schema.org", "@type": "Service", "name": svc_name,
            "provider": {"@type": "Organization", "name": "Haveo Conciergerie", "url": SITE_URL},
            "areaServed": {"@type": "Place", "name": c["name"]}, "description": desc}]
     sib_title = "Autres quartiers où Haveo intervient" if paris else f"Haveo intervient aussi {('à' if paris else 'à')} proximité"

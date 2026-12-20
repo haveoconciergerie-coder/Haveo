@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Haveo Conciergerie – Conciergerie Airbnb à Paris et en Île-de-France</title>
-  <meta name="description" content="Conciergerie Airbnb à Paris et dans toute l'Île-de-France. Haveo s'occupe de tout : photos, annonce, accueil, ménage, entretien. Estimez vos revenus locatifs gratuitement.">
+  <title>Conciergerie Airbnb Paris et Île-de-France | Haveo</title>
+  <meta name="description" content="Conciergerie Airbnb à Paris et en Île-de-France : annonce, arrivée autonome, ménage, linge et suivi. Estimez vos revenus gratuitement.">
   <meta name="keywords" content="conciergerie Airbnb Île-de-France, conciergerie Airbnb Paris, conciergerie Versailles, conciergerie Boulogne-Billancourt, conciergerie Neuilly-sur-Seine, location courte durée">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png">
   <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="canonical" href="https://haveo-conciergerie.fr/">
-  <meta property="og:title" content="Haveo Conciergerie – Conciergerie Airbnb à Paris et en Île-de-France">
-  <meta property="og:description" content="Haveo s'occupe de tout : photos, annonce, accueil, ménage, entretien. Estimez vos revenus locatifs gratuitement.">
+  <meta property="og:title" content="Conciergerie Airbnb Paris et Île-de-France | Haveo">
+  <meta property="og:description" content="Conciergerie Airbnb à Paris et en Île-de-France : annonce, arrivée autonome, ménage, linge et suivi. Estimez vos revenus gratuitement.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://haveo-conciergerie.fr/">
   <meta property="og:image" content="https://haveo-conciergerie.fr/images/og-haveo.jpg">
@@ -23,9 +23,11 @@
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Haveo Conciergerie">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Haveo Conciergerie – Conciergerie Airbnb à Paris et en Île-de-France">
-  <meta name="twitter:description" content="Haveo s'occupe de tout : photos, annonce, accueil, ménage, entretien. Estimez vos revenus locatifs gratuitement.">
+  <meta name="twitter:title" content="Conciergerie Airbnb Paris et Île-de-France | Haveo">
+  <meta name="twitter:description" content="Conciergerie Airbnb à Paris et en Île-de-France : annonce, arrivée autonome, ménage, linge et suivi. Estimez vos revenus gratuitement.">
   <meta name="twitter:image" content="https://haveo-conciergerie.fr/images/og-haveo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap">
   <style>
     /* ============================================
@@ -407,6 +409,16 @@
     }
     .hero-gold {
       color: var(--gold);
+    }
+    /* Mot-clé du H1 : petite ligne au-dessus du titre, sans changer la taille du titre */
+    .h1-kicker {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 14px;
     }
     .hero-subtitle {
       font-size: clamp(1.05rem, 2vw, 1.25rem);
@@ -1954,31 +1966,36 @@
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@id": "https://haveo-conciergerie.fr/#entreprise",
     "name": "Haveo Conciergerie",
     "url": "https://haveo-conciergerie.fr/",
-    "description": "Conciergerie Airbnb à Paris et dans toute l'Île-de-France. Haveo s'occupe de tout : photos, annonce, accueil, ménage, entretien. Estimez vos revenus locatifs gratuitement.",
+    "logo": "https://haveo-conciergerie.fr/images/favicon-192.png",
     "image": "https://haveo-conciergerie.fr/images/og-haveo.jpg",
+    "description": "Conciergerie Airbnb à Paris et en Île-de-France : annonce, arrivée autonome, ménage, linge et suivi du logement.",
     "email": "haveo.conciergerie@gmail.com",
     "telephone": "+33763888136",
+    "priceRange": "20 % des nuitées",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "31 avenue Marcel Perrin",
       "addressLocality": "Méry-sur-Oise",
       "postalCode": "95540",
+      "addressRegion": "Île-de-France",
       "addressCountry": "FR"
     },
-    "areaServed": {
-      "@type": "GeoCircle",
-      "geoMidpoint": {
-        "@type": "GeoCoordinates",
-        "latitude": 48.8566,
-        "longitude": 2.3522
-      },
-      "description": "Paris et Île-de-France"
-    },
+    "areaServed": [
+      {"@type": "AdministrativeArea", "name": "Paris"},
+      {"@type": "AdministrativeArea", "name": "Hauts-de-Seine"},
+      {"@type": "AdministrativeArea", "name": "Seine-Saint-Denis"},
+      {"@type": "AdministrativeArea", "name": "Val-de-Marne"},
+      {"@type": "AdministrativeArea", "name": "Yvelines"},
+      {"@type": "AdministrativeArea", "name": "Essonne"},
+      {"@type": "AdministrativeArea", "name": "Val-d'Oise"},
+      {"@type": "AdministrativeArea", "name": "Seine-et-Marne"}
+    ],
     "sameAs": [
       "https://www.instagram.com/haveo.conciergerie",
-      "https://www.facebook.com/share/14qDYU9Ndyp/"
+      "https://www.facebook.com/share/14qDYU9Ndyp/",
+      "https://share.google/gsxIVEuFlLuukTzZ7"
     ]
   }
   </script>
@@ -2022,14 +2039,14 @@
   <section class="hero" id="hero">
     <div class="hero-bg">
       <picture>
-        <source srcset="images/hero-accueil-2400.webp" type="image/webp">
+        <source srcset="images/hero-accueil-1200.webp 1200w, images/hero-accueil-2400.webp 2400w" sizes="100vw" type="image/webp">
         <img src="images/hero-accueil.jpg" alt="Salon lumineux d'un duplex parisien avec escalier suspendu" width="2400" height="1340" fetchpriority="high">
       </picture>
     </div>
     <div class="hero-overlay"></div>
     <div class="container hero-content">
       <div class="hero-badge">1er mois d'honoraires offert*</div>
-      <h1>Votre logement. <span class="hero-gold">Nos soins.</span> Votre tranquillité.</h1>
+      <h1><span class="h1-kicker">Conciergerie Airbnb à Paris et en Île-de-France</span>Votre logement. <span class="hero-gold">Nos soins.</span> Votre tranquillité.</h1>
       <p class="hero-subtitle">Conciergerie Airbnb clé en main à Paris et dans toute l'Île-de-France. Nous prenons soin de votre logement et optimisons son potentiel locatif, en toute sérénité.</p>
       <div class="hero-buttons">
         <a href="#simulateur" class="btn btn-coral">Estimer mes revenus</a>
@@ -2342,7 +2359,7 @@
               <h4 class="sim-breakdown-title">Détail de l'estimation</h4>
               <div class="sim-breakdown-line"><span>Revenus bruts mensuels</span><span id="bdRevenusBruts">–</span></div>
               <div class="sim-breakdown-line"><span>Frais plateforme (~15 %)</span><span id="bdFraisPlateforme">–</span></div>
-              <div class="sim-breakdown-line"><span>Commission Haveo (20 % HT)</span><span id="bdCommissionHaveo">–</span></div>
+              <div class="sim-breakdown-line"><span>Commission Haveo (20 %)</span><span id="bdCommissionHaveo">–</span></div>
               <div class="sim-breakdown-line sim-breakdown-total"><span>Revenu net estimé</span><span id="bdRevenuNet">–</span></div>
               <p class="sim-breakdown-disclaimer">Montants indicatifs, hors charges et fiscalité.</p>
               <div class="sim-stat-row">

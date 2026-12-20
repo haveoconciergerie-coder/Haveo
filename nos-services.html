@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Nos Services — Haveo Conciergerie</title>
-  <meta name="description" content="Découvrez les services de conciergerie Haveo : communication voyageurs, accueil, ménage, entretien, optimisation d'annonce, photos professionnelles et tarification dynamique.">
+  <title>Services de conciergerie Airbnb à Paris | Haveo</title>
+  <meta name="description" content="Annonce et photos, prix conseillés, voyageurs, arrivée autonome, ménage et linge : tous nos services de conciergerie en Île-de-France.">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png">
   <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="canonical" href="https://haveo-conciergerie.fr/nos-services.html">
-  <meta property="og:title" content="Nos Services — Haveo Conciergerie">
-  <meta property="og:description" content="Communication voyageurs, accueil, ménage, entretien, optimisation d'annonce, photos professionnelles et tarification dynamique.">
+  <meta property="og:title" content="Services de conciergerie Airbnb à Paris | Haveo">
+  <meta property="og:description" content="Annonce et photos, prix conseillés, voyageurs, arrivée autonome, ménage et linge : tous nos services de conciergerie en Île-de-France.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://haveo-conciergerie.fr/nos-services.html">
   <meta property="og:image" content="https://haveo-conciergerie.fr/images/og-haveo.jpg">
@@ -22,9 +22,11 @@
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Haveo Conciergerie">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Nos Services — Haveo Conciergerie">
-  <meta name="twitter:description" content="Communication voyageurs, accueil, ménage, entretien, optimisation d'annonce, photos professionnelles et tarification dynamique.">
+  <meta name="twitter:title" content="Services de conciergerie Airbnb à Paris | Haveo">
+  <meta name="twitter:description" content="Annonce et photos, prix conseillés, voyageurs, arrivée autonome, ménage et linge : tous nos services de conciergerie en Île-de-France.">
   <meta name="twitter:image" content="https://haveo-conciergerie.fr/images/og-haveo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap">
   <style>
     :root {
@@ -329,6 +331,16 @@
       color: var(--white);
       margin-bottom: 20px;
       text-wrap: balance;
+    }
+    /* Mot-clé du H1 : petite ligne au-dessus du titre, sans changer la taille du titre */
+    .h1-kicker {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 12px;
     }
     .page-hero p {
       font-size: clamp(1rem, 2vw, 1.2rem);
@@ -1005,6 +1017,36 @@
       margin-top: 8px;
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Conciergerie Airbnb",
+    "serviceType": "Conciergerie pour location courte durée",
+    "provider": {"@id": "https://haveo-conciergerie.fr/#entreprise", "name": "Haveo Conciergerie"},
+    "areaServed": {"@type": "AdministrativeArea", "name": "Île-de-France"},
+    "url": "https://haveo-conciergerie.fr/nos-services.html",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Services de conciergerie Haveo",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Création et optimisation de l'annonce"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Photos de l'annonce"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Prix conseillés selon la saison et les événements"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Réponses aux voyageurs avant et pendant le séjour"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Arrivée autonome (boîte à clés ou serrure connectée)"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Guide d'accueil personnalisé"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ménage entre chaque séjour"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Linge de lit et de toilette changé à chaque séjour"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Vérification des consommables"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Contrôle du logement avant chaque arrivée"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "État des lieux en photos"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Suivi des incidents et coordination des artisans"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Visite du logement et estimation des revenus"}}
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
   <a href="#communication-voyageurs" class="skip-link">Aller au contenu principal</a>
@@ -1045,14 +1087,14 @@
   <section class="page-hero">
     <div class="page-hero-bg">
       <picture>
-        <source srcset="images/hero-accueil-2400.webp" type="image/webp">
+        <source srcset="images/hero-accueil-1200.webp 1200w, images/hero-accueil-2400.webp 2400w" sizes="100vw" type="image/webp">
         <img src="images/hero-accueil.jpg" alt="Salon lumineux d'un duplex parisien avec escalier suspendu" width="2400" height="1340" fetchpriority="high" onerror="this.parentElement.style.display='none'">
       </picture>
     </div>
     <div class="page-hero-overlay"></div>
     <div class="container page-hero-content">
       <span class="section-label reveal" style="color: var(--gold);">Nos services</span>
-      <h1 class="reveal">Vous louez, Haveo s'occupe du reste.</h1>
+      <h1 class="reveal"><span class="h1-kicker">Conciergerie Airbnb à Paris et en Île-de-France</span>Vous louez, Haveo s'occupe du reste.</h1>
       <p class="reveal">De la création de votre annonce à l'accueil de vos voyageurs, Haveo prend en charge chaque étape pour simplifier la location de votre bien et en révéler tout le potentiel.</p>
       <div class="hero-buttons reveal">
         <a href="index.html#audit" class="btn btn-coral">Obtenir mon audit gratuit</a>
@@ -1086,7 +1128,7 @@
         </div>
         <div class="svc-visual reveal reveal-delay-1">
           <div class="svc-illus svc-illus--neutral">
-            <picture><source srcset="images/communication-voyageurs.webp" type="image/webp"><img src="images/communication-voyageurs.jpg" alt="Communication voyageurs — messagerie sur smartphone" loading="lazy" onerror="this.style.display='none'"></picture>
+            <picture><source srcset="images/communication-voyageurs.webp" type="image/webp"><img src="images/communication-voyageurs.jpg" alt="Communication voyageurs — messagerie sur smartphone" loading="lazy" decoding="async" onerror="this.style.display='none'"></picture>
           </div>
         </div>
       </div>
@@ -1117,7 +1159,7 @@
         </div>
         <div class="svc-visual reveal reveal-delay-1">
           <div class="svc-illus svc-illus--white">
-            <picture><source srcset="images/arrivees-departs.webp" type="image/webp"><img src="images/arrivees-departs.jpg" alt="Arrivées et départs — serrure connectée sur porte" loading="lazy" onerror="this.style.display='none'"></picture>
+            <picture><source srcset="images/arrivees-departs.webp" type="image/webp"><img src="images/arrivees-departs.jpg" alt="Arrivées et départs — serrure connectée sur porte" loading="lazy" decoding="async" onerror="this.style.display='none'"></picture>
           </div>
         </div>
       </div>
@@ -1146,7 +1188,7 @@
         </div>
         <div class="svc-visual reveal reveal-delay-1">
           <div class="svc-illus svc-illus--neutral">
-            <picture><source srcset="images/menage-linge.webp" type="image/webp"><img src="images/menage-linge.jpg" alt="Ménage et linge — préparation du linge de maison" loading="lazy" onerror="this.style.display='none'"></picture>
+            <picture><source srcset="images/menage-linge.webp" type="image/webp"><img src="images/menage-linge.jpg" alt="Ménage et linge — préparation du linge de maison" loading="lazy" decoding="async" onerror="this.style.display='none'"></picture>
           </div>
         </div>
       </div>
@@ -1177,7 +1219,7 @@
         </div>
         <div class="svc-visual reveal reveal-delay-1">
           <div class="svc-illus svc-illus--white">
-            <picture><source srcset="images/maintenance.webp" type="image/webp"><img src="images/maintenance.jpg" alt="Entretien et maintenance — intervention plomberie" loading="lazy" onerror="this.style.display='none'"></picture>
+            <picture><source srcset="images/maintenance.webp" type="image/webp"><img src="images/maintenance.jpg" alt="Entretien et maintenance — intervention plomberie" loading="lazy" decoding="async" onerror="this.style.display='none'"></picture>
           </div>
         </div>
       </div>
@@ -1208,7 +1250,7 @@
         <div class="svc-visual reveal reveal-delay-1">
           <div>
             <div class="mock-listing">
-              <div class="mock-listing-img"><picture><source srcset="images/optimisation-annonces.webp" type="image/webp"><img src="images/optimisation-annonces.jpg" alt="Exemple illustratif — appartement haussmannien lumineux" onerror="this.style.display='none'"></picture></div>
+              <div class="mock-listing-img"><picture><source srcset="images/optimisation-annonces.webp" type="image/webp"><img src="images/optimisation-annonces.jpg" loading="lazy" decoding="async" alt="Exemple illustratif — appartement haussmannien lumineux" onerror="this.style.display='none'"></picture></div>
               <div class="mock-listing-body">
                 <div class="mock-listing-rating">★ 4.92 (127 avis)</div>
                 <div class="mock-listing-title">Appartement lumineux — Paris 11e</div>
@@ -1250,7 +1292,7 @@
         </div>
         <div class="svc-visual reveal reveal-delay-1">
           <div class="svc-illus svc-illus--neutral">
-            <picture><source srcset="images/photographie-decoration.webp" type="image/webp"><img src="images/photographie-decoration.jpg" alt="Photographie professionnelle — prise de vue immobilière sur smartphone" loading="lazy" onerror="this.style.display='none'"></picture>
+            <picture><source srcset="images/photographie-decoration.webp" type="image/webp"><img src="images/photographie-decoration.jpg" alt="Photographie professionnelle — prise de vue immobilière sur smartphone" loading="lazy" decoding="async" onerror="this.style.display='none'"></picture>
           </div>
         </div>
       </div>
