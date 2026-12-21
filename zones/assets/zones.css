@@ -399,3 +399,23 @@ html.zh-still .zh-spacer { height: 78vh; }
 .cta-band--more .more-zones h3 { color: var(--green); }
 .cta-band--more .chips a { background: var(--lt-card); color: var(--green); border-color: var(--lt-line); }
 .cta-band--more .chips a:hover { background: var(--green); color: var(--white); border-color: var(--green); }
+
+
+/* ============================================
+   MOBILE : zones tactiles >= 48 px, textes >= 12 px
+   (aspect inchangé : on agrandit surtout la zone cliquable)
+   ============================================ */
+@media (max-width: 767px) {
+  .logo { display: inline-flex; align-items: center; min-height: 48px; margin-block: -4px; }
+  .nav-toggle { min-width: 48px; min-height: 48px; align-items: center; justify-content: center; margin-right: -7px; margin-block: -10px; }
+  .footer-links { gap: 0; }
+  .footer-links a { display: flex; align-items: center; min-height: 48px; }
+  .footer-social a { width: 48px; height: 48px; }
+  .footer-legal a { display: inline-flex; align-items: center; min-height: 48px; }
+  .cookie-btn { min-height: 48px; }
+  .back-to-top { width: 48px; height: 48px; }
+  .cookie-text a, .marquee-footer a, .services-header-link, .consent-group a, .faq-src a { display: inline-block; padding: 15px 4px; margin: -15px -4px; }
+  .chips a { padding-block: 11px; }
+  .crumbs a { display: inline-block; padding: 15px 10px; margin: -15px -10px; }
+  .zc-btn { width: 48px; height: 48px; }
+}

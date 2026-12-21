@@ -1961,6 +1961,26 @@
       text-decoration: none;
     }
     .skip-link:focus { top: 12px; }
+  
+    /* ============================================
+       MOBILE : zones tactiles >= 48 px, textes >= 12 px
+       (aspect inchangé : on agrandit surtout la zone cliquable)
+       ============================================ */
+    @media (max-width: 767px) {
+      .logo { display: inline-flex; align-items: center; min-height: 48px; margin-block: -4px; }
+      .nav-toggle { min-width: 48px; min-height: 48px; align-items: center; justify-content: center; margin-right: -7px; margin-block: -10px; }
+      .footer-links { gap: 0; }
+      .footer-links a { display: flex; align-items: center; min-height: 48px; }
+      .footer-social a { width: 48px; height: 48px; }
+      .footer-legal a { display: inline-flex; align-items: center; min-height: 48px; }
+      .cookie-btn { min-height: 48px; }
+      .back-to-top { width: 48px; height: 48px; }
+      .cookie-text a, .marquee-footer a, .services-header-link, .consent-group a, .crumbs a, .faq-src a { display: inline-block; padding: 15px 4px; margin: -15px -4px; }
+      .chips a { padding-block: 11px; }
+    }
+    @media (max-width: 767px) {
+      .svc-badge { font-size: 0.75rem; }
+    }
   </style>
   <script type="application/ld+json">
   {
