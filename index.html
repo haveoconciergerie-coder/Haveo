@@ -398,7 +398,11 @@
       font-weight: 500;
       margin-bottom: 28px;
       border: 1px solid rgba(255, 255, 255, 0.2);
+      text-decoration: none;
+      transition: background 0.2s, border-color 0.2s;
     }
+    .hero-badge:hover { background: rgba(255, 255, 255, 0.22); border-color: rgba(255, 255, 255, 0.35); }
+    .hero-badge:focus-visible { outline: 2px solid var(--white); outline-offset: 3px; }
     .hero h1 {
       font-size: clamp(2.4rem, 6vw, 4.2rem);
       font-weight: 500;
@@ -2077,7 +2081,7 @@
     </div>
     <div class="hero-overlay"></div>
     <div class="container hero-content">
-      <div class="hero-badge"><span>Commission de 20 % des nuitées</span><span class="hero-badge-sep" aria-hidden="true"> · </span><span>1er mois d'honoraires offert*</span></div>
+      <a href="#tarifs" class="hero-badge"><span>Commission de 20 % des nuitées</span><span class="hero-badge-sep" aria-hidden="true"> · </span><span>1er mois d'honoraires offert*</span></a>
       <h1>Votre logement. <span class="hero-gold">Nos soins.</span> Votre tranquillité.</h1>
       <p class="hero-subtitle">Haveo s'occupe de l'annonce, des voyageurs, de l'arrivée autonome, du ménage et du linge de votre logement à Paris et en Île-de-France.</p>
       <div class="hero-buttons">
