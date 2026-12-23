@@ -466,6 +466,18 @@
       background: rgba(255,255,255,0.18);
       font-size: 0.7rem;
     }
+    @media (max-width: 639px) {
+      .hero-badge { flex-direction: column; text-align: center; border-radius: 28px; padding: 10px 20px; }
+      .hero-badge-sep { display: none; }
+    }
+    .hero-reassurance {
+      margin: 18px auto 0;
+      max-width: 280px;
+      text-wrap: balance;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.9);
+      letter-spacing: 0.01em;
+    }
     .hero-buttons {
       display: flex;
       flex-wrap: wrap;
@@ -1759,7 +1771,7 @@
     }
     .footer-contact-info a:hover { color: var(--coral); }
 
-    .footer h4 {
+    .footer h4, .footer h3 {
       color: var(--white);
       font-size: 0.9rem;
       font-weight: 600;
@@ -1810,10 +1822,10 @@
       justify-content: space-between;
       gap: 12px;
       font-size: 0.82rem;
-      color: rgba(255, 255, 255, 0.45);
+      color: rgba(255, 255, 255, 0.65);
     }
     .footer-bottom a {
-      color: rgba(255, 255, 255, 0.45);
+      color: rgba(255, 255, 255, 0.65);
       text-decoration: none;
     }
     .footer-bottom a:hover { color: var(--white); }
@@ -2065,13 +2077,14 @@
     </div>
     <div class="hero-overlay"></div>
     <div class="container hero-content">
-      <div class="hero-badge">1er mois d'honoraires offert*</div>
+      <div class="hero-badge"><span>Commission de 20 % des nuitées</span><span class="hero-badge-sep" aria-hidden="true"> · </span><span>1er mois d'honoraires offert*</span></div>
       <h1>Votre logement. <span class="hero-gold">Nos soins.</span> Votre tranquillité.</h1>
-      <p class="hero-subtitle">Conciergerie Airbnb clé en main à Paris et dans toute l'Île-de-France. Nous prenons soin de votre logement et optimisons son potentiel locatif, en toute sérénité.</p>
+      <p class="hero-subtitle">Haveo s'occupe de l'annonce, des voyageurs, de l'arrivée autonome, du ménage et du linge de votre logement à Paris et en Île-de-France.</p>
       <div class="hero-buttons">
         <a href="#simulateur" class="btn btn-coral">Estimer mes revenus</a>
         <a href="#services" class="btn btn-outline-white">Nos services</a>
       </div>
+      <p class="hero-reassurance">Sans engagement · préavis de 7 jours</p>
     </div>
   </section>
 
@@ -2376,7 +2389,7 @@
               <a href="#audit" class="btn btn-coral">Parler de mon logement</a>
             </div>
             <div class="sim-result-right" id="simResultRight">
-              <h4 class="sim-breakdown-title">Détail de l'estimation</h4>
+              <h3 class="sim-breakdown-title">Détail de l'estimation</h3>
               <div class="sim-breakdown-line"><span>Revenus bruts mensuels</span><span id="bdRevenusBruts">–</span></div>
               <div class="sim-breakdown-line"><span>Frais plateforme (~15 %)</span><span id="bdFraisPlateforme">–</span></div>
               <div class="sim-breakdown-line"><span>Commission Haveo (20 %)</span><span id="bdCommissionHaveo">–</span></div>
@@ -2412,6 +2425,19 @@
         <a href="nos-services.html" class="services-header-link">Découvrir tous nos services →</a>
       </div>
       <div class="services-list" id="servicesList"></div>
+      <noscript><ul>
+        <li><a href="nos-services.html#communication-voyageurs">Vos voyageurs nous appellent, pas vous</a></li>
+        <li><a href="nos-services.html#communication-voyageurs">Réponse en moins de 30 minutes</a></li>
+        <li><a href="nos-services.html#arrivees-departs">Arrivées et départs simplifiés</a></li>
+        <li><a href="nos-services.html#menage-linge">Ménage professionnel</a></li>
+        <li><a href="nos-services.html#maintenance">Entretien et maintenance</a></li>
+        <li><a href="nos-services.html#optimisation-annonces">Annonce optimisée</a></li>
+        <li><a href="nos-services.html#photographie-decoration">Photos de qualité</a></li>
+        <li><a href="nos-services.html#photographie-decoration">Optimisation de la décoration</a></li>
+        <li><a href="nos-services.html#tarification-dynamique">Tarification dynamique</a></li>
+        <li><a href="nos-services.html#tarification-dynamique">Taux d'occupation maximisé</a></li>
+        <li><a href="nos-services.html#travaux-renovation">Travaux et rénovation</a></li>
+      </ul></noscript>
     </div>
   </section>
 
@@ -2654,10 +2680,10 @@
       <p class="section-intro reveal">Nous pilotons vos annonces sur Airbnb et Booking.com pour maximiser votre visibilité et votre taux d'occupation, avec un seul point de contact.</p>
       <div class="platforms-logos reveal">
         <div class="platform-logo platform-logo--airbnb">
-          <img src="images/logo-airbnb.png" alt="Airbnb">
+          <img src="images/logo-airbnb.png" alt="Airbnb" width="657" height="234" loading="lazy" decoding="async">
         </div>
         <div class="platform-logo">
-          <img src="images/logo-booking.png" alt="Booking.com">
+          <img src="images/logo-booking.png" alt="Booking.com" width="960" height="216" loading="lazy" decoding="async">
         </div>
       </div>
     </div>
@@ -2925,7 +2951,7 @@
         </div>
 
         <div>
-          <h4>Navigation</h4>
+          <h3>Navigation</h3>
           <ul class="footer-links">
             <li><a href="zones/">Zones d'intervention</a></li>
             <li><a href="#simulateur">Simulateur</a></li>
@@ -2938,8 +2964,17 @@
         </div>
 
         <div>
-          <h4>Villes couvertes</h4>
-          <ul class="footer-links" id="footerCities"></ul>
+          <h3>Zones couvertes</h3>
+          <ul class="footer-links">
+            <li><a href="zones/paris/">Paris</a></li>
+            <li><a href="zones/hauts-de-seine/">Hauts-de-Seine</a></li>
+            <li><a href="zones/val-de-marne/">Val-de-Marne</a></li>
+            <li><a href="zones/seine-saint-denis/">Seine-Saint-Denis</a></li>
+            <li><a href="zones/val-d-oise/">Val-d'Oise</a></li>
+            <li><a href="zones/yvelines/">Yvelines</a></li>
+            <li><a href="zones/essonne/">Essonne</a></li>
+            <li><a href="zones/seine-et-marne/">Seine-et-Marne</a></li>
+          </ul>
         </div>
       </div>
 
@@ -3097,7 +3132,6 @@
       initServices();
       initWhy();
       initMethodMobile();
-      initFooterCities();
       initNav();
       initSimulator();
       initAuditForm();
@@ -3623,20 +3657,6 @@
         deactivate();
         mql.removeEventListener('change', onMqlChange);
       };
-    }
-
-    /* ---- Footer villes (sélection représentative) ---- */
-    function initFooterCities() {
-      const list = document.getElementById('footerCities');
-      const selection = [
-        'Paris', 'Boulogne-Billancourt', 'Neuilly-sur-Seine', 'Versailles',
-        'Fontainebleau', 'Vincennes', 'Saint-Germain-en-Laye', 'Levallois-Perret'
-      ];
-      selection.forEach(city => {
-        const li = document.createElement('li');
-        li.innerHTML = '<a href="#villes">' + city + '</a>';
-        list.appendChild(li);
-      });
     }
 
     /* ---- Checkboxes extérieur ---- */

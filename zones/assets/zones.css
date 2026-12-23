@@ -263,12 +263,12 @@ html.zh-still .zh-spacer { height: 78vh; }
 .footer-logo span { color: var(--coral); }
 .footer-desc { font-size: .9rem; color: rgba(255,255,255,.65); max-width: 300px; line-height: 1.6; margin-bottom: 16px; }
 .footer-contact-info { font-size: .9rem; }
-.footer h4 { color: var(--white); font-size: .9rem; font-weight: 600; margin-bottom: 16px; }
+.footer h4, .footer h3 { color: var(--white); font-size: .9rem; font-weight: 600; margin-bottom: 16px; }
 .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
 .footer-links a { font-size: .9rem; color: rgba(255,255,255,.65); text-decoration: none; transition: color .2s; }
 .footer-links a:hover { color: var(--white); }
-.footer-bottom { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.12); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .82rem; color: rgba(255,255,255,.45); }
-.footer-bottom a { color: rgba(255,255,255,.45); text-decoration: none; }
+.footer-bottom { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.12); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .82rem; color: rgba(255,255,255,.65); }
+.footer-bottom a { color: rgba(255,255,255,.65); text-decoration: none; }
 .footer-bottom a:hover { color: var(--white); }
 .footer-legal { display: flex; gap: 20px; flex-wrap: wrap; }
 
