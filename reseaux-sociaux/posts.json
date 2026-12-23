@@ -1,0 +1,1074 @@
+{
+  "profil": {
+    "pseudo": "haveo.conciergerie",
+    "nom": "Haveo Conciergerie Airbnb Paris",
+    "bio": [
+      "Conciergerie location courte durée",
+      "Accueil · Ménage · Linge · Annonce",
+      "📍 Paris & Île-de-France",
+      "1er mois offert · Estimation gratuite ↓"
+    ],
+    "lien": "https://haveo-conciergerie.fr",
+    "email": "haveo.conciergerie@gmail.com",
+    "whatsapp": "07 63 88 81 36",
+    "whatsappLien": "https://wa.me/message/JHFOQS5NLTHTO1",
+    "avatar": "../brand/logo/png/haveo-avatar-corail.png"
+  },
+  "reglages": {
+    "couleurs": [
+      "corail",
+      "sable",
+      "vert"
+    ],
+    "lancement": "2026-11-17",
+    "heure": "18h30",
+    "zone": "Paris · Île-de-France",
+    "finOffre": "1er mars 2027",
+    "hashtagsMax": 5,
+    "hashtagsFacebook": 2,
+    "motsInterdits": [
+      "gestion locative",
+      "gestion immobilière",
+      "mandat",
+      "piloter",
+      "pilotons",
+      "pilote vos",
+      "garanti",
+      "réactivité garantie",
+      "7j/7"
+    ]
+  },
+  "aLaUne": [
+    {
+      "titre": "Services",
+      "icone": "house",
+      "couleur": "sable",
+      "stories": [
+        {
+          "centre": true,
+          "label": "Nos services · un seul interlocuteur",
+          "titre": "Tout est\n**pris en charge.**",
+          "cartes": [
+            {
+              "icone": "camera",
+              "titre": "Annonce et photos"
+            },
+            {
+              "icone": "key",
+              "titre": "Accueil et clés"
+            },
+            {
+              "icone": "bed",
+              "titre": "Ménage et linge"
+            },
+            {
+              "icone": "message",
+              "titre": "Relation voyageurs"
+            },
+            {
+              "icone": "chart",
+              "titre": "Prix conseillés"
+            },
+            {
+              "icone": "filecheck",
+              "titre": "Suivi et incidents"
+            }
+          ]
+        },
+        {
+          "icone": "camera",
+          "label": "Annonce et photos",
+          "titre": "Votre annonce,\n**sur votre compte.**",
+          "points": [
+            "Photos et annonce préparées par nos soins",
+            "Livret d'accueil pour les voyageurs",
+            "Inventaire du logement",
+            "Publication après votre accord",
+            "L'annonce reste sur votre compte Airbnb ou Booking"
+          ],
+          "colonne": true
+        },
+        {
+          "icone": "key",
+          "label": "Accueil et clés",
+          "titre": "L'arrivée de vos\n**voyageurs, de A à Z.**",
+          "etapes": [
+            {
+              "titre": "Avant l'arrivée",
+              "texte": "Instructions d'accès et livret d'accueil envoyés au voyageur."
+            },
+            {
+              "titre": "Le jour J",
+              "texte": "Accueil en personne, ou arrivée autonome par boîte à clés ou serrure connectée."
+            },
+            {
+              "titre": "Pendant le séjour",
+              "texte": "Réponses par téléphone ou message, petits imprévus réglés."
+            },
+            {
+              "titre": "Au départ",
+              "texte": "Clés récupérées, ménage, logement contrôlé."
+            }
+          ]
+        },
+        {
+          "label": "Ménage et linge · avant chaque arrivée",
+          "titre": "**10 points**\ncontrôlés.",
+          "points": [
+            "Sols et surfaces nettoyés",
+            "Salle de bain impeccable",
+            "Cuisine et vaisselle propres",
+            "Lit fait, draps changés",
+            "Serviettes propres",
+            "Produits d'accueil en place",
+            "Poubelles vidées",
+            "Logement aéré",
+            "Wi-Fi et équipements testés",
+            "Clés et accès vérifiés"
+          ],
+          "alerte": [
+            "Une anomalie ?",
+            "Vous êtes prévenu sous 24 h"
+          ]
+        },
+        {
+          "label": "Au quotidien",
+          "titre": "Vous êtes informé,\n**vous validez.**",
+          "cartes": [
+            {
+              "icone": "message",
+              "titre": "Relation voyageurs",
+              "texte": "Questions et imprévus, avant et pendant le séjour."
+            },
+            {
+              "icone": "chart",
+              "titre": "Prix conseillés",
+              "texte": "Selon la saison et les événements. Vous validez."
+            },
+            {
+              "icone": "filecheck",
+              "titre": "Suivi et incidents",
+              "texte": "Relevé mensuel, coordination des interventions. Tout incident signalé sous 24 h."
+            }
+          ]
+        },
+        {
+          "label": "Démarrer avec Haveo",
+          "titre": "On démarre\n**en 4 étapes.**",
+          "etapes": [
+            {
+              "titre": "Premier échange",
+              "texte": "Sur WhatsApp ou par téléphone : votre logement et vos attentes."
+            },
+            {
+              "titre": "Visite et audit",
+              "texte": "Offerts, sur rendez-vous : potentiel de location et premières recommandations."
+            },
+            {
+              "titre": "Contrat et mise en valeur",
+              "texte": "Un contrat clair, puis photos, annonce et livret d'accueil, validés par vous."
+            },
+            {
+              "titre": "Premiers voyageurs",
+              "texte": "Accueil, ménage et suivi. Une facture claire chaque mois."
+            }
+          ],
+          "bouton": "Nous écrire",
+          "conseil": "Ajoute un sticker « Lien » vers WhatsApp (wa.me/message/JHFOQS5NLTHTO1) sous le bouton."
+        }
+      ]
+    },
+    {
+      "titre": "Offre",
+      "icone": "gift",
+      "couleur": "corail",
+      "stories": [
+        {
+          "centre": true,
+          "badge": "Offre de lancement",
+          "offre": true,
+          "texte": "sur nos honoraires de conciergerie,\npour les 5 premiers logements,\njusqu'au 1er mars 2027.",
+          "conseil": "À mettre à jour quand des places sont prises, et à retirer le 1er mars 2027 ou dès que les 5 logements sont confiés."
+        },
+        {
+          "label": "Les conditions",
+          "titre": "Testez Haveo\n**sans risque.**",
+          "cartes": [
+            {
+              "icone": "gift",
+              "titre": "Le 1er mois offert",
+              "texte": "Aucun honoraire de conciergerie sur votre premier mois de location."
+            },
+            {
+              "icone": "euro",
+              "titre": "Ensuite, 20 % des nuitées",
+              "texte": "C'est notre seul honoraire. Ménage, linge et consommables sont facturés à part, selon une grille connue à l'avance."
+            },
+            {
+              "icone": "filetext",
+              "titre": "Résiliable à tout moment",
+              "texte": "Sans pénalité, avec un simple préavis de 7 jours."
+            }
+          ],
+          "note": "Offre réservée aux 5 premiers logements confiés, un par propriétaire, jusqu'au 1er mars 2027."
+        },
+        {
+          "icone": "search",
+          "label": "Avant de démarrer",
+          "titre": "Visite et audit\n**offerts.**",
+          "points": [
+            "Visite du logement, avec vous",
+            "Potentiel de location",
+            "Prix, décoration et annonce passés en revue",
+            "Premières recommandations"
+          ],
+          "colonne": true,
+          "note": "Sur rendez-vous, après un premier échange."
+        },
+        {
+          "icone": "chart",
+          "label": "Estimation en ligne",
+          "titre": "Combien pourrait\nrapporter votre\n**logement ?**",
+          "texte": "Quelques infos sur votre logement dans notre simulateur, et vous avez une estimation mensuelle.",
+          "bouton": "Estimer mes revenus",
+          "note": "Sur notre site, gratuit.\nEstimation indicative, non contractuelle.",
+          "conseil": "Ajoute un sticker « Lien » vers le simulateur du site, juste sous le bouton."
+        },
+        {
+          "centre": true,
+          "label": "5 premiers logements · jusqu'au 1er mars 2027",
+          "titre": "**Profitez du**\n**mois offert.**",
+          "texte": "Écrivez « OFFRE » sur WhatsApp, on vous explique tout.",
+          "bouton": "Profiter du mois offert",
+          "fleche": false,
+          "conseil": "Ajoute un sticker « Lien » vers WhatsApp (wa.me/message/JHFOQS5NLTHTO1) sous le bouton."
+        }
+      ]
+    },
+    {
+      "titre": "Zone",
+      "icone": "mappin",
+      "couleur": "vert",
+      "stories": [
+        {
+          "label": "Zone d'intervention",
+          "titre": "Paris et toute\n**l'Île-de-France.**",
+          "departements": [
+            [
+              "75",
+              "Paris"
+            ],
+            [
+              "92",
+              "Hauts-de-Seine"
+            ],
+            [
+              "93",
+              "Seine-Saint-Denis"
+            ],
+            [
+              "94",
+              "Val-de-Marne"
+            ],
+            [
+              "78",
+              "Yvelines"
+            ],
+            [
+              "91",
+              "Essonne"
+            ],
+            [
+              "95",
+              "Val-d'Oise"
+            ],
+            [
+              "77",
+              "Seine-et-Marne"
+            ]
+          ]
+        },
+        {
+          "centre": true,
+          "icone": "mappin",
+          "titre": "Votre logement est\n**en Île-de-France ?**",
+          "texte": "Écrivez-nous avec le nom de votre ville : on en parle, puis on vient le visiter sur rendez-vous.",
+          "bouton": "Nous écrire",
+          "fleche": false,
+          "note": "Sur WhatsApp, en un clic",
+          "conseil": "Ajoute un sticker « Lien » vers WhatsApp (wa.me/message/JHFOQS5NLTHTO1) sous le bouton."
+        }
+      ]
+    },
+    {
+      "titre": "Contact",
+      "icone": "message",
+      "couleur": "sable",
+      "stories": [
+        {
+          "label": "Contact",
+          "titre": "Parlons de\n**votre logement.**",
+          "contacts": [
+            {
+              "icone": "whatsapp",
+              "label": "WhatsApp",
+              "valeur": "Écrivez-nous en un clic"
+            },
+            {
+              "icone": "mail",
+              "label": "E-mail",
+              "valeur": "haveo.conciergerie@gmail.com"
+            },
+            {
+              "icone": "globe",
+              "label": "Site et simulateur",
+              "valeur": "Lien en bio"
+            }
+          ],
+          "conseil": "Ajoute deux stickers « Lien » : WhatsApp (wa.me/message/JHFOQS5NLTHTO1) sur la ligne WhatsApp, et le site sur la ligne « Site et simulateur »."
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "presentation",
+      "modele": "presentation",
+      "jour": 0,
+      "contenu": {
+        "label": "Conciergerie · location courte durée",
+        "titre": "**Vous louez.**\nHaveo s'occupe du reste.",
+        "texte": "On prend en charge le quotidien de votre location courte durée, à Paris et dans toute l'Île-de-France. Vous gardez la main sur votre logement, vos prix et vos revenus.",
+        "puces": [
+          "Accueil",
+          "Ménage",
+          "Linge",
+          "Annonce",
+          "Voyageurs",
+          "Suivi"
+        ],
+        "bouton": "Estimer mes revenus",
+        "note": "Simulateur gratuit, sans engagement"
+      },
+      "legende": [
+        "Louer son logement en courte durée, c'est souvent répondre aux messages des voyageurs le dimanche soir.",
+        "",
+        "Haveo se lance cette semaine pour vous rendre ces soirées. Nous sommes une conciergerie à Paris et dans toute l'Île-de-France, et nous prenons le relais sur le quotidien : l'accueil de vos voyageurs, le ménage et le linge entre deux séjours, l'annonce, les petits imprévus.",
+        "",
+        "→ Pour commencer, regardez ce que votre logement pourrait rapporter avec notre simulateur gratuit : {lien}. Ou écrivez-nous en message privé, on en parle."
+      ],
+      "hashtags": [
+        "conciergerieparis",
+        "conciergerieairbnb",
+        "locationcourteduree",
+        "airbnbparis",
+        "iledefrance"
+      ],
+      "alt": "Visuel corail Haveo. Titre : Vous louez. Haveo s'occupe du reste. Conciergerie pour la location courte durée à Paris et en Île-de-France : accueil, ménage, linge, annonce, voyageurs et suivi. Bouton : estimer mes revenus.",
+      "contrat": "préambule, art. 3, art. 4"
+    },
+    {
+      "id": "services",
+      "modele": "grille",
+      "jour": 0,
+      "contenu": {
+        "label": "Nos services",
+        "titre": "Un seul interlocuteur,\n**tout est pris en charge.**",
+        "cartes": [
+          {
+            "icone": "camera",
+            "titre": "Annonce et photos",
+            "texte": "Photos et annonce préparées, publiées après votre accord."
+          },
+          {
+            "icone": "key",
+            "titre": "Accueil et clés",
+            "texte": "Accueil en personne ou arrivée autonome."
+          },
+          {
+            "icone": "bed",
+            "titre": "Ménage et linge",
+            "texte": "Ménage contrôlé et linge changé à chaque départ."
+          },
+          {
+            "icone": "message",
+            "titre": "Relation voyageurs",
+            "texte": "Questions et imprévus, avant et pendant le séjour."
+          },
+          {
+            "icone": "chart",
+            "titre": "Prix conseillés",
+            "texte": "Selon la saison et les événements. Vous validez."
+          },
+          {
+            "icone": "filecheck",
+            "titre": "Suivi et incidents",
+            "texte": "Relevé mensuel et coordination des interventions."
+          }
+        ]
+      },
+      "carrousel": {
+        "label": "Nos services",
+        "images": [
+          {
+            "icone": "camera",
+            "titre": "Annonce\n**et photos.**",
+            "texte": "Préparées par nos soins, publiées après votre accord.",
+            "points": [
+              "Photos du logement",
+              "Titre et description rédigés",
+              "Livret d'accueil et inventaire",
+              "L'annonce reste sur votre compte"
+            ]
+          },
+          {
+            "icone": "key",
+            "titre": "Accueil\n**et clés.**",
+            "texte": "En personne ou arrivée autonome : le mode d'accès est choisi avec vous.",
+            "points": [
+              "Instructions d'accès envoyées avant l'arrivée",
+              "Boîte à clés ou serrure connectée",
+              "Clés récupérées au départ"
+            ]
+          },
+          {
+            "icone": "bed",
+            "titre": "Ménage\n**et linge.**",
+            "texte": "Ménage contrôlé et linge changé à chaque départ.",
+            "points": [
+              "10 points contrôlés avant chaque arrivée",
+              "Draps et serviettes propres",
+              "Produits d'accueil en place"
+            ]
+          },
+          {
+            "icone": "message",
+            "titre": "Relation\n**voyageurs.**",
+            "texte": "Questions et imprévus, avant et pendant le séjour.",
+            "points": [
+              "Réponses par téléphone ou message",
+              "Petits imprévus réglés",
+              "Tout incident vous est signalé sous 24 h"
+            ]
+          },
+          {
+            "icone": "chart",
+            "titre": "Prix\n**conseillés.**",
+            "texte": "Selon la saison, les week-ends et les événements.",
+            "points": [
+              "Vous fixez la grille de prix",
+              "Nos ajustements restent dans ces limites",
+              "Vous gardez la main sur votre calendrier"
+            ]
+          },
+          {
+            "icone": "filecheck",
+            "titre": "Suivi\n**et incidents.**",
+            "texte": "Relevé mensuel et coordination des interventions.",
+            "points": [
+              "Une facture détaillée chaque mois, séjour par séjour",
+              "Tout incident vous est signalé sous 24 h",
+              "Les interventions sont coordonnées avec vous"
+            ]
+          }
+        ],
+        "fin": {
+          "label": "Nos services",
+          "titre": "Un seul interlocuteur,\n**pour tout.**",
+          "texte": "Vous choisissez les services dont votre logement a besoin.",
+          "bouton": "Nous écrire",
+          "note": "En message privé ou sur WhatsApp"
+        }
+      },
+      "legende": [
+        "Six services, un seul interlocuteur pour votre location courte durée.",
+        "",
+        "Faites défiler, chaque image détaille un service.",
+        "",
+        "Louer en courte durée, c'est souvent jongler entre un photographe, une équipe de ménage, une blanchisserie, un artisan quand quelque chose casse, et des voyageurs qui écrivent à toute heure. Avec Haveo, vous avez un seul contact pour tout ça. On coordonne le reste, et vous recevez chaque mois le relevé de ce qui s'est passé.",
+        "",
+        "→ Votre logement est à Paris ou en Île-de-France ? Écrivez-nous en message privé ou sur WhatsApp : {lien}."
+      ],
+      "hashtags": [
+        "conciergerieparis",
+        "conciergerieairbnb",
+        "locationcourteduree",
+        "airbnbparis",
+        "proprietaire"
+      ],
+      "alt": "Visuel beige Haveo. Titre : Un seul interlocuteur, tout est pris en charge. Six cartes numérotées : annonce et photos, accueil et clés, ménage et linge, relation voyageurs, prix conseillés, suivi et incidents.",
+      "contrat": "art. 3"
+    },
+    {
+      "id": "accueil",
+      "modele": "etapes",
+      "jour": 0,
+      "contenu": {
+        "label": "Accueil et clés",
+        "titre": "L'arrivée de vos\n**voyageurs, de A à Z.**",
+        "etapes": [
+          {
+            "titre": "Avant l'arrivée",
+            "texte": "Codes, instructions et vidéo du trajet jusqu'à la porte, envoyés au voyageur."
+          },
+          {
+            "titre": "Le jour J",
+            "texte": "Arrivée autonome, par boîte à clés ou serrure connectée."
+          },
+          {
+            "titre": "Pendant le séjour",
+            "texte": "Réponses par téléphone ou message, et petits imprévus réglés."
+          },
+          {
+            "titre": "Au départ",
+            "texte": "Ménage et logement contrôlé. Tout incident vous est signalé sous 24 h."
+          }
+        ],
+        "encadre": "Un accueil en personne reste possible si votre logement le demande."
+      },
+      "legende": [
+        "L'arrivée donne le ton de tout le séjour. Voici comment nous la préparons pour vos voyageurs.",
+        "",
+        "1. Avant l'arrivée : instructions d'accès et livret d'accueil envoyés au voyageur",
+        "2. Le jour J : arrivée autonome, par boîte à clés ou serrure connectée",
+        "3. Pendant le séjour : réponses par téléphone ou message, petits imprévus réglés",
+        "4. Au départ : clés récupérées, ménage, logement contrôlé",
+        "",
+        "Tout incident vous est signalé sous 24 h. Le mode d'accès, lui, est choisi avec vous, selon votre logement.",
+        "",
+        "→ Parlez-nous de votre logement en message privé."
+      ],
+      "hashtags": [
+        "conciergerieparis",
+        "accueilvoyageurs",
+        "remisedescles",
+        "airbnbparis",
+        "locationcourteduree"
+      ],
+      "alt": "Visuel vert Haveo. Titre : L'arrivée de vos voyageurs, de A à Z. Quatre étapes : avant l'arrivée, codes, instructions et vidéo du trajet ; le jour J, arrivée autonome par boîte à clés ou serrure connectée ; pendant le séjour ; au départ. Tout incident est signalé sous 24 heures.",
+      "contrat": "art. 3, art. 5 (24 h), annexe 3"
+    },
+    {
+      "id": "checklist",
+      "modele": "checklist",
+      "jour": 2,
+      "contenu": {
+        "label": "Ménage et contrôle",
+        "titre": "**Avant chaque arrivée,**\n10 points contrôlés.",
+        "points": [
+          "Sols et surfaces nettoyés",
+          "Salle de bain impeccable",
+          "Cuisine et vaisselle propres",
+          "Lit fait, draps changés",
+          "Serviettes propres",
+          "Produits d'accueil en place",
+          "Poubelles vidées",
+          "Logement aéré",
+          "Wi-Fi et équipements testés",
+          "Clés et accès vérifiés"
+        ],
+        "alerte": [
+          "Une anomalie ?",
+          "Vous êtes prévenu sous 24 h"
+        ]
+      },
+      "legende": [
+        "Des cheveux dans la douche, un Wi-Fi en panne, une poubelle pleine, et c'est une étoile en moins sur votre avis Airbnb.",
+        "",
+        "Avant chaque arrivée, nous faisons le tour de votre logement et vérifions plus de 10 points, de la salle de bain au Wi-Fi, pour que vos voyageurs trouvent tout en ordre en poussant la porte. Les principaux sont sur l'image.",
+        "",
+        "Si nous remarquons un problème, une ampoule grillée ou un appareil en panne, vous êtes prévenu sous 24 h.",
+        "",
+        "Propriétaires, lequel de ces points vous prend le plus de temps quand vous faites tout vous-même ? Dites-le-nous en commentaire."
+      ],
+      "hashtags": [
+        "menageairbnb",
+        "conciergerieparis",
+        "airbnbparis",
+        "locationcourteduree",
+        "proprietaire"
+      ],
+      "alt": "Visuel corail Haveo. Titre : Avant chaque arrivée, 10 points contrôlés. Liste : sols, salle de bain, cuisine, lit, serviettes, produits d'accueil, poubelles, aération, wifi et équipements, clés et accès. Une anomalie : vous êtes prévenu sous 24 heures.",
+      "contrat": "art. 3 (ménage et linge, consommables), art. 5 (24 h)"
+    },
+    {
+      "id": "offre",
+      "modele": "offre",
+      "jour": 5,
+      "contenu": {
+        "badge": "Offre de lancement · 5 premiers logements",
+        "sousTitre": "sur nos honoraires de conciergerie",
+        "points": [
+          {
+            "titre": "Vous testez sans risque",
+            "texte": "Aucun honoraire de conciergerie le premier mois de location."
+          },
+          {
+            "titre": "Résiliable à tout moment",
+            "texte": "Sans pénalité, avec un simple préavis de 7 jours."
+          },
+          {
+            "titre": "Visite et audit offerts",
+            "texte": "Sur rendez-vous, avant de démarrer."
+          }
+        ],
+        "bouton": "Profiter du mois offert",
+        "note": "Pour les 5 premiers logements confiés (un par propriétaire), jusqu'au 1er mars 2027. Ensuite : 20 % des nuitées. Ménage, linge et consommables à part."
+      },
+      "legende": [
+        "Confier son logement à quelqu'un, la première fois, ça demande de la confiance.",
+        "",
+        "Alors pour nos 5 premiers logements, on vous laisse juger sur pièce : le premier mois de location, vous ne payez aucun honoraire de conciergerie. Si ça ne vous convient pas, vous arrêtez quand vous voulez, sans pénalité, avec un préavis de 7 jours.",
+        "",
+        "Et avant de commencer, on vient voir votre logement avec vous, sur rendez-vous. La visite et l'audit sont offerts.",
+        "",
+        "Conditions : offre réservée aux 5 premiers logements confiés, un par propriétaire{finOffre}. Ensuite, nos honoraires sont de 20 % du montant des nuitées. Le ménage, le linge et les consommables sont facturés à part, selon une grille communiquée à l'avance.",
+        "",
+        "→ Pour réserver l'une des 5 places, écrivez « OFFRE » en message privé ou sur WhatsApp : {lien}."
+      ],
+      "hashtags": [
+        "conciergerieparis",
+        "conciergerieairbnb",
+        "locationcourteduree",
+        "airbnbparis",
+        "offredelancement"
+      ],
+      "alt": "Visuel beige Haveo. 1er mois offert sur nos honoraires de conciergerie. Vous testez sans risque, résiliable à tout moment avec 7 jours de préavis, visite et audit offerts sur rendez-vous. Offre réservée aux 5 premiers logements confiés, un par propriétaire, jusqu'au 1er mars 2027. Ensuite 20 % du montant des nuitées.",
+      "contrat": "art. 8.2, 8.3, 9, 10, art. 3 (audit)"
+    },
+    {
+      "id": "mythes",
+      "modele": "mythes",
+      "jour": 7,
+      "contenu": {
+        "badge": "Location courte durée",
+        "titre": "Mythe ou\n**réalité ?**",
+        "texte": "5 idées reçues des propriétaires, vraies ou fausses.",
+        "mythes": [
+          {
+            "phrase": "La location courte durée ne fonctionne que dans les zones touristiques.",
+            "verdict": "faux",
+            "explication": "Déplacements professionnels, salons, visites en famille, week-ends au calme : en Île-de-France, on voyage pour bien d'autres raisons que le tourisme. Un logement bien desservi a toute sa place sur Airbnb. On évalue avec vous le potentiel du vôtre."
+          },
+          {
+            "phrase": "Les voyageurs Airbnb font la fête dans les logements.",
+            "verdict": "faux",
+            "explication": "Airbnb interdit les fêtes. Et on peut aller plus loin avec un capteur de bruit, sans micro ni caméra : si le volume monte, on est prévenus et on intervient."
+          },
+          {
+            "phrase": "La courte durée rapporte toujours plus que la location classique.",
+            "verdict": "depend",
+            "explication": "Le quartier, la saison et le type de logement changent tout. C'est pour ça qu'on commence par une estimation de vos revenus, puis une étude de marché de votre logement."
+          },
+          {
+            "phrase": "On ne peut pas louer sa résidence principale en courte durée.",
+            "verdict": "faux",
+            "explication": "Vous pouvez la louer jusqu'à 120 jours par an, et certaines villes, comme Paris, ont baissé la limite à 90 jours. On vérifie avec vous les règles de votre commune."
+          },
+          {
+            "phrase": "Pour louer en courte durée, il faut être disponible tout le temps.",
+            "verdict": "vrai",
+            "explication": "Arrivées, ménage, messages des voyageurs : c'est un vrai travail. Sauf si on s'en occupe pour vous."
+          }
+        ],
+        "fin": {
+          "label": "À vous",
+          "titre": "Une autre idée reçue\n**en tête ?**",
+          "texte": "Posez-la en commentaire, on y répondra dans un prochain post.",
+          "bouton": "Commenter",
+          "fleche": false
+        }
+      },
+      "legende": [
+        "Vous louez déjà, ou vous y pensez ? Voici 5 idées reçues qu'on entend souvent sur la location courte durée.",
+        "",
+        "Faites défiler pour découvrir les réponses.",
+        "",
+        "Laquelle vous pensiez vraie ? Dites-le-nous en commentaire, et posez-nous les questions qui vous trottent dans la tête : on y répondra dans un prochain post."
+      ],
+      "hashtags": [
+        "locationcourteduree",
+        "conciergerieparis",
+        "airbnbparis",
+        "proprietaire",
+        "conciergerieairbnb"
+      ],
+      "alt": "Carrousel vert Haveo, Mythe ou réalité ? Cinq idées reçues sur la location courte durée : ça ne fonctionne que dans les zones touristiques (faux), voyageurs qui font la fête (faux), ça rapporte toujours plus (ça dépend), résidence principale impossible à louer (faux, jusqu'à 120 jours par an, 90 à Paris), disponible tout le temps (vrai, sauf si on s'en occupe pour vous).",
+      "contrat": ""
+    },
+    {
+      "id": "entre-deux-voyageurs",
+      "modele": "coulisses",
+      "jour": 9,
+      "contenu": {
+        "badge": "Les coulisses",
+        "titre": "11 h → 16 h.",
+        "texte": "Ce qui se passe **entre deux voyageurs.**",
+        "debut": "11 h",
+        "fin_heure": "16 h",
+        "duree": "5 heures",
+        "etapes": [
+          {
+            "repere": "11 h",
+            "icone": "key",
+            "titre": "Le voyageur\n**part.**",
+            "texte": "Il laisse les clés dans la boîte. On fait le tour du logement pour vérifier son état."
+          },
+          {
+            "repere": "01",
+            "icone": "house",
+            "titre": "Le ménage,\n**pièce par pièce.**",
+            "texte": "Salle de bain, cuisine, sols, poubelles. Rien n'est laissé de côté."
+          },
+          {
+            "repere": "02",
+            "icone": "bed",
+            "titre": "Le linge\n**changé.**",
+            "texte": "Draps et serviettes propres, lit refait comme dans une chambre d'hôtel."
+          },
+          {
+            "repere": "03",
+            "icone": "filecheck",
+            "titre": "Le dernier\n**contrôle.**",
+            "texte": "Plus de 10 points vérifiés, produits d'accueil en place, Wi-Fi testé."
+          },
+          {
+            "repere": "04",
+            "icone": "camera",
+            "titre": "L'état des lieux\n**en photos.**",
+            "texte": "Photos et vidéos horodatées après chaque départ. En cas de casse ou de litige, c'est nous qui montons le dossier et faisons la réclamation auprès de la plateforme."
+          },
+          {
+            "repere": "16 h",
+            "icone": "check",
+            "titre": "Le logement\n**est prêt.**",
+            "texte": "Le voyageur suivant a reçu ses codes. Il n'a plus qu'à pousser la porte."
+          }
+        ],
+        "fin": {
+          "label": "Propriétaires",
+          "titre": "Vous faites encore\n**tout ça vous-même ?**",
+          "texte": "On peut s'en occuper pour vous, à Paris et dans toute l'Île-de-France.",
+          "bouton": "Nous écrire",
+          "note": "En message privé ou sur WhatsApp"
+        }
+      },
+      "legende": [
+        "11 h, le voyageur part. 16 h, le suivant arrive. Entre les deux, cinq heures pour que tout soit parfait.",
+        "",
+        "Faites défiler pour voir ce qui se passe pendant ce temps : le ménage pièce par pièce, le linge changé, un dernier contrôle, puis l'état des lieux en photos, avant que le voyageur suivant ne pousse la porte.",
+        "",
+        "→ Vous préférez ne plus vous en occuper ? Écrivez-nous en message privé ou sur WhatsApp : {lien}."
+      ],
+      "hashtags": [
+        "menageairbnb",
+        "conciergerieparis",
+        "airbnbparis",
+        "locationcourteduree",
+        "proprietaire"
+      ],
+      "alt": "Carrousel corail Haveo, 11 h à 16 h, ce qui se passe entre deux voyageurs : départ du voyageur et état des lieux, ménage pièce par pièce, linge changé, dernier contrôle de plus de 10 points, état des lieux en photos et vidéos horodatées, avec la réclamation gérée par Haveo en cas de litige, logement prêt pour le voyageur suivant.",
+      "contrat": "art. 3 (ménage et linge, consommables), art. 5"
+    },
+    {
+      "id": "estimation",
+      "modele": "estimation",
+      "jour": 12,
+      "contenu": {
+        "badge": "Estimation gratuite",
+        "titre": "Combien pourrait rapporter votre **logement ?**",
+        "semaine": [
+          [
+            "Lun",
+            95,
+            "basse"
+          ],
+          [
+            "Mar",
+            98,
+            "basse"
+          ],
+          [
+            "Mer",
+            105,
+            "basse"
+          ],
+          [
+            "Jeu",
+            110,
+            "moyenne"
+          ],
+          [
+            "Ven",
+            145,
+            "moyenne"
+          ],
+          [
+            "Sam",
+            180,
+            "forte"
+          ],
+          [
+            "Dim",
+            140,
+            "moyenne"
+          ]
+        ],
+        "exemple": "Exemple illustratif : les prix varient selon le logement et la période.",
+        "outils": [
+          {
+            "icone": "chart",
+            "titre": "Simulateur en ligne",
+            "texte": "Quelques infos sur votre logement, une estimation mensuelle."
+          },
+          {
+            "icone": "search",
+            "titre": "Visite et audit",
+            "texte": "Offerts, sur rendez-vous : potentiel, prix, décoration et annonce."
+          }
+        ],
+        "bouton": "Estimer mes revenus",
+        "note": "Gratuit, sans engagement.\nEstimation indicative, non contractuelle."
+      },
+      "legende": [
+        "Combien pourrait rapporter votre logement en location courte durée ?",
+        "",
+        "Avant de décider quoi que ce soit, vous avez le droit d'avoir un chiffre. Notre simulateur vous en donne un à partir de quelques informations sur votre logement : une estimation mensuelle, gratuite, sans avoir besoin de nous parler.",
+        "",
+        "Si ce chiffre vous donne envie d'aller plus loin, on vient voir votre logement sur rendez-vous pour l'affiner avec vous : les prix, la décoration, l'annonce.",
+        "",
+        "→ Estimez vos revenus : {lien}.",
+        "",
+        "Estimation indicative et non contractuelle, sans garantie de revenus. Les prix du visuel sont un exemple."
+      ],
+      "hashtags": [
+        "conciergerieparis",
+        "airbnbparis",
+        "locationcourteduree",
+        "proprietaire",
+        "investissementlocatif"
+      ],
+      "alt": "Visuel beige Haveo. Titre : Combien pourrait rapporter votre logement ? Exemple de semaine type avec des prix de 95 à 180 euros la nuit selon le jour. Simulateur en ligne, puis visite et audit offerts sur rendez-vous. Bouton : estimer mes revenus.",
+      "contrat": "art. 3 (audit), art. 13 (pas de garantie de revenus)"
+    },
+    {
+      "id": "zone",
+      "modele": "zone",
+      "jour": 14,
+      "contenu": {
+        "label": "Zone d'intervention",
+        "titre": "Paris et toute\n**l'Île-de-France.**",
+        "departements": [
+          [
+            "75",
+            "Paris"
+          ],
+          [
+            "92",
+            "Hauts-de-Seine"
+          ],
+          [
+            "93",
+            "Seine-Saint-Denis"
+          ],
+          [
+            "94",
+            "Val-de-Marne"
+          ],
+          [
+            "78",
+            "Yvelines"
+          ],
+          [
+            "91",
+            "Essonne"
+          ],
+          [
+            "95",
+            "Val-d'Oise"
+          ],
+          [
+            "77",
+            "Seine-et-Marne"
+          ]
+        ],
+        "encadre": "Votre logement est en Île-de-France ? Écrivez-nous avec le nom de votre ville."
+      },
+      "legende": [
+        "Paris, mais aussi Versailles, Saint-Denis, Créteil ou Évry : Haveo intervient dans toute l'Île-de-France.",
+        "",
+        "Nous venons à Paris (75) comme dans les Hauts-de-Seine (92), la Seine-Saint-Denis (93), le Val-de-Marne (94), les Yvelines (78), l'Essonne (91), le Val-d'Oise (95) et la Seine-et-Marne (77). Votre logement est dans l'un de ces départements ? On en parle d'abord, puis on vient le visiter sur rendez-vous.",
+        "",
+        "→ Écrivez-nous en message privé avec le nom de votre ville."
+      ],
+      "hashtags": [
+        "conciergerieparis",
+        "conciergerieairbnb",
+        "airbnbparis",
+        "iledefrance",
+        "hautsdeseine"
+      ],
+      "alt": "Visuel vert Haveo. Titre : Paris et toute l'Île-de-France. Les huit départements desservis : Paris 75, Hauts-de-Seine 92, Seine-Saint-Denis 93, Val-de-Marne 94, Yvelines 78, Essonne 91, Val-d'Oise 95, Seine-et-Marne 77.",
+      "contrat": "préambule (zone)",
+      "statut": "proposition"
+    },
+    {
+      "id": "logement-exemple",
+      "modele": "logement",
+      "jour": 16,
+      "contenu": {
+        "couverture": "../images/hero-accueil.jpg",
+        "label": "[Quartier, ville]",
+        "titre": "[Type de logement], **prêt à accueillir.**",
+        "texte": "[Une phrase sur le logement : surface, voyageurs, ce qui le rend agréable.]",
+        "photos": [
+          {
+            "fichier": "../images/photographie-decoration.jpg",
+            "piece": "[Pièce]"
+          },
+          {
+            "fichier": "../images/menage-linge.jpg",
+            "piece": "[Pièce]"
+          },
+          {
+            "fichier": "../images/arrivees-departs.jpg",
+            "piece": "[Pièce]"
+          }
+        ],
+        "fin": {
+          "label": "Propriétaires",
+          "titre": "Et si c'était\n**votre logement ?**",
+          "texte": "Estimez ce que pourrait rapporter le vôtre, puis on en parle.",
+          "bouton": "Estimer mes revenus",
+          "note": "Simulateur gratuit"
+        }
+      },
+      "legende": [
+        "[Une phrase d'accroche sur le logement.] Faites défiler pour la visite →",
+        "",
+        "[2 ou 3 lignes : le logement, et ce que Haveo a fait pour lui.]",
+        "",
+        "→ Votre logement pourrait être le prochain : {lien}."
+      ],
+      "hashtags": [
+        "conciergerieparis",
+        "airbnbparis",
+        "locationcourteduree"
+      ],
+      "alt": "[Description de la photo de couverture.]",
+      "contrat": "",
+      "statut": "exemple"
+    }
+  ],
+  "suite": {
+    "titre": "Les 4 semaines après le lancement",
+    "piliers": [
+      {
+        "nom": "Logements et coulisses",
+        "part": 35,
+        "texte": "Vos logements en carrousel, la préparation d'un logement, la remise des clés. Ce qui montre le travail réel."
+      },
+      {
+        "nom": "Conseils aux propriétaires",
+        "part": 35,
+        "texte": "Démarches, annonce, saisons, plateformes. Des posts que l'on enregistre pour plus tard."
+      },
+      {
+        "nom": "Questions fréquentes",
+        "part": 20,
+        "texte": "Une question de propriétaire, une réponse claire et conforme au contrat."
+      },
+      {
+        "nom": "Offre et contact",
+        "part": 10,
+        "texte": "Le mois offert, l'estimation, WhatsApp. Jamais deux fois de suite."
+      }
+    ],
+    "calendrier": [
+      {
+        "jour": 16,
+        "pilier": "Conseils aux propriétaires",
+        "format": "Carrousel",
+        "sujet": "Louer en courte durée en Île-de-France : ce qu'il faut vérifier avant de se lancer",
+        "accroche": "Avant de mettre votre logement sur Airbnb, trois choses à vérifier.",
+        "preparer": "Enregistrement en mairie, règlement de copropriété, durée de location autorisée pour une résidence principale. Vérifier les règles de la commune avant de publier."
+      },
+      {
+        "jour": 19,
+        "pilier": "Logements et coulisses",
+        "format": "Reel",
+        "grille": false,
+        "sujet": "Un logement prêt pour les voyageurs suivants, en accéléré",
+        "accroche": "Entre deux voyageurs, voici ce que nous faisons.",
+        "preparer": "Filmer au téléphone, à la verticale : ménage, lit, serviettes, produits d'accueil. 20 à 30 secondes, avec du texte à l'écran."
+      },
+      {
+        "jour": 21,
+        "pilier": "Questions fréquentes",
+        "format": "Carrousel",
+        "sujet": "Faut-il être là pour l'arrivée des voyageurs ?",
+        "accroche": "Faut-il être là quand vos voyageurs arrivent ? Non, et voici comment ça se passe.",
+        "preparer": "Accueil en personne ou arrivée autonome (boîte à clés, serrure connectée), choisi avec le propriétaire."
+      },
+      {
+        "jour": 23,
+        "pilier": "Logements et coulisses",
+        "format": "Carrousel logement",
+        "sujet": "Votre premier logement Haveo",
+        "accroche": "[Quartier] : [type de logement], prêt à accueillir.",
+        "preparer": "Modèle « logement » de l'outil, avec les vraies photos. Pas encore de logement ? Remplacer par le livret d'accueil, page par page."
+      },
+      {
+        "jour": 28,
+        "pilier": "Conseils aux propriétaires",
+        "format": "Carrousel",
+        "sujet": "Airbnb ou Booking : ce qui change pour un propriétaire",
+        "accroche": "Airbnb ou Booking ? Les différences qui comptent pour un propriétaire.",
+        "preparer": "Paiement, annulations, voyageurs, frais. Vérifier les conditions actuelles des deux plateformes avant de publier."
+      },
+      {
+        "jour": 30,
+        "pilier": "Logements et coulisses",
+        "format": "Reel",
+        "grille": false,
+        "sujet": "La remise des clés, en vrai",
+        "accroche": "Comment vos voyageurs entrent dans le logement.",
+        "preparer": "Filmer une boîte à clés ou une serrure connectée, sans montrer de code ni d'adresse."
+      },
+      {
+        "jour": 35,
+        "pilier": "Conseils aux propriétaires",
+        "format": "Carrousel",
+        "sujet": "Fêtes et grands événements à Paris : préparer son calendrier et ses prix",
+        "accroche": "Les dates où Paris se remplit se préparent des semaines à l'avance.",
+        "preparer": "Prix conseillés selon la saison et les événements, validés par le propriétaire. Aucun chiffre inventé."
+      },
+      {
+        "jour": 40,
+        "pilier": "Offre et contact",
+        "format": "Post",
+        "sujet": "Rappel : le mois offert, pour les 5 premiers logements, jusqu'au 1er mars 2027",
+        "accroche": "Plus que [X] places sur 5 pour le mois offert, jusqu'au 1er mars.",
+        "preparer": "Reprendre le visuel du post 5. Indiquer le nombre exact de places restantes, seulement s'il est vrai."
+      }
+    ],
+    "reels": "Pour chaque Reel, décoche « Afficher dans la grille du profil » au moment de publier : il reste visible dans l'onglet Reels sans prendre de case, et l'ordre des couleurs de la grille ne bouge pas.",
+    "stories": [
+      "Sondage : « Vous louez déjà en courte durée ? Oui / Pas encore »",
+      "Boîte à questions : « Votre question sur la location courte durée »",
+      "Coulisses : un logement prêt, un lit fait, un trousseau de clés",
+      "Chaque nouveau post repartagé en story, avec un sticker « Lien » vers l'estimation"
+    ],
+    "routine": [
+      "Répondre à tous les commentaires et messages, surtout dans l'heure qui suit une publication",
+      "Commenter 5 posts de comptes du quartier (commerces, associations, vie locale) avec une vraie remarque",
+      "Une fois par semaine : noter les 3 posts les plus enregistrés et partagés, et les messages reçus"
+    ],
+    "mesure": [
+      "Enregistrements et partages, plus parlants que les « j'aime »",
+      "Messages reçus et clics sur le lien",
+      "Visites du profil",
+      "Demandes d'estimation et de visite venues d'Instagram ou de Facebook"
+    ]
+  }
+}
