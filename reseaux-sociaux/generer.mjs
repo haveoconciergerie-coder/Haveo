@@ -122,6 +122,17 @@ function legende(p, reseau) {
   return typo(corps) + (tags.length ? '\n\n' + tags.map((h) => '#' + h).join(' ') : '');
 }
 
+// Une même photo ne doit jamais servir de première image à deux posts
+{
+  const vues = new Map();
+  d.posts.forEach((p, i) => {
+    const ph = p.contenu && p.contenu.images && p.contenu.images[0] && p.contenu.images[0].photo;
+    if (!ph) return;
+    if (vues.has(ph)) err(`Post ${i + 1} (${p.id}) : même première photo que le post ${vues.get(ph)} (${ph})`);
+    else vues.set(ph, i + 1);
+  });
+}
+
 const posts = d.posts.map((p, i) => {
   const numero = i + 1;
   // Les posts « edito » (nouvelle direction, depuis le post 7) sont blancs ; les premiers gardent le cycle de couleurs
