@@ -1,5 +1,6 @@
 <meta charset="utf-8">
 <title>Haveo Instagram</title>
+<meta name="claude:search" content="Aperçu des posts Instagram et Facebook de la conciergerie Haveo : grille du profil, carrousels, légendes à copier et stories à la une. On parcourt chaque visuel, on copie la légende et on enregistre les images. Style éditorial blanc avec photos d’intérieurs et de Paris.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
@@ -218,12 +219,12 @@ h2{font-size:22px;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
 
     <main>
       <section class="block">
-        <h2>Le code couleur de la grille</h2>
-        <p class="lede">Chaque post prend la couleur suivante, dans cet ordre, puis on recommence. Le post le plus récent s'affiche en haut à gauche et pousse les autres d'une case. Comme il y a 3 couleurs et 3 colonnes, chaque colonne garde une seule couleur, quel que soit le nombre de posts. Fais défiler la grille à gauche pour le voir.</p>
+        <h2>Le style de la grille</h2>
+        <p class="lede">Les 6 premiers posts suivent le cycle corail, beige, vert. Depuis le post 7, tous les posts sont blancs et épurés, avec de vraies photos : la grille gagne en clarté à mesure que la série avance. Fais défiler la grille à gauche pour le voir.</p>
         <div class="rule" id="rule"></div>
         <ul class="tips">
-          <li>Ne supprime pas, n'archive pas et n'épingle pas de post : un post qui sort de la suite décale toutes les couleurs.</li>
-          <li>Une vraie photo de logement prend sa place dans la suite comme les autres : utilise le modèle photo, son cadre a la couleur du tour.</li>
+          <li>Publie un post tous les 2 jours, vers 18 h 30. Alterne les sujets : conseils, coulisses, questions fréquentes, offre.</li>
+          <li>Les photos viennent d'Unsplash (libres de droit) en attendant tes logements. Ne les présente jamais comme des logements gérés par Haveo ; remplace-les par tes propres photos dès que possible.</li>
           <li>Le profil recadre chaque post en 3:4 (un peu moins large). Les visuels gardent une marge, rien n'est coupé.</li>
           <li>Visuels en 1080 × 1350 (4:5), le format qui prend le plus de place dans le fil, sur Instagram comme sur Facebook.</li>
         </ul>
@@ -340,7 +341,7 @@ function grille(n) {
   for (let r = vus.length % 3 ? 3 - vus.length % 3 : 0; r > 0; r--) g.append(el('div', { class: 'empty' }));
   const colonnes = [0, 1, 2].map((k) => D.posts[n - 1 - k] ? coul[D.posts[n - 1 - k].couleur] : null);
   $('#cols').replaceChildren(...colonnes.map((c) => el('span', { style: `background:${c ? c.hex : 'transparent'};${c && c.id === 'sable' ? 'box-shadow:inset 0 0 0 1px var(--line)' : ''}` })));
-  const prochain = D.couleurs[n % D.couleurs.length];
+  const prochain = D.couleurs.find((c) => c.id === 'blanc') || D.couleurs[n % D.couleurs.length];
   $('#sim-txt').textContent = `Colonnes : ${colonnes.filter(Boolean).map((c) => c.nom.toLowerCase()).join(', ')}. Le prochain post (n° ${n + 1}) sera ${prochain.nom.toLowerCase()}.`
     + (n === nbPublies && n % 3 === 0 ? ' La grille est complète : ' + n / 3 + ' lignes pleines.' : '');
 }

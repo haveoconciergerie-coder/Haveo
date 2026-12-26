@@ -104,3 +104,16 @@ Il signale aussi : une accroche de plus de 125 caractères, un texte entre croch
 ## Prérequis
 
 Node 18 ou plus, Playwright (`npm i -g playwright`) et une connexion pour la police Plus Jakarta Sans. Les logos viennent de `brand/logo/`.
+
+## Style « edito » (depuis le post 7)
+
+Fond blanc, titres en Instrument Serif avec un mot en italique corail (`**mot**`), vraies photos, logo Haveo en haut et en pied.
+Chaque post `edito` est un carrousel : `contenu.rubrique` (petit titre en haut) et `contenu.images`, une liste d'images de cinq types :
+
+- `couv` : photo puis grand titre (`photo`, `titre`, `texte`) ;
+- `photo` : photo plein cadre avec encart blanc (`photo`, `kicker`, `titre`, `texte`) ;
+- `split` : photo en haut, texte dessous (`photo`, `kicker`, `num`, `titre`, `texte`) ;
+- `texte` : texte seul (`num`, `kicker`, `titre`, `texte`, `liste`) ;
+- `fin` : appel à l'action (`titre`, `texte`, `cta`, `note`).
+
+`cadrage` (ex. `center 30%`) règle la partie visible de la photo. Les photos sont dans `photos/unsplash/` (voir `CREDITS.md`) : à remplacer par de vraies photos de logements Haveo dès que possible.
