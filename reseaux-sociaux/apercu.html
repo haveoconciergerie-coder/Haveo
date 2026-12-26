@@ -338,12 +338,12 @@ $('#ph-bio').append(el('span', { class: 'n' }, D.profil.nom), D.profil.bio + '\n
 D.unes.forEach((u, i) => $('#ph-unes').append(el('button', { class: 'ph-une', type: 'button', onclick: () => ouvrir(i, 0) }, el('span', {}, el('img', { src: 'a-la-une/' + u.fichier, alt: '' })), u.titre)));
 
 const range = $('#n');
-range.max = D.posts.length;
+range.max = publies.length;
 function grille(n) {
-  n = Math.max(1, Math.min(D.posts.length, n));
+  n = Math.max(1, Math.min(publies.length, n));
   range.value = n; $('#n-val').textContent = n; $('#ph-n').textContent = n;
   const g = $('#grid'); g.replaceChildren();
-  const vus = D.posts.slice(0, n).reverse();
+  const vus = publies.slice(0, n).reverse();
   vus.forEach((p, i) => {
     const c = el('button', { class: 'cell' + (p.statut === 'exemple' ? ' ex' : ''), type: 'button', 'aria-label': `Post ${p.numero}, ${coul[p.couleur].nom.toLowerCase()}`, onclick: () => voir(p.numero) },
       el('img', { src: 'visuels/' + p.fichier, alt: '' }));
@@ -466,9 +466,9 @@ for (const p of D.posts) {
       p.fichiers.length > 1 ? el('p', { class: 'car-n' }, `Carrousel · ${p.fichiers.length} images`) : null),
     el('div', { style: 'min-width:0' },
       el('div', { class: 'meta' },
-        el('h3', {}, 'Post ' + p.numero),
+        el('h3', {}, p.statut === 'exemple' ? 'Modèle · votre premier logement' : 'Post ' + p.numero),
         el('span', { class: 'chip' }, el('i', { style: 'background:' + c.hex }), c.nom),
-        el('span', { class: 'chip' }, p.date),
+        p.statut === 'exemple' ? null : el('span', { class: 'chip' }, p.date),
         el('span', { class: 'status ' + p.statut }, STATUT[p.statut])),
       tabs, cap,
       el('div', { class: 'acts' }, copie, p.fichiers.length === 1 ? boutonImage('visuels/' + p.fichier, p.fichier) : null, len),

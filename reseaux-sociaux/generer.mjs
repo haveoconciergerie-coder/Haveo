@@ -361,10 +361,13 @@ ${s.points ? `<div class="points">${s.points.map((x) => `<div class="card"><span
 //   fin   : photo plein cadre, encart blanc avec l'appel à l'action
 // Sert aussi aux stories (format 1080 × 1920, zones de sécurité en haut et en bas).
 function edPhoto(f, cadrage, nom) {
+  // « vide » : emplacement réservé (modèle), à remplacer par la photo du logement
+  if (f === 'vide') return `<div class="ed-vide"><span>${CAMERA}Photo du logement</span></div>`;
   const src = path.resolve(path.dirname(fichierFiche), f || '');
   if (!f || !fs.existsSync(src)) err(`${nom} : photo introuvable (${f})`);
   return `<img src="file://${esc(src)}" alt="" style="object-position:${esc(cadrage || 'center')}">`;
 }
+const CAMERA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.6"/></svg>';
 function edSlide(s, k, n, rubrique, nom, story) {
   const surPhoto = ['fond', 'carte', 'fin'].includes(s.type);
   const compteur = n > 1 && !story ? `${pad2(k + 1)} / ${pad2(n)}` : '';
@@ -587,7 +590,7 @@ footer .logo svg{height:42px;width:auto;display:block}
 .ed-in{position:relative;z-index:2;flex:1;min-height:0;display:flex;flex-direction:column;padding:0 80px}
 .ed-foot{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;margin:0 72px;padding:26px 0 var(--bas);border-top:1px solid #ECE8E1;font-size:20px;letter-spacing:.06em;color:#6B8584;flex:none}
 .ed-logo svg{height:32px;width:auto;display:block}
-.ed-ph{position:absolute;inset:0;overflow:hidden}.ed-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ed-ph{position:absolute;inset:0;overflow:hidden}.ed-vide{position:absolute;inset:0;background:#E6DFD3}.ed-vide span{position:absolute;left:0;right:0;top:30%;display:flex;flex-direction:column;align-items:center;gap:18px;font:600 26px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#9C9182}.ed-vide svg{width:64px;height:64px}.ed-carte .ed-vide span{top:300px}.ed-fin .ed-vide span{top:16%}.ed-ph img{width:100%;height:100%;object-fit:cover;display:block}
 .ed-t1{font-family:'Instrument Serif',serif;font-weight:400;font-size:124px;line-height:.95;letter-spacing:-.015em}
 .ed-t2{font-family:'Instrument Serif',serif;font-weight:400;font-size:88px;line-height:1;letter-spacing:-.01em}
 .ed .hl{font-style:italic;color:${C.corail}}

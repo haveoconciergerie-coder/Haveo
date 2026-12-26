@@ -386,8 +386,7 @@
           },
           {
             "type": "carte",
-            "photo": "photos/unsplash/1556020685-ae41abfc9365.jpg",
-            "cadrage": "center 60%",
+            "photo": "photos/unsplash/1584622650111-993a426fbf0a.jpg",
             "num": "04",
             "kicker": "Au départ",
             "titre": "Le logement\n**contrôlé.**",
@@ -704,7 +703,7 @@
           },
           {
             "type": "fond",
-            "photo": "photos/unsplash/1633505899118-4ca6bd143043.jpg",
+            "photo": "photos/unsplash/1512918728675-ed5a9ecdebfd.jpg",
             "kicker": "16 h",
             "titre": "Le logement\n**est prêt.**",
             "texte": "Le voyageur suivant a reçu ses codes. Il n'a plus qu'à pousser la porte."
@@ -988,7 +987,7 @@
           },
           {
             "type": "fin",
-            "photo": "photos/unsplash/1586023492125-27b2c045efd7.jpg",
+            "photo": "photos/unsplash/1493663284031-b7e3aefcae8e.jpg",
             "titre": "Une autre\n**question ?**",
             "texte": "Posez-la en commentaire, ou écrivez-nous directement.",
             "cta": "Écrire sur WhatsApp"
@@ -1144,7 +1143,7 @@
           },
           {
             "type": "fin",
-            "photo": "photos/unsplash/1617806118233-18e1de247200.jpg",
+            "photo": "photos/unsplash/1616046229478-9901c5536a45.jpg",
             "titre": "Il vous manque\n**quelque chose ?**",
             "texte": "Lors de la visite, nous passons votre logement en revue avec vous.",
             "cta": "Écrire sur WhatsApp"
@@ -1613,7 +1612,7 @@
         "images": [
           {
             "type": "fond",
-            "photo": "photos/unsplash/1512918728675-ed5a9ecdebfd.jpg",
+            "photo": "vide",
             "kicker": "[Quartier, ville]",
             "titre": "[Type de logement],\n**prêt à accueillir.**",
             "grand": true,
@@ -1621,21 +1620,21 @@
           },
           {
             "type": "carte",
-            "photo": "photos/unsplash/1616046229478-9901c5536a45.jpg",
+            "photo": "vide",
             "kicker": "[Pièce]",
             "titre": "[Le séjour]\n**[en un mot].**",
             "texte": "[Ce qui le rend agréable.]"
           },
           {
             "type": "carte",
-            "photo": "photos/unsplash/1584622650111-993a426fbf0a.jpg",
+            "photo": "vide",
             "kicker": "[Pièce]",
             "titre": "[La salle de bain]\n**[en un mot].**",
             "texte": "[Un détail soigné.]"
           },
           {
             "type": "fin",
-            "photo": "photos/unsplash/1493663284031-b7e3aefcae8e.jpg",
+            "photo": "vide",
             "titre": "Et si c'était\n**votre logement ?**",
             "texte": "Estimez ce que pourrait rapporter le vôtre, puis on en parle.",
             "cta": "Estimer mes revenus",
