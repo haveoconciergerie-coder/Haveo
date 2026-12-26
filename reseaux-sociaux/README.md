@@ -5,9 +5,9 @@ Outil qui produit les posts Instagram et Facebook : visuels 1080 × 1350, légen
 ## Principe
 
 ```
-posts.json  ──►  node generer.mjs  ──►  sortie/visuels/*.png
+posts.json  ──►  node generer.mjs  ──►  sortie/visuels/*.jpg
                                         sortie/a-la-une/*.png   (couvertures)
-                                        sortie/stories/*.png
+                                        sortie/stories/*.jpg
                                         sortie/legendes.md
                                         sortie/index.html   (aperçu du profil)
 ```
@@ -31,7 +31,7 @@ Modèle `logement`, plusieurs images dans un seul post (20 au maximum) :
 2. **Une image par photo** (`photos`) : la photo en plein cadre, avec le nom de la pièce (`piece`) en petite étiquette.
 3. **L'image de fin** (`fin`, facultative) : un appel à l'action aux couleurs du tour.
 
-Les fichiers sortent numérotés dans l'ordre de publication : `haveo-10-<id>-01.png`, `-02.png`… Publie-les dans cet ordre, dans un seul post. Sur Facebook, même chose : un post avec plusieurs photos. Mets les photos dans `photos/` à côté de `posts.json` (format portrait de préférence : elles sont recadrées en 4:5).
+Les fichiers sortent numérotés dans l'ordre de publication : `haveo-10-<id>-01.jpg`, `-02.jpg`… Publie-les dans cet ordre, dans un seul post. Sur Facebook, même chose : un post avec plusieurs photos. Mets les photos dans `photos/` à côté de `posts.json` (format portrait de préférence : elles sont recadrées en 4:5).
 
 ## Carrousel sur n'importe quel post
 
@@ -105,15 +105,18 @@ Il signale aussi : une accroche de plus de 125 caractères, un texte entre croch
 
 Node 18 ou plus, Playwright (`npm i -g playwright`) et une connexion pour la police Plus Jakarta Sans. Les logos viennent de `brand/logo/`.
 
-## Style « edito » (depuis le post 7)
+## Style « edito » (tous les posts et les stories)
 
-Fond blanc, titres en Instrument Serif avec un mot en italique corail (`**mot**`), vraies photos, logo Haveo en haut et en pied.
+Fond blanc, titres en Instrument Serif avec un mot en italique corail (`**mot**`), vraies photos intégrées, logo Haveo en haut et en pied. Objectif : autant d'image que de blanc sur la grille.
 Chaque post `edito` est un carrousel : `contenu.rubrique` (petit titre en haut) et `contenu.images`, une liste d'images de cinq types :
 
-- `couv` : photo puis grand titre (`photo`, `titre`, `texte`) ;
-- `photo` : photo plein cadre avec encart blanc (`photo`, `kicker`, `titre`, `texte`) ;
-- `split` : photo en haut, texte dessous (`photo`, `kicker`, `num`, `titre`, `texte`) ;
-- `texte` : texte seul (`num`, `kicker`, `titre`, `texte`, `liste`) ;
-- `fin` : appel à l'action (`titre`, `texte`, `cta`, `note`).
+- `fond` : photo plein cadre avec voile sombre, texte blanc en bas ;
+- `clair` : photo claire plein cadre, texte foncé en haut (pour une photo avec un mur blanc) ;
+- `carte` : photo en haut, encart blanc qui chevauche la photo ;
+- `texte` : texte seul sur blanc ;
+- `fin` : photo plein cadre, encart blanc avec l'appel à l'action.
 
-`cadrage` (ex. `center 30%`) règle la partie visible de la photo. Les photos sont dans `photos/unsplash/` (voir `CREDITS.md`) : à remplacer par de vraies photos de logements Haveo dès que possible.
+Champs possibles : `photo`, `cadrage` (ex. `center 30%`), `kicker`, `num`, `titre`, `grand`, `taille: "xl"`, `ligne` (Faux, Vrai…), `texte`, `sous`, `liste`, `points`, `cta`, `note`.
+Une story à la une avec un `type` utilise les mêmes images au format 1080 × 1920 ; `style: "edito"` sur une rubrique à la une donne une couverture claire.
+
+Les photos sont dans `photos/unsplash/` (voir `CREDITS.md`) : pas de personnes, plutôt des logements propres et lumineux, peu de tour Eiffel. À remplacer par de vraies photos de logements Haveo dès que possible.

@@ -46,138 +46,54 @@
       "couleur": "sable",
       "stories": [
         {
-          "centre": true,
-          "label": "Nos services · un seul interlocuteur",
+          "type": "fond",
+          "photo": "photos/unsplash/1615529182904-14819c35db37.jpg",
+          "kicker": "Un seul interlocuteur",
           "titre": "Tout est\n**pris en charge.**",
-          "cartes": [
-            {
-              "icone": "camera",
-              "titre": "Annonce et photos"
-            },
-            {
-              "icone": "key",
-              "titre": "Accueil et clés"
-            },
-            {
-              "icone": "bed",
-              "titre": "Ménage et linge"
-            },
-            {
-              "icone": "message",
-              "titre": "Relation voyageurs"
-            },
-            {
-              "icone": "chart",
-              "titre": "Prix conseillés"
-            },
-            {
-              "icone": "filecheck",
-              "titre": "Suivi et incidents"
-            }
-          ]
+          "grand": true,
+          "sous": "Annonce, accueil, ménage, linge, voyageurs, prix et suivi."
         },
         {
-          "icone": "camera",
-          "label": "Annonce et photos",
-          "titre": "Votre annonce,\n**sur votre compte.**",
-          "points": [
-            "Photos et annonce préparées par nos soins",
-            "Livret d'accueil pour les voyageurs",
-            "Inventaire du logement",
-            "Publication après votre accord",
-            "L'annonce reste sur votre compte Airbnb ou Booking"
-          ],
-          "colonne": true
+          "type": "carte",
+          "photo": "photos/unsplash/1618219908412-a29a1bb7b86e.jpg",
+          "cadrage": "center 40%",
+          "kicker": "Accueil et clés",
+          "titre": "En personne, ou\n**arrivée autonome.**",
+          "texte": "Codes, instructions et vidéo du trajet envoyés à l'avance. Boîte à clés ou serrure connectée."
         },
         {
-          "icone": "key",
-          "label": "Accueil et clés",
-          "titre": "L'arrivée de vos\n**voyageurs, de A à Z.**",
-          "etapes": [
-            {
-              "titre": "Avant l'arrivée",
-              "texte": "Instructions d'accès et livret d'accueil envoyés au voyageur."
-            },
-            {
-              "titre": "Le jour J",
-              "texte": "Accueil en personne, ou arrivée autonome par boîte à clés ou serrure connectée."
-            },
-            {
-              "titre": "Pendant le séjour",
-              "texte": "Réponses par téléphone ou message, petits imprévus réglés."
-            },
-            {
-              "titre": "Au départ",
-              "texte": "Clés récupérées, ménage, logement contrôlé."
-            }
-          ]
+          "type": "carte",
+          "photo": "photos/unsplash/1618773928121-c32242e63f39.jpg",
+          "kicker": "Ménage et linge",
+          "titre": "**10 points** contrôlés\navant chaque arrivée.",
+          "texte": "Draps et serviettes propres, produits d'accueil en place, Wi-Fi testé. Une anomalie ? Vous êtes prévenu sous 24 h."
         },
         {
-          "label": "Ménage et linge · avant chaque arrivée",
-          "titre": "**10 points**\ncontrôlés.",
-          "points": [
-            "Sols et surfaces nettoyés",
-            "Salle de bain impeccable",
-            "Cuisine et vaisselle propres",
-            "Lit fait, draps changés",
-            "Serviettes propres",
-            "Produits d'accueil en place",
-            "Poubelles vidées",
-            "Logement aéré",
-            "Wi-Fi et équipements testés",
-            "Clés et accès vérifiés"
-          ],
-          "alerte": [
-            "Une anomalie ?",
-            "Vous êtes prévenu sous 24 h"
-          ]
-        },
-        {
-          "label": "Au quotidien",
+          "type": "carte",
+          "photo": "photos/unsplash/1631679706909-1844bbd07221.jpg",
+          "kicker": "Au quotidien",
           "titre": "Vous êtes informé,\n**vous validez.**",
-          "cartes": [
-            {
-              "icone": "message",
-              "titre": "Relation voyageurs",
-              "texte": "Questions et imprévus, avant et pendant le séjour."
-            },
-            {
-              "icone": "chart",
-              "titre": "Prix conseillés",
-              "texte": "Selon la saison et les événements. Vous validez."
-            },
-            {
-              "icone": "filecheck",
-              "titre": "Suivi et incidents",
-              "texte": "Relevé mensuel, coordination des interventions. Tout incident signalé sous 24 h."
-            }
+          "points": [
+            "Prix conseillés, dans vos limites",
+            "Une facture détaillée chaque mois",
+            "Tout incident signalé sous 24 h"
           ]
         },
         {
-          "label": "Démarrer avec Haveo",
+          "type": "texte",
+          "kicker": "Démarrer avec Haveo",
           "titre": "On démarre\n**en 4 étapes.**",
-          "etapes": [
-            {
-              "titre": "Premier échange",
-              "texte": "Sur WhatsApp ou par téléphone : votre logement et vos attentes."
-            },
-            {
-              "titre": "Visite et audit",
-              "texte": "Offerts, sur rendez-vous : potentiel de location et premières recommandations."
-            },
-            {
-              "titre": "Contrat et mise en valeur",
-              "texte": "Un contrat clair, puis photos, annonce et livret d'accueil, validés par vous."
-            },
-            {
-              "titre": "Premiers voyageurs",
-              "texte": "Accueil, ménage et suivi. Une facture claire chaque mois."
-            }
+          "points": [
+            "Un premier échange, sur WhatsApp",
+            "Visite et audit offerts, sur rendez-vous",
+            "Contrat, photos et annonce validés par vous",
+            "Premiers voyageurs, facture claire chaque mois"
           ],
-          "bouton": "Nous écrire",
+          "cta": "Nous écrire",
           "conseil": "Ajoute un sticker « Lien » vers WhatsApp (wa.me/message/JHFOQS5NLTHTO1) sous le bouton."
         }
-      ]
+      ],
+      "style": "edito"
     },
     {
       "titre": "Offre",
@@ -185,66 +101,49 @@
       "couleur": "corail",
       "stories": [
         {
-          "centre": true,
-          "badge": "Offre de lancement",
-          "offre": true,
-          "texte": "sur nos honoraires de conciergerie,\npour les 5 premiers logements,\njusqu'au 1er mars 2027.",
-          "conseil": "À mettre à jour quand des places sont prises, et à retirer le 1er mars 2027 ou dès que les 5 logements sont confiés."
+          "type": "texte",
+          "kicker": "5 premiers logements",
+          "titre": "Le 1er mois\n**offert.**",
+          "grand": true,
+          "texte": "Sur nos honoraires de conciergerie, pour les 5 premiers logements, jusqu'au 1er mars 2027.",
+          "conseil": "À mettre à jour quand des places sont prises, et à retirer le 1er mars 2027 ou dès que les 5 logements sont confiés.",
+          "taille": "xl"
         },
         {
-          "label": "Les conditions",
+          "type": "carte",
+          "photo": "photos/unsplash/1632829882891-5047ccc421bc.jpg",
+          "kicker": "Les conditions",
           "titre": "Testez Haveo\n**sans risque.**",
-          "cartes": [
-            {
-              "icone": "gift",
-              "titre": "Le 1er mois offert",
-              "texte": "Aucun honoraire de conciergerie sur votre premier mois de location."
-            },
-            {
-              "icone": "euro",
-              "titre": "Ensuite, 20 % des nuitées",
-              "texte": "C'est notre seul honoraire. Ménage, linge et consommables sont facturés à part, selon une grille connue à l'avance."
-            },
-            {
-              "icone": "filetext",
-              "titre": "Résiliable à tout moment",
-              "texte": "Sans pénalité, avec un simple préavis de 7 jours."
-            }
-          ],
-          "note": "Offre réservée aux 5 premiers logements confiés, un par propriétaire, jusqu'au 1er mars 2027."
-        },
-        {
-          "icone": "search",
-          "label": "Avant de démarrer",
-          "titre": "Visite et audit\n**offerts.**",
           "points": [
-            "Visite du logement, avec vous",
-            "Potentiel de location",
-            "Prix, décoration et annonce passés en revue",
-            "Premières recommandations"
+            "Aucun honoraire le premier mois",
+            "Ensuite, 20 % des nuitées",
+            "Ménage, linge et consommables à part",
+            "Résiliable avec 7 jours de préavis"
           ],
-          "colonne": true,
-          "note": "Sur rendez-vous, après un premier échange."
+          "note": "Réservé aux 5 premiers logements confiés, un par propriétaire."
         },
         {
-          "icone": "chart",
-          "label": "Estimation en ligne",
-          "titre": "Combien pourrait\nrapporter votre\n**logement ?**",
-          "texte": "Quelques infos sur votre logement dans notre simulateur, et vous avez une estimation mensuelle.",
-          "bouton": "Estimer mes revenus",
-          "note": "Sur notre site, gratuit.\nEstimation indicative, non contractuelle.",
+          "type": "carte",
+          "photo": "photos/unsplash/1493809842364-78817add7ffb.jpg",
+          "kicker": "Estimation en ligne",
+          "titre": "Combien pourrait rapporter\n**votre logement ?**",
+          "texte": "Quelques infos dans notre simulateur, et vous avez une estimation mensuelle.",
+          "cta": "Estimer mes revenus",
+          "note": "Gratuit. Estimation indicative, non contractuelle.",
           "conseil": "Ajoute un sticker « Lien » vers le simulateur du site, juste sous le bouton."
         },
         {
-          "centre": true,
-          "label": "5 premiers logements · jusqu'au 1er mars 2027",
-          "titre": "**Profitez du**\n**mois offert.**",
+          "type": "fond",
+          "photo": "photos/unsplash/1571508601891-ca5e7a713859.jpg",
+          "kicker": "5 premiers logements",
+          "titre": "Profitez du\n**mois offert.**",
+          "grand": true,
           "texte": "Écrivez « OFFRE » sur WhatsApp, on vous explique tout.",
-          "bouton": "Profiter du mois offert",
-          "fleche": false,
+          "cta": "Écrire sur WhatsApp",
           "conseil": "Ajoute un sticker « Lien » vers WhatsApp (wa.me/message/JHFOQS5NLTHTO1) sous le bouton."
         }
-      ]
+      ],
+      "style": "edito"
     },
     {
       "titre": "Zone",
@@ -252,9 +151,11 @@
       "couleur": "vert",
       "stories": [
         {
-          "label": "Zone d'intervention",
+          "type": "carte",
+          "photo": "photos/unsplash/1478391679764-b2d8b3cd1e94.jpg",
+          "kicker": "Zone d'intervention",
           "titre": "Paris et toute\n**l'Île-de-France.**",
-          "departements": [
+          "liste": [
             [
               "75",
               "Paris"
@@ -290,16 +191,16 @@
           ]
         },
         {
-          "centre": true,
-          "icone": "mappin",
+          "type": "fond",
+          "photo": "photos/unsplash/1471623432079-b009d30b6729.jpg",
+          "kicker": "Votre logement",
           "titre": "Votre logement est\n**en Île-de-France ?**",
           "texte": "Écrivez-nous avec le nom de votre ville : on en parle, puis on vient le visiter sur rendez-vous.",
-          "bouton": "Nous écrire",
-          "fleche": false,
-          "note": "Sur WhatsApp, en un clic",
+          "cta": "Écrire sur WhatsApp",
           "conseil": "Ajoute un sticker « Lien » vers WhatsApp (wa.me/message/JHFOQS5NLTHTO1) sous le bouton."
         }
-      ]
+      ],
+      "style": "edito"
     },
     {
       "titre": "Contact",
@@ -307,49 +208,40 @@
       "couleur": "sable",
       "stories": [
         {
-          "label": "Contact",
+          "type": "carte",
+          "photo": "photos/unsplash/1585128792020-803d29415281.jpg",
+          "cadrage": "center 40%",
+          "kicker": "Contact",
           "titre": "Parlons de\n**votre logement.**",
-          "contacts": [
-            {
-              "icone": "whatsapp",
-              "label": "WhatsApp",
-              "valeur": "Écrivez-nous en un clic"
-            },
-            {
-              "icone": "mail",
-              "label": "E-mail",
-              "valeur": "haveo.conciergerie@gmail.com"
-            },
-            {
-              "icone": "globe",
-              "label": "Site et simulateur",
-              "valeur": "Lien en bio"
-            }
+          "points": [
+            "WhatsApp : écrivez-nous en un clic",
+            "E-mail : haveo.conciergerie@gmail.com",
+            "Site et simulateur : lien en bio"
           ],
           "conseil": "Ajoute deux stickers « Lien » : WhatsApp (wa.me/message/JHFOQS5NLTHTO1) sur la ligne WhatsApp, et le site sur la ligne « Site et simulateur »."
         }
-      ]
+      ],
+      "style": "edito"
     }
   ],
   "posts": [
     {
       "id": "presentation",
-      "modele": "presentation",
+      "modele": "edito",
       "jour": 0,
       "contenu": {
-        "label": "Conciergerie · location courte durée",
-        "titre": "**Vous louez.**\nHaveo s'occupe du reste.",
-        "texte": "On prend en charge le quotidien de votre location courte durée, à Paris et dans toute l'Île-de-France. Vous gardez la main sur votre logement, vos prix et vos revenus.",
-        "puces": [
-          "Accueil",
-          "Ménage",
-          "Linge",
-          "Annonce",
-          "Voyageurs",
-          "Suivi"
-        ],
-        "bouton": "Estimer mes revenus",
-        "note": "Simulateur gratuit, sans engagement"
+        "rubrique": "Conciergerie",
+        "images": [
+          {
+            "type": "fond",
+            "photo": "photos/unsplash/1588046130717-0eb0c9a3ba15.jpg",
+            "cadrage": "center 40%",
+            "kicker": "Paris & Île-de-France",
+            "titre": "Vous louez.\nHaveo s'occupe **du reste.**",
+            "grand": true,
+            "sous": "Accueil, ménage, linge, annonce."
+          }
+        ]
       },
       "legende": [
         "Louer son logement en courte durée, c'est souvent répondre aux messages des voyageurs le dimanche soir.",
@@ -365,121 +257,77 @@
         "airbnbparis",
         "iledefrance"
       ],
-      "alt": "Visuel corail Haveo. Titre : Vous louez. Haveo s'occupe du reste. Conciergerie pour la location courte durée à Paris et en Île-de-France : accueil, ménage, linge, annonce, voyageurs et suivi. Bouton : estimer mes revenus.",
+      "alt": "Photo d'une chambre lumineuse au lit blanc. Texte : Vous louez. Haveo s'occupe du reste. Conciergerie à Paris et en Île-de-France : accueil, ménage, linge, annonce.",
       "contrat": "préambule, art. 3, art. 4"
     },
     {
       "id": "services",
-      "modele": "grille",
+      "modele": "edito",
       "jour": 0,
       "contenu": {
-        "label": "Nos services",
-        "titre": "Un seul interlocuteur,\n**tout est pris en charge.**",
-        "cartes": [
-          {
-            "icone": "camera",
-            "titre": "Annonce et photos",
-            "texte": "Photos et annonce préparées, publiées après votre accord."
-          },
-          {
-            "icone": "key",
-            "titre": "Accueil et clés",
-            "texte": "Accueil en personne ou arrivée autonome."
-          },
-          {
-            "icone": "bed",
-            "titre": "Ménage et linge",
-            "texte": "Ménage contrôlé et linge changé à chaque départ."
-          },
-          {
-            "icone": "message",
-            "titre": "Relation voyageurs",
-            "texte": "Questions et imprévus, avant et pendant le séjour."
-          },
-          {
-            "icone": "chart",
-            "titre": "Prix conseillés",
-            "texte": "Selon la saison et les événements. Vous validez."
-          },
-          {
-            "icone": "filecheck",
-            "titre": "Suivi et incidents",
-            "texte": "Relevé mensuel et coordination des interventions."
-          }
-        ]
-      },
-      "carrousel": {
-        "label": "Nos services",
+        "rubrique": "Nos services",
         "images": [
           {
-            "icone": "camera",
-            "titre": "Annonce\n**et photos.**",
-            "texte": "Préparées par nos soins, publiées après votre accord.",
-            "points": [
-              "Photos du logement",
-              "Titre et description rédigés",
-              "Livret d'accueil et inventaire",
-              "L'annonce reste sur votre compte"
-            ]
+            "type": "carte",
+            "photo": "photos/unsplash/1615529182904-14819c35db37.jpg",
+            "kicker": "Six services",
+            "titre": "Un seul interlocuteur,\n**tout est pris en charge.**",
+            "texte": "Pour votre location courte durée, à Paris et en Île-de-France."
           },
           {
-            "icone": "key",
-            "titre": "Accueil\n**et clés.**",
-            "texte": "En personne ou arrivée autonome : le mode d'accès est choisi avec vous.",
-            "points": [
-              "Instructions d'accès envoyées avant l'arrivée",
-              "Boîte à clés ou serrure connectée",
-              "Clés récupérées au départ"
-            ]
+            "type": "carte",
+            "photo": "photos/unsplash/1493809842364-78817add7ffb.jpg",
+            "num": "01",
+            "kicker": "Annonce et photos",
+            "titre": "Une annonce qui\n**donne envie.**",
+            "texte": "Photos, description, livret d'accueil et inventaire : nous préparons tout, et publions après votre accord."
           },
           {
-            "icone": "bed",
-            "titre": "Ménage\n**et linge.**",
-            "texte": "Ménage contrôlé et linge changé à chaque départ.",
-            "points": [
-              "10 points contrôlés avant chaque arrivée",
-              "Draps et serviettes propres",
-              "Produits d'accueil en place"
-            ]
+            "type": "texte",
+            "num": "02",
+            "kicker": "Accueil et clés",
+            "titre": "En personne, ou\n**arrivée autonome.**",
+            "texte": "Instructions d'accès envoyées avant l'arrivée, boîte à clés ou serrure connectée, clés récupérées au départ."
           },
           {
-            "icone": "message",
-            "titre": "Relation\n**voyageurs.**",
-            "texte": "Questions et imprévus, avant et pendant le séjour.",
-            "points": [
-              "Réponses par téléphone ou message",
-              "Petits imprévus réglés",
-              "Tout incident vous est signalé sous 24 h"
-            ]
+            "type": "carte",
+            "photo": "photos/unsplash/1618773928121-c32242e63f39.jpg",
+            "num": "03",
+            "kicker": "Ménage et linge",
+            "titre": "Un logement\n**impeccable.**",
+            "texte": "Ménage contrôlé, draps et serviettes propres, produits d'accueil en place, à chaque départ."
           },
           {
-            "icone": "chart",
-            "titre": "Prix\n**conseillés.**",
-            "texte": "Selon la saison, les week-ends et les événements.",
-            "points": [
-              "Vous fixez la grille de prix",
-              "Nos ajustements restent dans ces limites",
-              "Vous gardez la main sur votre calendrier"
-            ]
+            "type": "texte",
+            "num": "04",
+            "kicker": "Relation voyageurs",
+            "titre": "Avant et pendant\n**le séjour.**",
+            "texte": "Nous répondons aux voyageurs par téléphone ou message, et réglons les petits imprévus. Tout incident vous est signalé sous 24 h."
           },
           {
-            "icone": "filecheck",
-            "titre": "Suivi\n**et incidents.**",
-            "texte": "Relevé mensuel et coordination des interventions.",
-            "points": [
-              "Une facture détaillée chaque mois, séjour par séjour",
-              "Tout incident vous est signalé sous 24 h",
-              "Les interventions sont coordonnées avec vous"
-            ]
+            "type": "carte",
+            "photo": "photos/unsplash/1633505899118-4ca6bd143043.jpg",
+            "num": "05",
+            "kicker": "Prix conseillés",
+            "titre": "Le bon prix,\n**chaque nuit.**",
+            "texte": "Selon la saison, les week-ends et les événements, dans les limites que vous fixez."
+          },
+          {
+            "type": "texte",
+            "num": "06",
+            "kicker": "Suivi et incidents",
+            "titre": "Vous êtes informé\n**de tout.**",
+            "texte": "Une facture détaillée chaque mois, séjour par séjour. Les interventions sont coordonnées avec vous."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1631679706909-1844bbd07221.jpg",
+            "titre": "Un seul interlocuteur,\n**pour tout.**",
+            "texte": "Vous choisissez les services dont votre logement a besoin.",
+            "cta": "Nous écrire",
+            "note": "En message privé ou sur WhatsApp"
           }
-        ],
-        "fin": {
-          "label": "Nos services",
-          "titre": "Un seul interlocuteur,\n**pour tout.**",
-          "texte": "Vous choisissez les services dont votre logement a besoin.",
-          "bouton": "Nous écrire",
-          "note": "En message privé ou sur WhatsApp"
-        }
+        ]
       },
       "legende": [
         "Six services, un seul interlocuteur pour votre location courte durée.",
@@ -497,35 +345,63 @@
         "airbnbparis",
         "proprietaire"
       ],
-      "alt": "Visuel beige Haveo. Titre : Un seul interlocuteur, tout est pris en charge. Six cartes numérotées : annonce et photos, accueil et clés, ménage et linge, relation voyageurs, prix conseillés, suivi et incidents.",
+      "alt": "Carrousel Haveo, un seul interlocuteur, tout est pris en charge : annonce et photos, accueil et clés, ménage et linge, relation voyageurs, prix conseillés, suivi et incidents. Photos d'intérieurs lumineux.",
       "contrat": "art. 3"
     },
     {
       "id": "accueil",
-      "modele": "etapes",
+      "modele": "edito",
       "jour": 0,
       "contenu": {
-        "label": "Accueil et clés",
-        "titre": "L'arrivée de vos\n**voyageurs, de A à Z.**",
-        "etapes": [
+        "rubrique": "Accueil et clés",
+        "images": [
           {
-            "titre": "Avant l'arrivée",
-            "texte": "Codes, instructions et vidéo du trajet jusqu'à la porte, envoyés au voyageur."
+            "type": "texte",
+            "titre": "L'arrivée de vos voyageurs,\n**de A à Z.**",
+            "grand": true,
+            "sous": "Quatre étapes, préparées avec soin."
           },
           {
-            "titre": "Le jour J",
-            "texte": "Arrivée autonome, par boîte à clés ou serrure connectée."
+            "type": "carte",
+            "photo": "photos/unsplash/1591088398332-8a7791972843.jpg",
+            "num": "01",
+            "kicker": "Avant l'arrivée",
+            "titre": "Tout est envoyé\n**à l'avance.**",
+            "texte": "Codes, instructions et vidéo du trajet jusqu'à la porte."
           },
           {
-            "titre": "Pendant le séjour",
+            "type": "texte",
+            "num": "02",
+            "kicker": "Le jour J",
+            "titre": "Le voyageur\n**entre seul.**",
+            "texte": "Arrivée autonome, par boîte à clés ou serrure connectée. Un accueil en personne reste possible si votre logement le demande."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1616593969747-4797dc75033e.jpg",
+            "num": "03",
+            "kicker": "Pendant le séjour",
+            "titre": "Nous restons\n**joignables.**",
             "texte": "Réponses par téléphone ou message, et petits imprévus réglés."
           },
           {
-            "titre": "Au départ",
-            "texte": "Ménage et logement contrôlé. Tout incident vous est signalé sous 24 h."
+            "type": "carte",
+            "photo": "photos/unsplash/1556020685-ae41abfc9365.jpg",
+            "cadrage": "center 60%",
+            "num": "04",
+            "kicker": "Au départ",
+            "titre": "Le logement\n**contrôlé.**",
+            "texte": "Clés récupérées, ménage, vérification complète. Tout incident vous est signalé sous 24 h."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1585128792020-803d29415281.jpg",
+            "titre": "Parlons de\n**votre logement.**",
+            "texte": "Le mode d'accès est choisi avec vous.",
+            "cta": "Nous écrire",
+            "note": "En message privé"
           }
-        ],
-        "encadre": "Un accueil en personne reste possible si votre logement le demande."
+        ]
       },
       "legende": [
         "L'arrivée donne le ton de tout le séjour. Voici comment nous la préparons pour vos voyageurs.",
@@ -546,37 +422,69 @@
         "airbnbparis",
         "locationcourteduree"
       ],
-      "alt": "Visuel vert Haveo. Titre : L'arrivée de vos voyageurs, de A à Z. Quatre étapes : avant l'arrivée, codes, instructions et vidéo du trajet ; le jour J, arrivée autonome par boîte à clés ou serrure connectée ; pendant le séjour ; au départ. Tout incident est signalé sous 24 heures.",
+      "alt": "Carrousel Haveo, l'arrivée de vos voyageurs de A à Z : avant l'arrivée, codes, instructions et vidéo du trajet ; le jour J, arrivée autonome par boîte à clés ou serrure connectée ; pendant le séjour, nous restons joignables ; au départ, logement contrôlé et incident signalé sous 24 heures.",
       "contrat": "art. 3, art. 5 (24 h), annexe 3"
     },
     {
       "id": "checklist",
-      "modele": "checklist",
+      "modele": "edito",
       "jour": 2,
       "contenu": {
-        "label": "Ménage et contrôle",
-        "titre": "**Avant chaque arrivée,**\n10 points contrôlés.",
-        "points": [
-          "Sols et surfaces nettoyés",
-          "Salle de bain impeccable",
-          "Cuisine et vaisselle propres",
-          "Lit fait, draps changés",
-          "Serviettes propres",
-          "Produits d'accueil en place",
-          "Poubelles vidées",
-          "Logement aéré",
-          "Wi-Fi et équipements testés",
-          "Clés et accès vérifiés"
-        ],
-        "alerte": [
-          "Une anomalie ?",
-          "Vous êtes prévenu sous 24 h"
+        "rubrique": "Ménage et contrôle",
+        "images": [
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1588046130717-0eb0c9a3ba15.jpg",
+            "cadrage": "center 45%",
+            "kicker": "Avant chaque arrivée",
+            "titre": "**10 points**\ncontrôlés.",
+            "texte": "Pour que vos voyageurs trouvent tout en ordre en poussant la porte."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1556909211-36987daf7b4d.jpg",
+            "kicker": "La propreté",
+            "titre": "Tout est\n**impeccable.**",
+            "points": [
+              "Sols et surfaces nettoyés",
+              "Salle de bain impeccable",
+              "Cuisine et vaisselle propres",
+              "Poubelles vidées, logement aéré"
+            ]
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1618773928121-c32242e63f39.jpg",
+            "kicker": "Le confort",
+            "titre": "Comme\n**à l'hôtel.**",
+            "points": [
+              "Lit fait, draps changés",
+              "Serviettes propres",
+              "Produits d'accueil en place"
+            ]
+          },
+          {
+            "type": "texte",
+            "kicker": "Les vérifications",
+            "titre": "Tout\n**fonctionne.**",
+            "points": [
+              "Wi-Fi et équipements testés",
+              "Clés et accès vérifiés"
+            ],
+            "texte": "Une ampoule grillée, un appareil en panne ? Vous êtes prévenu sous 24 h."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1552321554-5fefe8c9ef14.jpg",
+            "titre": "Lequel vous prend\n**le plus de temps ?**",
+            "texte": "Dites-le-nous en commentaire."
+          }
         ]
       },
       "legende": [
         "Des cheveux dans la douche, un Wi-Fi en panne, une poubelle pleine, et c'est une étoile en moins sur votre avis Airbnb.",
         "",
-        "Avant chaque arrivée, nous faisons le tour de votre logement et vérifions plus de 10 points, de la salle de bain au Wi-Fi, pour que vos voyageurs trouvent tout en ordre en poussant la porte. Les principaux sont sur l'image.",
+        "Avant chaque arrivée, nous faisons le tour de votre logement et vérifions plus de 10 points, de la salle de bain au Wi-Fi, pour que vos voyageurs trouvent tout en ordre en poussant la porte. Les principaux sont dans le carrousel.",
         "",
         "Si nous remarquons un problème, une ampoule grillée ou un appareil en panne, vous êtes prévenu sous 24 h.",
         "",
@@ -589,32 +497,55 @@
         "locationcourteduree",
         "proprietaire"
       ],
-      "alt": "Visuel corail Haveo. Titre : Avant chaque arrivée, 10 points contrôlés. Liste : sols, salle de bain, cuisine, lit, serviettes, produits d'accueil, poubelles, aération, wifi et équipements, clés et accès. Une anomalie : vous êtes prévenu sous 24 heures.",
+      "alt": "Carrousel Haveo, avant chaque arrivée, 10 points contrôlés : sols et surfaces, salle de bain, cuisine et vaisselle, poubelles et aération, lit fait et draps changés, serviettes, produits d'accueil, Wi-Fi et équipements, clés et accès. Une anomalie est signalée sous 24 heures.",
       "contrat": "art. 3 (ménage et linge, consommables), art. 5 (24 h)"
     },
     {
       "id": "offre",
-      "modele": "offre",
+      "modele": "edito",
       "jour": 5,
       "contenu": {
-        "badge": "Offre de lancement · 5 premiers logements",
-        "sousTitre": "sur nos honoraires de conciergerie",
-        "points": [
+        "rubrique": "Offre de lancement",
+        "images": [
           {
-            "titre": "Vous testez sans risque",
-            "texte": "Aucun honoraire de conciergerie le premier mois de location."
+            "type": "texte",
+            "kicker": "5 premiers logements",
+            "titre": "Le 1er mois\n**offert.**",
+            "grand": true,
+            "sous": "Sur nos honoraires de conciergerie.",
+            "taille": "xl"
           },
           {
-            "titre": "Résiliable à tout moment",
+            "type": "carte",
+            "photo": "photos/unsplash/1586023492125-27b2c045efd7.jpg",
+            "num": "01",
+            "kicker": "Le premier mois",
+            "titre": "Vous testez\n**sans risque.**",
+            "texte": "Aucun honoraire de conciergerie sur votre premier mois de location."
+          },
+          {
+            "type": "texte",
+            "num": "02",
+            "kicker": "Sans engagement",
+            "titre": "Résiliable\n**à tout moment.**",
             "texte": "Sans pénalité, avec un simple préavis de 7 jours."
           },
           {
-            "titre": "Visite et audit offerts",
-            "texte": "Sur rendez-vous, avant de démarrer."
+            "type": "carte",
+            "photo": "photos/unsplash/1632829882891-5047ccc421bc.jpg",
+            "num": "03",
+            "kicker": "Avant de démarrer",
+            "titre": "Visite et audit\n**offerts.**",
+            "texte": "Sur rendez-vous : nous venons voir votre logement avec vous."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1571508601891-ca5e7a713859.jpg",
+            "titre": "Profitez du\n**mois offert.**",
+            "cta": "Écrire sur WhatsApp",
+            "note": "Pour les 5 premiers logements confiés, un par propriétaire, jusqu'au 1er mars 2027. Ensuite : 20 % des nuitées. Ménage, linge et consommables à part."
           }
-        ],
-        "bouton": "Profiter du mois offert",
-        "note": "Pour les 5 premiers logements confiés (un par propriétaire), jusqu'au 1er mars 2027. Ensuite : 20 % des nuitées. Ménage, linge et consommables à part."
+        ]
       },
       "legende": [
         "Confier son logement à quelqu'un, la première fois, ça demande de la confiance.",
@@ -634,51 +565,68 @@
         "airbnbparis",
         "offredelancement"
       ],
-      "alt": "Visuel beige Haveo. 1er mois offert sur nos honoraires de conciergerie. Vous testez sans risque, résiliable à tout moment avec 7 jours de préavis, visite et audit offerts sur rendez-vous. Offre réservée aux 5 premiers logements confiés, un par propriétaire, jusqu'au 1er mars 2027. Ensuite 20 % du montant des nuitées.",
+      "alt": "Carrousel Haveo, offre de lancement : le premier mois offert sur nos honoraires de conciergerie, résiliable à tout moment avec un préavis de 7 jours, visite et audit offerts sur rendez-vous. Pour les 5 premiers logements confiés, un par propriétaire, jusqu'au 1er mars 2027.",
       "contrat": "art. 8.2, 8.3, 9, 10, art. 3 (audit)"
     },
     {
       "id": "mythes",
-      "modele": "mythes",
+      "modele": "edito",
       "jour": 7,
       "contenu": {
-        "badge": "Location courte durée",
-        "titre": "Mythe ou\n**réalité ?**",
-        "texte": "5 idées reçues des propriétaires, vraies ou fausses.",
-        "mythes": [
+        "rubrique": "Idées reçues",
+        "images": [
           {
-            "phrase": "La location courte durée ne fonctionne que dans les zones touristiques.",
-            "verdict": "faux",
-            "explication": "Déplacements professionnels, salons, visites en famille, week-ends au calme : en Île-de-France, on voyage pour bien d'autres raisons que le tourisme. Un logement bien desservi a toute sa place sur Airbnb. On évalue avec vous le potentiel du vôtre."
+            "type": "clair",
+            "photo": "photos/unsplash/1555041469-a586c61ea9bc.jpg",
+            "kicker": "5 idées reçues",
+            "titre": "Mythe ou\n**réalité ?**",
+            "grand": true
           },
           {
-            "phrase": "Les voyageurs Airbnb font la fête dans les logements.",
-            "verdict": "faux",
-            "explication": "Airbnb interdit les fêtes. Et on peut aller plus loin avec un capteur de bruit, sans micro ni caméra : si le volume monte, on est prévenus et on intervient."
+            "type": "texte",
+            "num": "01",
+            "titre": "« La location courte durée ne fonctionne que dans les zones touristiques. »",
+            "ligne": "Faux",
+            "texte": "Déplacements professionnels, salons, visites en famille, week-ends au calme : en Île-de-France, on voyage pour bien d'autres raisons que le tourisme. Un logement bien desservi a toute sa place sur Airbnb. On évalue avec vous le potentiel du vôtre."
           },
           {
-            "phrase": "La courte durée rapporte toujours plus que la location classique.",
-            "verdict": "depend",
-            "explication": "Le quartier, la saison et le type de logement changent tout. C'est pour ça qu'on commence par une estimation de vos revenus, puis une étude de marché de votre logement."
+            "type": "carte",
+            "photo": "photos/unsplash/1583847268964-b28dc8f51f92.jpg",
+            "num": "02",
+            "titre": "« Les voyageurs Airbnb font la fête dans les logements. »",
+            "ligne": "Faux",
+            "texte": "Airbnb interdit les fêtes. Et on peut aller plus loin avec un capteur de bruit, sans micro ni caméra : si le volume monte, on est prévenus et on intervient."
           },
           {
-            "phrase": "On ne peut pas louer sa résidence principale en courte durée.",
-            "verdict": "faux",
-            "explication": "Vous pouvez la louer jusqu'à 120 jours par an, et certaines villes, comme Paris, ont baissé la limite à 90 jours. On vérifie avec vous les règles de votre commune."
+            "type": "texte",
+            "num": "03",
+            "titre": "« La courte durée rapporte toujours plus que la location classique. »",
+            "ligne": "Ça dépend",
+            "texte": "Le quartier, la saison et le type de logement changent tout. C'est pour ça qu'on commence par une estimation de vos revenus, puis une étude de marché de votre logement."
           },
           {
-            "phrase": "Pour louer en courte durée, il faut être disponible tout le temps.",
-            "verdict": "vrai",
-            "explication": "Arrivées, ménage, messages des voyageurs : c'est un vrai travail. Sauf si on s'en occupe pour vous."
+            "type": "texte",
+            "num": "04",
+            "titre": "« On ne peut pas louer sa résidence principale en courte durée. »",
+            "ligne": "Faux",
+            "texte": "Vous pouvez la louer jusqu'à 120 jours par an, et certaines villes, comme Paris, ont baissé la limite à 90 jours. On vérifie avec vous les règles de votre commune."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1519710164239-da123dc03ef4.jpg",
+            "cadrage": "center 35%",
+            "num": "05",
+            "titre": "« Pour louer en courte durée, il faut être disponible tout le temps. »",
+            "ligne": "Vrai",
+            "texte": "Arrivées, ménage, messages des voyageurs : c'est un vrai travail. Sauf si on s'en occupe pour vous."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1618220179428-22790b461013.jpg",
+            "titre": "Une autre idée reçue\n**en tête ?**",
+            "texte": "Posez-la en commentaire, on y répondra dans un prochain post."
           }
-        ],
-        "fin": {
-          "label": "À vous",
-          "titre": "Une autre idée reçue\n**en tête ?**",
-          "texte": "Posez-la en commentaire, on y répondra dans un prochain post.",
-          "bouton": "Commenter",
-          "fleche": false
-        }
+        ]
       },
       "legende": [
         "Vous louez déjà, ou vous y pensez ? Voici 5 idées reçues qu'on entend souvent sur la location courte durée.",
@@ -705,61 +653,60 @@
         "rubrique": "Les coulisses",
         "images": [
           {
-            "type": "couv",
-            "photo": "photos/unsplash/1522771739844-6a9f6d5f14af.jpg",
+            "type": "clair",
+            "photo": "photos/unsplash/1533090161767-e6ffed986c88.jpg",
+            "cadrage": "center 70%",
+            "kicker": "Entre deux voyageurs",
             "titre": "11 h → **16 h.**",
-            "texte": "Ce qui se passe entre deux voyageurs."
+            "grand": true
           },
           {
-            "type": "split",
-            "photo": "photos/unsplash/1586023492125-27b2c045efd7.jpg",
+            "type": "carte",
+            "photo": "photos/unsplash/1581858726788-75bc0f6a952d.jpg",
+            "cadrage": "center 60%",
             "kicker": "11 h",
-            "titre": "Le voyageur **part.**",
+            "titre": "Le voyageur\n**part.**",
             "texte": "Il dépose les clés. Nous faisons le tour du logement pour vérifier son état."
           },
           {
-            "type": "split",
-            "photo": "photos/unsplash/1581578731548-c64695cc6952.jpg",
-            "cadrage": "center 30%",
+            "type": "carte",
+            "photo": "photos/unsplash/1552321554-5fefe8c9ef14.jpg",
             "kicker": "Le ménage",
-            "titre": "Pièce par **pièce.**",
+            "titre": "Pièce par\n**pièce.**",
             "texte": "Salle de bain, cuisine, sols, poubelles : rien n'est laissé de côté."
           },
           {
-            "type": "split",
-            "photo": "photos/unsplash/1618773928121-c32242e63f39.jpg",
+            "type": "carte",
+            "photo": "photos/unsplash/1522771739844-6a9f6d5f14af.jpg",
             "kicker": "Le linge",
-            "titre": "Draps et serviettes **changés.**",
+            "titre": "Draps et serviettes\n**changés.**",
             "texte": "Le lit est refait avec soin, comme à l'hôtel."
           },
           {
-            "type": "split",
-            "photo": "photos/unsplash/1552321554-5fefe8c9ef14.jpg",
-            "cadrage": "center 60%",
+            "type": "texte",
             "kicker": "Le contrôle",
-            "titre": "Plus de dix points **vérifiés.**",
+            "titre": "Plus de dix points\n**vérifiés.**",
             "texte": "Produits d'accueil en place, équipements et Wi-Fi testés."
           },
           {
-            "type": "split",
-            "photo": "photos/unsplash/1600210492486-724fe5c67fb0.jpg",
+            "type": "texte",
             "kicker": "L'état des lieux",
-            "titre": "Photos et vidéos **horodatées.**",
+            "titre": "Photos et vidéos\n**horodatées.**",
             "texte": "En cas de casse ou de litige, c'est nous qui montons le dossier et faisons la réclamation auprès de la plateforme."
           },
           {
-            "type": "photo",
-            "photo": "photos/unsplash/1583847268964-b28dc8f51f92.jpg",
+            "type": "fond",
+            "photo": "photos/unsplash/1633505899118-4ca6bd143043.jpg",
             "kicker": "16 h",
             "titre": "Le logement\n**est prêt.**",
             "texte": "Le voyageur suivant a reçu ses codes. Il n'a plus qu'à pousser la porte."
           },
           {
             "type": "fin",
-            "titre": "Vous faites encore tout ça **vous-même ?**",
+            "photo": "photos/unsplash/1562663474-6cbb3eaa4d14.jpg",
+            "titre": "Vous faites encore tout ça\n**vous-même ?**",
             "texte": "On s'en occupe pour vous, à Paris et dans toute l'Île-de-France.",
-            "cta": "Écrire sur WhatsApp",
-            "note": "Lien en bio"
+            "cta": "Écrire sur WhatsApp"
           }
         ]
       },
@@ -788,33 +735,40 @@
         "rubrique": "Estimation",
         "images": [
           {
-            "type": "couv",
-            "photo": "photos/unsplash/1493809842364-78817add7ffb.jpg",
-            "titre": "Combien rapporterait **votre logement ?**",
-            "texte": "Deux étapes pour le savoir, gratuitement."
+            "type": "fond",
+            "photo": "photos/unsplash/1615529182904-14819c35db37.jpg",
+            "kicker": "Propriétaires",
+            "titre": "Combien rapporterait\n**votre logement ?**",
+            "grand": true,
+            "sous": "Deux étapes pour le savoir."
           },
           {
             "type": "texte",
             "kicker": "Avant tout",
-            "titre": "Chaque logement a **son prix.**",
+            "titre": "Chaque logement a\n**son prix.**",
             "texte": "Le quartier, la saison, les événements et la qualité de l'annonce font varier le prix d'une nuit. Un chiffre sérieux part de votre logement, pas d'une moyenne."
           },
           {
-            "type": "texte",
+            "type": "carte",
+            "photo": "photos/unsplash/1493809842364-78817add7ffb.jpg",
             "num": "01",
-            "titre": "L'estimation **en ligne.**",
-            "texte": "Quelques informations sur votre logement, et le simulateur de notre site vous donne une première estimation mensuelle."
+            "kicker": "En quelques minutes",
+            "titre": "L'estimation\n**en ligne.**",
+            "texte": "Quelques informations sur votre logement, et notre simulateur vous donne une première estimation mensuelle."
           },
           {
-            "type": "split",
+            "type": "carte",
             "photo": "photos/unsplash/1503917988258-f87a78e3c995.jpg",
-            "kicker": "02",
-            "titre": "L'étude de marché **détaillée.**",
-            "texte": "Les prix et le remplissage des logements comparables autour de chez vous, et plusieurs scénarios de revenus pour le vôtre."
+            "cadrage": "center 70%",
+            "num": "02",
+            "kicker": "Pour aller plus loin",
+            "titre": "L'étude de marché\n**détaillée.**",
+            "texte": "Les prix et le remplissage des logements comparables autour de chez vous, et plusieurs scénarios pour le vôtre."
           },
           {
             "type": "fin",
-            "titre": "Estimez vos **revenus.**",
+            "photo": "photos/unsplash/1583847268964-b28dc8f51f92.jpg",
+            "titre": "Estimez vos\n**revenus.**",
             "texte": "Le simulateur est gratuit et sans engagement.",
             "cta": "Lien en bio",
             "note": "Estimation indicative et non contractuelle."
@@ -848,16 +802,15 @@
         "rubrique": "Zone d'intervention",
         "images": [
           {
-            "type": "photo",
-            "photo": "photos/unsplash/1522093007474-d86e9bf7ba6f.jpg",
-            "kicker": "Zone d'intervention",
+            "type": "carte",
+            "photo": "photos/unsplash/1478391679764-b2d8b3cd1e94.jpg",
             "titre": "Paris, et toute\n**l'Île-de-France.**",
             "texte": "Huit départements, un même soin pour chaque logement."
           },
           {
             "type": "texte",
             "kicker": "Où nous intervenons",
-            "titre": "Huit départements, **un seul interlocuteur.**",
+            "titre": "Huit départements,\n**un seul interlocuteur.**",
             "liste": [
               [
                 "75",
@@ -895,10 +848,11 @@
           },
           {
             "type": "fin",
-            "titre": "Votre logement est **dans la zone ?**",
+            "photo": "photos/unsplash/1551634979-2b11f8c946fe.jpg",
+            "cadrage": "center 40%",
+            "titre": "Votre logement est\n**dans la zone ?**",
             "texte": "Écrivez-nous avec le nom de votre ville.",
-            "cta": "Écrire sur WhatsApp",
-            "note": "Lien en bio"
+            "cta": "Écrire sur WhatsApp"
           }
         ]
       },
@@ -916,7 +870,7 @@
         "iledefrance",
         "hautsdeseine"
       ],
-      "alt": "Carrousel Haveo, photo d'une rue de Paris avec la tour Eiffel, Paris et toute l'Île-de-France. Les huit départements : Paris 75, Hauts-de-Seine 92, Seine-Saint-Denis 93, Val-de-Marne 94, Yvelines 78, Essonne 91, Val-d'Oise 95, Seine-et-Marne 77.",
+      "alt": "Carrousel Haveo, photo des toits de Paris au coucher du soleil, Paris et toute l'Île-de-France. Les huit départements : Paris 75, Hauts-de-Seine 92, Seine-Saint-Denis 93, Val-de-Marne 94, Yvelines 78, Essonne 91, Val-d'Oise 95, Seine-et-Marne 77.",
       "contrat": "préambule (zone)"
     },
     {
@@ -927,46 +881,50 @@
         "rubrique": "Arrivée autonome",
         "images": [
           {
-            "type": "couv",
-            "photo": "photos/unsplash/1558002038-1055907df827.jpg",
-            "titre": "Arriver sans attendre **personne.**",
-            "texte": "Comment vos voyageurs entrent dans le logement."
+            "type": "fond",
+            "photo": "photos/unsplash/1618219908412-a29a1bb7b86e.jpg",
+            "cadrage": "center 40%",
+            "kicker": "Pas à pas",
+            "titre": "Arriver sans\n**attendre personne.**",
+            "grand": true,
+            "sous": "Comment vos voyageurs entrent dans le logement."
           },
           {
             "type": "texte",
             "num": "01",
             "kicker": "La veille",
-            "titre": "Tout est envoyé **à l'avance.**",
+            "titre": "Tout est envoyé\n**à l'avance.**",
             "texte": "Le voyageur reçoit l'adresse, les codes d'accès et le livret d'accueil, avec les règles du logement."
           },
           {
-            "type": "split",
-            "photo": "photos/unsplash/1549144511-f099e773c147.jpg",
-            "cadrage": "center 40%",
-            "kicker": "02 · La vidéo du trajet",
-            "titre": "De la rue **jusqu'à la porte.**",
-            "texte": "Une courte vidéo lui montre le chemin, en passant par la boîte à clés. Il n'a plus qu'à suivre."
+            "type": "carte",
+            "photo": "photos/unsplash/1471623432079-b009d30b6729.jpg",
+            "num": "02",
+            "kicker": "La vidéo du trajet",
+            "titre": "De la rue\n**jusqu'à la porte.**",
+            "texte": "Une courte vidéo lui montre le chemin, en passant par la boîte à clés."
           },
           {
             "type": "texte",
             "num": "03",
             "kicker": "L'accès",
-            "titre": "Boîte à clés ou **serrure connectée.**",
+            "titre": "Boîte à clés ou\n**serrure connectée.**",
             "texte": "On choisit avec vous le système le plus simple et le plus sûr pour votre logement."
           },
           {
-            "type": "split",
-            "photo": "photos/unsplash/1595526114035-0d45ed16cfbf.jpg",
-            "kicker": "04 · L'arrivée",
-            "titre": "Il pose ses **valises.**",
+            "type": "carte",
+            "photo": "photos/unsplash/1586105251261-72a756497a11.jpg",
+            "num": "04",
+            "kicker": "L'arrivée",
+            "titre": "Il pose\n**ses valises.**",
             "texte": "Et pendant tout le séjour, il peut nous joindre par téléphone ou par message."
           },
           {
             "type": "fin",
-            "titre": "Parlons de **votre logement.**",
+            "photo": "photos/unsplash/1616593969747-4797dc75033e.jpg",
+            "titre": "Parlons de\n**votre logement.**",
             "texte": "On choisit ensemble le mode d'arrivée qui lui convient.",
-            "cta": "Écrire sur WhatsApp",
-            "note": "Lien en bio"
+            "cta": "Écrire sur WhatsApp"
           }
         ]
       },
@@ -995,35 +953,37 @@
         "rubrique": "Questions fréquentes",
         "images": [
           {
-            "type": "couv",
-            "photo": "photos/unsplash/1513694203232-719a280e022f.jpg",
-            "titre": "Vos questions, **nos réponses.**",
-            "texte": "Les trois que les propriétaires nous posent le plus."
+            "type": "texte",
+            "titre": "Vos questions,\n**nos réponses.**",
+            "grand": true,
+            "sous": "Les trois que les propriétaires nous posent le plus."
           },
           {
-            "type": "texte",
+            "type": "carte",
+            "photo": "photos/unsplash/1632829882891-5047ccc421bc.jpg",
             "num": "01",
-            "titre": "Combien coûte **une conciergerie ?**",
-            "texte": "20 % du montant des nuitées. Le ménage, le linge et les consommables sont facturés à part, selon une grille connue à l'avance. Et pour nos 5 premiers logements, le premier mois est offert."
+            "titre": "Combien coûte\n**une conciergerie ?**",
+            "texte": "20 % du montant des nuitées. Le ménage, le linge et les consommables sont facturés à part, selon une grille connue à l'avance."
           },
           {
             "type": "texte",
             "num": "02",
-            "titre": "Faut-il être là **à l'arrivée ?**",
+            "titre": "Faut-il être là\n**à l'arrivée ?**",
             "texte": "Non. Le voyageur reçoit ses codes et une vidéo du trajet, et entre seul par boîte à clés ou serrure connectée."
           },
           {
-            "type": "texte",
+            "type": "carte",
+            "photo": "photos/unsplash/1618221118493-9cfa1a1c00da.jpg",
             "num": "03",
-            "titre": "Puis-je profiter **de mon logement ?**",
-            "texte": "Oui. Prévenez-nous 7 jours avant, et nous bloquons les dates. Votre calendrier reste le vôtre."
+            "titre": "Puis-je profiter\n**de mon logement ?**",
+            "texte": "Oui. Prévenez-nous 7 jours avant, et nous bloquons les dates."
           },
           {
             "type": "fin",
-            "titre": "Une autre **question ?**",
+            "photo": "photos/unsplash/1586023492125-27b2c045efd7.jpg",
+            "titre": "Une autre\n**question ?**",
             "texte": "Posez-la en commentaire, ou écrivez-nous directement.",
-            "cta": "Écrire sur WhatsApp",
-            "note": "Lien en bio"
+            "cta": "Écrire sur WhatsApp"
           }
         ]
       },
@@ -1039,7 +999,7 @@
         "airbnbparis",
         "proprietaire"
       ],
-      "alt": "Carrousel Haveo, vos questions, nos réponses : combien coûte une conciergerie (20 % des nuitées, ménage, linge et consommables à part, premier mois offert pour les 5 premiers logements) ; faut-il être là à l'arrivée (non, arrivée autonome) ; puis-je profiter de mon logement (oui, 7 jours de préavis).",
+      "alt": "Carrousel Haveo, vos questions, nos réponses : combien coûte une conciergerie (20 % des nuitées, ménage, linge et consommables à part) ; faut-il être là à l'arrivée (non, arrivée autonome) ; puis-je profiter de mon logement (oui, 7 jours de préavis).",
       "contrat": "art. 7, art. 8.2, art. 9, art. 10, annexe 3"
     },
     {
@@ -1050,38 +1010,40 @@
         "rubrique": "Litiges",
         "images": [
           {
-            "type": "couv",
+            "type": "carte",
             "photo": "photos/unsplash/1620626011761-996317b8d101.jpg",
-            "titre": "Un dégât après **un séjour ?**",
+            "kicker": "Après un séjour",
+            "titre": "Un dégât\n**dans le logement ?**",
             "texte": "Voici comment nous nous en occupons."
           },
           {
             "type": "texte",
             "num": "01",
             "kicker": "Avant chaque arrivée",
-            "titre": "L'état du logement, **en images.**",
+            "titre": "L'état du logement,\n**en images.**",
             "texte": "Photos et vidéos horodatées, pièce par pièce. Chaque séjour commence avec une preuve de l'état des lieux."
           },
           {
-            "type": "texte",
+            "type": "carte",
+            "photo": "photos/unsplash/1638799869566-b17fa794c4de.jpg",
             "num": "02",
             "kicker": "Après le départ",
-            "titre": "Le dommage **constaté.**",
+            "titre": "Le dommage\n**constaté.**",
             "texte": "Si quelque chose est cassé ou abîmé, nous le constatons sous 48 h, photos, devis ou factures à l'appui."
           },
           {
             "type": "texte",
             "num": "03",
             "kicker": "La réclamation",
-            "titre": "Le dossier **déposé pour vous.**",
-            "texte": "Nous déclarons le dommage à la plateforme ou au voyageur dans les délais, et nous vous accompagnons jusqu'à la clôture du dossier."
+            "titre": "Le dossier\n**déposé pour vous.**",
+            "texte": "Nous déclarons le dommage à la plateforme ou au voyageur dans les délais, et vous accompagnons jusqu'à la clôture du dossier."
           },
           {
             "type": "fin",
-            "titre": "Vous suivez tout, **sans courir après.**",
+            "photo": "photos/unsplash/1600488999585-e4364713b90a.jpg",
+            "titre": "Vous suivez tout,\n**sans courir après.**",
             "texte": "Nous montons le dossier, vous êtes informé à chaque étape.",
-            "cta": "Écrire sur WhatsApp",
-            "note": "Lien en bio"
+            "cta": "Écrire sur WhatsApp"
           }
         ]
       },
@@ -1104,34 +1066,42 @@
     },
     {
       "id": "logement-exemple",
-      "modele": "logement",
+      "modele": "edito",
       "jour": 53,
       "contenu": {
-        "couverture": "../images/hero-accueil.jpg",
-        "label": "[Quartier, ville]",
-        "titre": "[Type de logement], **prêt à accueillir.**",
-        "texte": "[Une phrase sur le logement : surface, voyageurs, ce qui le rend agréable.]",
-        "photos": [
+        "rubrique": "[Quartier, ville]",
+        "images": [
           {
-            "fichier": "../images/photographie-decoration.jpg",
-            "piece": "[Pièce]"
+            "type": "fond",
+            "photo": "photos/unsplash/1588046130717-0eb0c9a3ba15.jpg",
+            "kicker": "[Quartier, ville]",
+            "titre": "[Type de logement],\n**prêt à accueillir.**",
+            "grand": true,
+            "sous": "[Une phrase sur le logement.]"
           },
           {
-            "fichier": "../images/menage-linge.jpg",
-            "piece": "[Pièce]"
+            "type": "carte",
+            "photo": "photos/unsplash/1583847268964-b28dc8f51f92.jpg",
+            "kicker": "[Pièce]",
+            "titre": "[Le séjour]\n**[en un mot].**",
+            "texte": "[Ce qui le rend agréable.]"
           },
           {
-            "fichier": "../images/arrivees-departs.jpg",
-            "piece": "[Pièce]"
+            "type": "carte",
+            "photo": "photos/unsplash/1552321554-5fefe8c9ef14.jpg",
+            "kicker": "[Pièce]",
+            "titre": "[La salle de bain]\n**[en un mot].**",
+            "texte": "[Un détail soigné.]"
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1632829882891-5047ccc421bc.jpg",
+            "titre": "Et si c'était\n**votre logement ?**",
+            "texte": "Estimez ce que pourrait rapporter le vôtre, puis on en parle.",
+            "cta": "Estimer mes revenus",
+            "note": "Simulateur gratuit"
           }
-        ],
-        "fin": {
-          "label": "Propriétaires",
-          "titre": "Et si c'était\n**votre logement ?**",
-          "texte": "Estimez ce que pourrait rapporter le vôtre, puis on en parle.",
-          "bouton": "Estimer mes revenus",
-          "note": "Simulateur gratuit"
-        }
+        ]
       },
       "legende": [
         "[Une phrase d'accroche sur le logement.] Faites défiler pour la visite →",

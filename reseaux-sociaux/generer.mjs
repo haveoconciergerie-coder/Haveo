@@ -3,7 +3,7 @@
 // HAVEO — Générateur des posts Instagram et Facebook
 // ------------------------------------------------------------
 // Une fiche (posts.json) → tout le reste est produit ici :
-//   sortie/visuels/haveo-NN-<id>.png   visuels 1080 × 1350 (format 4:5)
+//   sortie/visuels/haveo-NN-<id>.jpg   visuels 1080 × 1350 (format 4:5), JPEG qualité 92
 //   sortie/a-la-une/haveo-une-<x>.png  couvertures des stories à la une
 //   sortie/legendes.md                 calendrier, bio, légendes IG + FB
 //   sortie/index.html                  aperçu : profil, grille, légendes
@@ -129,7 +129,7 @@ const posts = d.posts.map((p, i) => {
   return {
     ...p, numero, couleur, theme: THEME[couleur],
     statut: p.statut || 'pret',
-    fichier: `haveo-${pad2(numero)}-${p.id}.png`,
+    fichier: `haveo-${pad2(numero)}-${p.id}.jpg`,
     date: datePost(p.jour ?? 0),
   };
 });
@@ -342,38 +342,51 @@ ${s.points ? `<div class="points">${s.points.map((x) => `<div class="card"><span
 }
 
 // ---------- Modèle « edito » : blanc, épuré, typographie à empattements, vraies photos ----------
-// Types d'image : couv (photo + grand titre), photo (plein cadre + encart blanc),
-// split (photo en haut, texte en bas), texte (texte seul), fin (appel à l'action).
-function edPhoto(f, cadrage, p) {
-  const src = path.resolve(path.dirname(fichierFiche), f);
-  if (!fs.existsSync(src)) err(`Post ${p.numero} (${p.id}) : photo introuvable (${f})`);
+// Types d'image :
+//   fond  : photo plein cadre, voile sombre, texte blanc en bas
+//   clair : photo claire plein cadre, texte foncé en haut (sans voile)
+//   carte : photo en haut, encart blanc qui chevauche la photo
+//   texte : texte seul sur blanc
+//   fin   : photo plein cadre, encart blanc avec l'appel à l'action
+// Sert aussi aux stories (format 1080 × 1920, zones de sécurité en haut et en bas).
+function edPhoto(f, cadrage, nom) {
+  const src = path.resolve(path.dirname(fichierFiche), f || '');
+  if (!f || !fs.existsSync(src)) err(`${nom} : photo introuvable (${f})`);
   return `<img src="file://${esc(src)}" alt="" style="object-position:${esc(cadrage || 'center')}">`;
 }
-function edSlide(s, k, n, c, p) {
-  const compteur = n > 1 ? `${pad2(k + 1)} / ${pad2(n)}` : '';
-  const haut = (clair) => `<div class="ed-top"><span class="ed-marque">${logo(clair ? 'haveo-symbole-creme.svg' : 'haveo-symbole-vert.svg')}<span>${texte(s.rubrique || c.rubrique || '')}</span></span><span>${compteur}</span></div>`;
-  const droite = s.pied || (n > 1 && k === 0 ? `Faites défiler →` : ZONE);
-  const bas = `<div class="ed-foot"><span class="ed-logo">${logo('haveo-logo-vert.svg')}</span><span>${texte(droite)}</span></div>`;
-  const t1 = (x) => `<h1 class="ed-t1">${titre(x)}</h1>`;
-  const t2 = (x) => `<h2 class="ed-t2">${titre(x)}</h2>`;
+function edSlide(s, k, n, rubrique, nom, story) {
+  const surPhoto = ['fond', 'carte', 'fin'].includes(s.type);
+  const compteur = n > 1 && !story ? `${pad2(k + 1)} / ${pad2(n)}` : '';
+  const haut = `<div class="ed-top"><span class="ed-marque">${logo(surPhoto ? 'haveo-symbole-creme.svg' : 'haveo-symbole-vert.svg')}<span>${texte(s.rubrique || rubrique || '')}</span></span><span>${compteur}</span></div>`;
+  const droite = s.pied || (n > 1 && k === 0 && !story ? 'Faites glisser →' : ZONE);
+  const piedClair = s.type === 'fond';
+  const bas = `<div class="ed-foot"><span class="ed-logo">${logo(piedClair ? 'haveo-logo-creme.svg' : 'haveo-logo-vert.svg')}</span><span>${texte(droite)}</span></div>`;
+  const ph = s.photo ? `<div class="ed-ph">${edPhoto(s.photo, s.cadrage, nom)}</div>` : '';
+  const T = (x, grand) => x ? `<h1 class="${s.taille === 'xl' ? 'ed-t1 xl' : grand ? 'ed-t1' : 'ed-t2'}">${titre(x).replace(/\b1er\b/g, '1<sup>er</sup>')}</h1>` : '';
   const corps = [
     s.num ? `<p class="ed-num">${texte(s.num)}</p>` : '',
     s.kicker ? `<p class="ed-kicker">${texte(s.kicker)}</p>` : '',
-  ].join('');
-  const suite = [
+    T(s.titre, s.grand),
     s.ligne ? `<p class="ed-ligne">${texte(s.ligne)}</p>` : '',
     s.texte ? `<p class="ed-txt">${texte(s.texte)}</p>` : '',
+    s.sous ? `<p class="ed-sous">${texte(s.sous)}</p>` : '',
     s.liste ? `<div class="ed-liste">${s.liste.map(([a, b]) => `<div><b>${texte(a)}</b><span>${texte(b)}</span></div>`).join('')}</div>` : '',
+    s.points ? `<ul class="ed-points${s.points.length > 5 ? ' deux' : ''}">${s.points.map((x) => `<li>${texte(x)}</li>`).join('')}</ul>` : '',
+    s.cta ? `<p class="ed-cta">${texte(s.cta)}</p>` : '',
+    s.note ? `<p class="ed-note">${texte(s.note)}</p>` : '',
   ].join('');
-  switch (s.type) {
-    case 'couv': return { cls: 'ed-couv', html: `${haut()}<div class="ed-in"><div class="ed-ph">${edPhoto(s.photo, s.cadrage, p)}</div>${t1(s.titre)}${s.texte ? `<p class="ed-sous">${texte(s.texte)}</p>` : ''}</div>${bas}` };
-    case 'photo': return { cls: 'ed-photo', html: `<div class="ed-bg">${edPhoto(s.photo, s.cadrage, p)}</div>${haut(true)}<div class="ed-card">${s.kicker ? `<p class="ed-kicker">${texte(s.kicker)}</p>` : ''}${t2(s.titre)}${s.texte ? `<p class="ed-txt">${texte(s.texte)}</p>` : ''}<div class="ed-row"><span class="ed-logo">${logo('haveo-logo-vert.svg')}</span><span>${texte(s.pied || (n > 1 && k === 0 ? 'Faites défiler →' : 'Conciergerie · location courte durée'))}</span></div></div>` };
-    case 'split': return { cls: 'ed-split', html: `${haut()}<div class="ed-in"><div class="ed-ph">${edPhoto(s.photo, s.cadrage, p)}</div><div class="ed-bloc">${corps}${t2(s.titre)}${suite}</div></div>${bas}` };
-    case 'fin': return { cls: 'ed-fin', html: `${haut()}<div class="ed-in">${corps}${t1(s.titre)}${s.texte ? `<p class="ed-txt">${texte(s.texte)}</p>` : ''}${s.cta ? `<p class="ed-cta">${texte(s.cta)}</p>` : ''}${s.note ? `<p class="ed-note">${texte(s.note)}</p>` : ''}</div>${bas}` };
-    case 'texte': default: return { cls: 'ed-texte', html: `${haut()}<div class="ed-in">${corps}${t2(s.titre)}${suite}</div>${bas}` };
-  }
+  const html = {
+    fond: `${ph}${haut}<div class="ed-in">${corps}</div>${bas}`,
+    clair: `${ph}${haut}<div class="ed-in">${corps}</div>${bas}`,
+    carte: `${ph}${haut}<div class="ed-in"><div class="ed-card">${corps}</div></div>${bas}`,
+    fin: `${ph}${haut}<div class="ed-in"><div class="ed-card">${corps}</div></div>${bas}`,
+    texte: `${haut}<div class="ed-in">${corps}</div>${bas}`,
+  }[s.type || 'texte'];
+  if (!html) err(`${nom} : type d'image « ${s.type} » inconnu (fond, clair, carte, texte, fin)`);
+  if (['fond', 'clair', 'carte', 'fin'].includes(s.type) && !s.photo) err(`${nom} : une image « ${s.type} » demande une photo`);
+  return { cls: `ed-${s.type || 'texte'}${story ? ' st' : ''}${s.centre ? ' centre' : ''}`, html };
 }
-MODELES.edito = (c, t, p) => ({ slides: c.images.map((s, k) => ({ ed: true, ...edSlide(s, k, c.images.length, c, p) })) });
+MODELES.edito = (c, t, p) => ({ slides: c.images.map((s, k) => ({ ed: true, ...edSlide(s, k, c.images.length, c.rubrique, `Post ${p.numero} (${p.id}), image ${k + 1}`, false) })) });
 
 function visuel(p) {
   const m = MODELES[p.modele];
@@ -381,7 +394,7 @@ function visuel(p) {
   const r = m(p.contenu, p.theme, p);
   const slides = [...(r.slides || [r]), ...(p.carrousel ? imagesDetail(p.carrousel, p.theme) : [])];
   if (slides.length > 20) err(`Post ${p.numero} (${p.id}) : ${slides.length} images, Instagram en accepte 20 par carrousel`);
-  p.fichiers = slides.length === 1 ? [p.fichier] : slides.map((_, k) => p.fichier.replace(/\.png$/, `-${pad2(k + 1)}.png`));
+  p.fichiers = slides.length === 1 ? [p.fichier] : slides.map((_, k) => p.fichier.replace(/\.jpg$/, `-${pad2(k + 1)}.jpg`));
   p.fichier = p.fichiers[0];
   p.ids = slides.map((_, k) => (k ? `p${p.numero}-${k + 1}` : `p${p.numero}`));
   return slides.map((sl, k) => sl.ed
@@ -393,6 +406,7 @@ function visuel(p) {
 }
 
 function couverture(u, i) {
+  if (u.style === 'edito') return `<section class="une ed-une" id="u${i}"><span class="une-ic">${ic(u.icone, 300, 1.1)}</span></section>`;
   const t = THEME[u.couleur];
   return `<section class="une ${t}" id="u${i}"><span class="une-ic">${ic(u.icone, 300, 1.5)}</span></section>`;
 }
@@ -403,6 +417,7 @@ function couverture(u, i) {
 // Zones de sécurité : rien d'important dans les 250 px du haut (barre de progression, nom du compte)
 // ni dans les 300 px du bas (barre « Envoyer un message »).
 function story(u, s, i, j) {
+  if (s.type) { const r = edSlide(s, j, u.stories.length, s.rubrique || u.titre, `Story « ${u.titre} » n° ${j + 1}`, true); return `<section class="ed ${r.cls}" id="s${i}-${j}">${r.html}</section>`; }
   const t = THEME[u.couleur];
   const h = [];
   if (s.badge) h.push(`<p class="pill">${texte(s.badge)}</p>`);
@@ -553,37 +568,68 @@ footer .logo svg{height:42px;width:auto;display:block}
 .une-ic{width:520px;height:520px;border-radius:50%;display:grid;place-items:center;background:var(--soft)}
 .une.coral .une-ic{color:${C.papier}} .une.sand .une-ic{color:${C.vert}} .une.green .une-ic{color:${C.or}}
 /* --- stories --- */
-/* --- edito : blanc, épuré --- */
-.ed{width:1080px;height:1350px;position:relative;overflow:hidden;background:#FFFFFF;color:${C.vert};display:flex;flex-direction:column;font-family:'Plus Jakarta Sans',sans-serif}
-.ed-top{display:flex;justify-content:space-between;align-items:center;padding:60px 80px 0;font-size:21px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#6B8584;flex:none;position:relative;z-index:2}
-.ed-marque{display:flex;align-items:center;gap:18px}.ed-marque svg{height:36px;width:auto;display:block}
-.ed-in{flex:1;min-height:0;display:flex;flex-direction:column;padding:0 80px}
-.ed-foot{display:flex;justify-content:space-between;align-items:center;margin:0 80px;padding:30px 0 56px;border-top:1px solid #ECE8E1;font-size:22px;color:#6B8584;flex:none}
-.ed-logo svg{height:34px;width:auto;display:block}
-.ed-ph{margin-top:44px;height:650px;overflow:hidden;flex:none}.ed-ph img{width:100%;height:100%;object-fit:cover;display:block}
-.ed-split .ed-ph{height:560px}
-.ed-t1{font-family:'Instrument Serif',serif;font-weight:400;font-size:128px;line-height:.96;letter-spacing:-.015em;margin-top:48px;color:${C.vert}}
-.ed-t2{font-family:'Instrument Serif',serif;font-weight:400;font-size:92px;line-height:1.02;letter-spacing:-.01em;color:${C.vert}}
-.ed .hl{font-style:italic;color:${C.corail}} .ed .dot,.ed .hl .dot{color:${C.corail}}
-.ed-sous{font-size:30px;line-height:1.4;color:#5D7676;margin-top:22px}
-.ed-num{font-family:'Instrument Serif',serif;font-size:160px;line-height:1;color:${C.corail};margin-bottom:12px}
-.ed-kicker{font-size:21px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#6B8584;margin-bottom:22px}
-.ed-ligne{display:flex;align-items:center;gap:22px;font-size:24px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:${C.corail};margin-top:44px}
-.ed-ligne::before{content:"";width:60px;height:2px;background:${C.corail}}
-.ed-txt{font-size:32px;line-height:1.5;color:#5D7676;margin-top:28px;max-width:900px}
-.ed-texte .ed-in,.ed-fin .ed-in{justify-content:center}
-.ed-split .ed-bloc{margin-top:44px}.ed-split .ed-t2{font-size:80px}.ed-split .ed-txt{margin-top:22px;font-size:30px}
-.ed-liste{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;margin-top:36px}
-.ed-liste div{display:flex;gap:18px;align-items:baseline;padding:20px 0;border-bottom:1px solid #ECE8E1;font-size:29px;color:${C.vert}}
-.ed-liste b{font-family:'Instrument Serif',serif;font-weight:400;font-size:42px;color:${C.corail};width:56px;flex:none}
-.ed-cta{align-self:flex-start;margin-top:48px;border:1.5px solid ${C.vert};border-radius:60px;padding:22px 40px;font-size:27px;font-weight:600;color:${C.vert}}
-.ed-note{font-size:22px;color:#6B8584;margin-top:24px}
-.ed-photo{background:#1b1b1b}.ed-bg{position:absolute;inset:0}.ed-bg img{width:100%;height:100%;object-fit:cover;display:block}
-.ed-photo .ed-top{color:#FFFFFF;text-shadow:0 1px 8px rgba(0,0,0,.35)}
-.ed-card{position:absolute;left:80px;right:80px;bottom:80px;background:#FFFFFF;padding:52px 56px 40px;max-height:1050px;overflow:hidden}
-.ed-card .ed-t2{font-size:86px}.ed-card .ed-txt{font-size:29px;margin-top:22px}
-.ed-row{display:flex;justify-content:space-between;align-items:center;margin-top:36px;padding-top:26px;border-top:1px solid #ECE8E1;font-size:21px;color:#6B8584}
-.ed-row svg{height:30px;width:auto;display:block}
+/* --- edito : blanc, épuré, photos intégrées --- */
+.ed{--ph:790px;--cmin:500px;--top:58px;--bas:52px;width:1080px;height:1350px;position:relative;overflow:hidden;background:#FFFFFF;color:${C.vert};display:flex;flex-direction:column;font-family:'Plus Jakarta Sans',sans-serif}
+.ed.st{--ph:1080px;--cmin:540px;--top:250px;--bas:330px;height:1920px}
+.ed-top{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:var(--top) 72px 0;font-size:20px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#6B8584;flex:none}
+.ed-marque{display:flex;align-items:center;gap:16px}.ed-marque svg{height:34px;width:auto;display:block}
+.ed-in{position:relative;z-index:2;flex:1;min-height:0;display:flex;flex-direction:column;padding:0 80px}
+.ed-foot{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;margin:0 72px;padding:26px 0 var(--bas);border-top:1px solid #ECE8E1;font-size:20px;letter-spacing:.06em;color:#6B8584;flex:none}
+.ed-logo svg{height:32px;width:auto;display:block}
+.ed-ph{position:absolute;inset:0;overflow:hidden}.ed-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ed-t1{font-family:'Instrument Serif',serif;font-weight:400;font-size:124px;line-height:.95;letter-spacing:-.015em}
+.ed-t2{font-family:'Instrument Serif',serif;font-weight:400;font-size:88px;line-height:1;letter-spacing:-.01em}
+.ed .hl{font-style:italic;color:${C.corail}}
+.ed sup{font-size:.42em;vertical-align:1.05em;margin-left:.04em}
+.ed-t1.xl{font-size:190px;line-height:.9}.ed.st .ed-t1.xl{font-size:210px} .ed .dot{color:inherit}
+.ed-num{font-family:'Instrument Serif',serif;font-size:150px;line-height:.9;color:${C.corail};margin-bottom:18px}
+.ed-kicker{display:flex;align-items:center;gap:18px;font-size:20px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#6B8584;margin-bottom:26px}
+.ed-kicker::before{content:"";width:44px;height:1.5px;background:${C.corail};flex:none}
+.ed-ligne{display:flex;align-items:center;gap:20px;font-size:23px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:${C.corail};margin-top:40px}
+.ed-ligne::before{content:"";width:56px;height:2px;background:${C.corail}}
+.ed-txt{font-size:31px;line-height:1.5;color:#557070;margin-top:26px;max-width:880px}
+.ed-sous{font-family:'Instrument Serif',serif;font-style:italic;font-size:40px;line-height:1.25;margin-top:24px;color:#557070}
+.ed-liste{display:grid;grid-template-columns:1fr 1fr;column-gap:44px;margin-top:34px}
+.ed-liste div{display:flex;gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid #ECE8E1;font-size:28px}
+.ed-liste b{font-family:'Instrument Serif',serif;font-weight:400;font-size:40px;color:${C.corail};width:54px;flex:none}
+.ed-points{list-style:none;margin-top:30px;display:grid;grid-template-columns:1fr;column-gap:40px}
+.ed-points.deux{grid-template-columns:1fr 1fr}
+.ed-points li{position:relative;padding:17px 0 17px 30px;border-bottom:1px solid #ECE8E1;font-size:27px;line-height:1.3}
+.ed-points li::before{content:"";position:absolute;left:2px;top:30px;width:9px;height:9px;border-radius:50%;background:${C.corail}}
+.ed-cta{align-self:flex-start;margin-top:40px;background:${C.vert};color:#FFFFFF;border-radius:60px;padding:22px 40px;font-size:25px;font-weight:600;letter-spacing:.02em}
+.ed-note{font-size:21px;line-height:1.45;color:#6B8584;margin-top:20px}
+/* texte seul */
+.ed-texte .ed-in{justify-content:center}
+.ed-texte.centre .ed-in{align-items:flex-start}
+/* fond : photo plein cadre, texte blanc */
+.ed-fond{color:#FFFFFF;background:#222}
+.ed-fond .ed-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,22,.42) 0%,rgba(8,22,22,0) 22%,rgba(8,22,22,0) 42%,rgba(8,22,22,.55) 66%,rgba(8,22,22,.86) 100%)}
+.ed-fond .ed-in{justify-content:flex-end;padding-bottom:44px}
+.ed-fond .ed-top,.ed-carte .ed-top,.ed-fin .ed-top{color:rgba(255,255,255,.92)}
+.ed-fond .ed-kicker{color:rgba(255,255,255,.9)}
+.ed-fond .hl{color:#FFFFFF}
+.ed-fond .ed-txt,.ed-fond .ed-sous{color:rgba(255,255,255,.88)}
+.ed-fond .ed-foot{color:rgba(255,255,255,.85);border-top-color:rgba(255,255,255,.3)}
+.ed-fond .ed-cta{background:#FFFFFF;color:${C.vert}}
+/* clair : photo claire, texte foncé en haut */
+.ed-clair .ed-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 45%)}
+.ed-clair .ed-in{padding-top:70px}
+.ed-clair .ed-foot{border-top-color:rgba(15,76,76,.18)}
+/* carte : photo en haut, encart blanc qui la chevauche */
+.ed-carte .ed-ph,.ed-carte .ed-ph img{bottom:auto;height:var(--ph)}
+.ed-carte .ed-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,22,.38) 0%,rgba(8,22,22,0) 24%)}
+.ed-carte .ed-in{justify-content:flex-end;padding:0 56px}
+.ed-card{background:#FFFFFF;padding:50px 56px 40px;min-height:var(--cmin);display:flex;flex-direction:column;justify-content:flex-start}
+.ed-carte .ed-t2{font-size:80px}.ed-carte .ed-num{font-size:120px}.ed-carte .ed-txt{font-size:29px;margin-top:20px}
+.ed-carte .ed-foot{margin-top:0}
+/* fin : photo plein cadre, encart blanc */
+.ed-fin .ed-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,22,.38) 0%,rgba(8,22,22,0) 26%,rgba(8,22,22,.12) 100%)}
+.ed-fin .ed-in{justify-content:flex-end;padding:0 56px 56px}
+.ed-fin .ed-card{min-height:0;padding:56px 56px 48px}
+.ed-fin .ed-t2{font-size:84px}
+.ed-fin .ed-foot{background:#FFFFFF;margin:0;padding:26px 72px var(--bas)}
+.ed.st .ed-t1{font-size:132px}.ed.st .ed-t2{font-size:92px}.ed.st .ed-txt{font-size:34px}.ed.st .ed-points li{font-size:30px}
+.une.ed-une{background:#F3EEE6;color:${C.vert}}
 .story{position:relative;width:1080px;height:1920px;overflow:hidden;display:flex;flex-direction:column;padding:260px 88px 0;background:var(--bg);color:var(--ink)}
 .story .wm{top:auto;bottom:260px;right:-200px;width:760px}
 .story .inner{justify-content:center}
@@ -639,7 +685,7 @@ const unes = (d.aLaUne || []).map((u, i) => {
   const slug = u.titre.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   return {
     ...u, slug, fichier: `haveo-une-${pad2(i + 1)}-${slug}.png`,
-    stories: (u.stories || []).map((s, j) => ({ ...s, fichier: `haveo-story-${pad2(i + 1)}-${slug}-${pad2(j + 1)}.png` })),
+    stories: (u.stories || []).map((s, j) => ({ ...s, fichier: `haveo-story-${pad2(i + 1)}-${slug}-${pad2(j + 1)}.jpg` })),
   };
 });
 for (const u of unes) {
@@ -686,12 +732,15 @@ async function rendre() {
     }
     for (const s of document.querySelectorAll('.ed')) {
       const box = s.getBoundingClientRect();
-      const zone = s.querySelector('.ed-in') || s.querySelector('.ed-card');
+      const zone = s.querySelector('.ed-in');
       if (zone && zone.scrollHeight > zone.clientHeight + 1) out.push([s.id, `le contenu dépasse de ${zone.scrollHeight - zone.clientHeight} px`]);
+      const top = s.querySelector('.ed-top').getBoundingClientRect().bottom;
       const card = s.querySelector('.ed-card');
-      if (card && card.getBoundingClientRect().top < box.top + 140) out.push([s.id, `l'encart blanc monte trop haut, raccourcis le texte`]);
-      for (const el of s.querySelectorAll('h1,h2,p,span')) {
-        if (el.closest('svg') || el.closest('.ed-bg')) continue;
+      if (card && card.getBoundingClientRect().top < top + 40) out.push([s.id, `l'encart blanc monte trop haut, raccourcis le texte`]);
+      const contenu = s.querySelector('.ed-in > :first-child');
+      if (contenu && !card && contenu.getBoundingClientRect().top < top + 20) out.push([s.id, `le texte touche le haut, raccourcis-le`]);
+      for (const el of s.querySelectorAll('h1,p,span,li')) {
+        if (el.closest('svg') || el.closest('.ed-ph')) continue;
         const r = el.getBoundingClientRect();
         if (r.width && (r.left - box.left < 48 || box.right - r.right < 48)) { out.push([s.id, `« ${el.textContent.trim().slice(0, 40)} » trop près du bord`]); break; }
       }
@@ -704,11 +753,11 @@ async function rendre() {
   }
 
   if (!SANS_IMAGES) {
-    for (const p of posts) for (const [k, id] of p.ids.entries()) await page.locator('#' + id).screenshot({ path: path.join(SORTIE, 'visuels', p.fichiers[k]) });
+    for (const p of posts) for (const [k, id] of p.ids.entries()) await page.locator('#' + id).screenshot({ path: path.join(SORTIE, 'visuels', p.fichiers[k]), type: 'jpeg', quality: 92 });
     await page.setViewportSize({ width: 1080, height: 1920 });
     for (const [i, u] of unes.entries()) {
       await page.locator('#u' + i).screenshot({ path: path.join(SORTIE, 'a-la-une', u.fichier) });
-      for (const [j, s] of u.stories.entries()) await page.locator(`#s${i}-${j}`).screenshot({ path: path.join(SORTIE, 'stories', s.fichier) });
+      for (const [j, s] of u.stories.entries()) await page.locator(`#s${i}-${j}`).screenshot({ path: path.join(SORTIE, 'stories', s.fichier), type: 'jpeg', quality: 92 });
     }
   }
   await nav.close();
@@ -774,7 +823,7 @@ function ecrireApercu() {
   fs.copyFileSync(path.resolve(path.dirname(fichierFiche), d.profil.avatar), path.join(SORTIE, 'avatar.png'));
   const donnees = {
     profil: { pseudo: d.profil.pseudo, nom: d.profil.nom, bio, lien: d.profil.lien, email: d.profil.email, whatsapp: d.profil.whatsapp, whatsappLien: d.profil.whatsappLien },
-    couleurs: [...R.couleurs, ...(posts.some((p) => p.couleur === 'blanc') ? ['blanc'] : [])].map((c) => ({ id: c, nom: NOM_COULEUR[c], hex: HEX_COULEUR[c] })),
+    couleurs: [...R.couleurs, 'blanc'].filter((c) => posts.some((p) => p.couleur === c)).map((c) => ({ id: c, nom: NOM_COULEUR[c], hex: HEX_COULEUR[c] })),
     heure: R.heure,
     suite: SUITE ? { ...SUITE, calendrier: SUITE.calendrier.map((e) => ({ ...e, couleurNom: e.couleur ? NOM_COULEUR[e.couleur] : null, hex: e.couleur ? HEX_COULEUR[e.couleur] : null })) } : null,
     unes: unes.map((u) => ({ titre: u.titre, couleur: u.couleur, fichier: u.fichier, stories: u.stories.map((s) => ({ fichier: s.fichier, conseil: s.conseil || '' })) })),
