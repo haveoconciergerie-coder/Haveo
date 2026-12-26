@@ -20,7 +20,7 @@
       "sable",
       "vert"
     ],
-    "lancement": "2026-11-17",
+    "lancement": "2026-12-28",
     "heure": "18h30",
     "zone": "Paris · Île-de-France",
     "finOffre": "1er mars 2027",
@@ -43,7 +43,7 @@
     {
       "titre": "Services",
       "icone": "house",
-      "couleur": "sable",
+      "couleur": "blanc",
       "stories": [
         {
           "type": "fond",
@@ -98,7 +98,7 @@
     {
       "titre": "Offre",
       "icone": "gift",
-      "couleur": "corail",
+      "couleur": "blanc",
       "stories": [
         {
           "type": "texte",
@@ -148,7 +148,7 @@
     {
       "titre": "Zone",
       "icone": "mappin",
-      "couleur": "vert",
+      "couleur": "blanc",
       "stories": [
         {
           "type": "carte",
@@ -205,7 +205,7 @@
     {
       "titre": "Contact",
       "icone": "message",
-      "couleur": "sable",
+      "couleur": "blanc",
       "stories": [
         {
           "type": "carte",
@@ -246,7 +246,7 @@
       "legende": [
         "Louer son logement en courte durée, c'est souvent répondre aux messages des voyageurs le dimanche soir.",
         "",
-        "Haveo se lance cette semaine pour vous rendre ces soirées. Nous sommes une conciergerie à Paris et dans toute l'Île-de-France, et nous prenons le relais sur le quotidien : l'accueil de vos voyageurs, le ménage et le linge entre deux séjours, l'annonce, les petits imprévus.",
+        "Haveo est là pour vous rendre ces soirées. Nous sommes une conciergerie à Paris et dans toute l'Île-de-France, et nous prenons le relais sur le quotidien : l'accueil de vos voyageurs, le ménage et le linge entre deux séjours, l'annonce, les petits imprévus.",
         "",
         "→ Pour commencer, regardez ce que votre logement pourrait rapporter avec notre simulateur gratuit : {lien}. Ou écrivez-nous en message privé, on en parle."
       ],
@@ -503,7 +503,7 @@
     {
       "id": "offre",
       "modele": "edito",
-      "jour": 5,
+      "jour": 4,
       "contenu": {
         "rubrique": "Offre de lancement",
         "images": [
@@ -571,7 +571,7 @@
     {
       "id": "mythes",
       "modele": "edito",
-      "jour": 7,
+      "jour": 6,
       "contenu": {
         "rubrique": "Idées reçues",
         "images": [
@@ -648,7 +648,7 @@
     {
       "id": "entre-deux-voyageurs",
       "modele": "edito",
-      "jour": 41,
+      "jour": 8,
       "contenu": {
         "rubrique": "Les coulisses",
         "images": [
@@ -730,7 +730,7 @@
     {
       "id": "estimation",
       "modele": "edito",
-      "jour": 43,
+      "jour": 10,
       "contenu": {
         "rubrique": "Estimation",
         "images": [
@@ -797,7 +797,7 @@
     {
       "id": "zone",
       "modele": "edito",
-      "jour": 45,
+      "jour": 12,
       "contenu": {
         "rubrique": "Zone d'intervention",
         "images": [
@@ -876,7 +876,7 @@
     {
       "id": "arrivee-autonome",
       "modele": "edito",
-      "jour": 47,
+      "jour": 14,
       "contenu": {
         "rubrique": "Arrivée autonome",
         "images": [
@@ -948,7 +948,7 @@
     {
       "id": "faq",
       "modele": "edito",
-      "jour": 49,
+      "jour": 16,
       "contenu": {
         "rubrique": "Questions fréquentes",
         "images": [
@@ -1005,7 +1005,7 @@
     {
       "id": "degat-apres-sejour",
       "modele": "edito",
-      "jour": 51,
+      "jour": 18,
       "contenu": {
         "rubrique": "Litiges",
         "images": [
@@ -1065,9 +1065,544 @@
       "contrat": "art. 6.2 (dommage constaté sous 48 h, déclaration, accompagnement)"
     },
     {
+      "id": "indispensables",
+      "modele": "edito",
+      "jour": 20,
+      "contenu": {
+        "rubrique": "Les indispensables",
+        "images": [
+          {
+            "type": "clair",
+            "photo": "photos/unsplash/1517705008128-361805f42e86.jpg",
+            "kicker": "Check-list propriétaire",
+            "titre": "Les indispensables\n**d'un Airbnb.**",
+            "grand": true
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1583845112203-29329902332e.jpg",
+            "num": "01",
+            "kicker": "Le linge",
+            "titre": "Deux parures\n**par lit.**",
+            "texte": "Draps, housses et taies en double, et deux serviettes par voyageur : un jeu au lavage, un jeu prêt."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1511920170033-f8396924c348.jpg",
+            "num": "02",
+            "kicker": "Le café",
+            "titre": "Un café\n**dès le réveil.**",
+            "texte": "Une machine simple, du café, du thé et du sucre. Un petit détail que les voyageurs remarquent."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1600857544200-b2f666a9a2ec.jpg",
+            "num": "03",
+            "kicker": "La salle de bain",
+            "titre": "Les produits\n**d'accueil.**",
+            "texte": "Savon, shampoing, gel douche, papier toilette en réserve, et un sèche-cheveux."
+          },
+          {
+            "type": "texte",
+            "num": "04",
+            "kicker": "La cuisine",
+            "titre": "De quoi cuisiner\n**un vrai repas.**",
+            "points": [
+              "Poêles, casseroles et couteaux qui coupent",
+              "Sel, poivre, huile",
+              "Éponge, liquide vaisselle, torchons"
+            ]
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1496181133206-80ce9b88a853.jpg",
+            "num": "05",
+            "kicker": "Le Wi-Fi",
+            "titre": "Une connexion\n**qui suit.**",
+            "texte": "Le code bien visible et un débit suffisant pour télétravailler : beaucoup de voyageurs viennent pour le travail."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1532372320572-cda25653a26d.jpg",
+            "cadrage": "center 40%",
+            "num": "06",
+            "kicker": "Les petits plus",
+            "titre": "Ce qui fait\n**la différence.**",
+            "points": [
+              "Adaptateurs et chargeur",
+              "Un parapluie à l'entrée",
+              "Un plaid et des coussins"
+            ]
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1617806118233-18e1de247200.jpg",
+            "titre": "Il vous manque\n**quelque chose ?**",
+            "texte": "Lors de la visite, nous passons votre logement en revue avec vous.",
+            "cta": "Écrire sur WhatsApp"
+          }
+        ]
+      },
+      "legende": [
+        "Un logement Airbnb bien équipé, ça se joue souvent sur des détails. Voici ceux que les voyageurs remarquent.",
+        "",
+        "Le linge en double, un café pour le premier matin, des produits d'accueil, une cuisine où l'on peut vraiment cuisiner, un Wi-Fi qui permet de travailler. Rien de spectaculaire, mais c'est ce qui revient dans les avis.",
+        "",
+        "Enregistrez ce post pour préparer votre logement. Et si vous louez déjà, dites-nous en commentaire ce que vos voyageurs vous demandent le plus souvent."
+      ],
+      "hashtags": [
+        "airbnbparis",
+        "locationcourteduree",
+        "conseilsairbnb",
+        "proprietaire",
+        "conciergerieparis"
+      ],
+      "alt": "Carrousel Haveo, les indispensables d'un Airbnb : deux parures de linge par lit, café et thé, produits d'accueil et sèche-cheveux, ustensiles de cuisine, Wi-Fi pour télétravailler, adaptateurs, parapluie et plaid. Photos d'objets et d'intérieurs lumineux.",
+      "contrat": "art. 3 (audit)"
+    },
+    {
+      "id": "avis-5-etoiles",
+      "modele": "edito",
+      "jour": 22,
+      "contenu": {
+        "rubrique": "Avis voyageurs",
+        "images": [
+          {
+            "type": "texte",
+            "kicker": "Avis Airbnb",
+            "titre": "Les 6 notes\n**d'un avis.**",
+            "grand": true,
+            "sous": "Et ce que nous faisons pour chacune."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1507652313519-d4e9174996dd.jpg",
+            "num": "01",
+            "kicker": "La propreté",
+            "titre": "La note\n**la plus regardée.**",
+            "texte": "Ménage contrôlé et plus de dix points vérifiés avant chaque arrivée."
+          },
+          {
+            "type": "texte",
+            "num": "02",
+            "kicker": "La précision",
+            "titre": "Une annonce\n**fidèle.**",
+            "texte": "Des photos et une description qui montrent le logement tel qu'il est. Pas de mauvaise surprise en poussant la porte."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1618219908412-a29a1bb7b86e.jpg",
+            "cadrage": "center 40%",
+            "num": "03",
+            "kicker": "L'arrivée",
+            "titre": "Une arrivée\n**sans stress.**",
+            "texte": "Codes et vidéo du trajet envoyés à l'avance. Le voyageur entre seul, à son heure."
+          },
+          {
+            "type": "texte",
+            "num": "04",
+            "kicker": "La communication",
+            "titre": "Des réponses\n**rapides.**",
+            "texte": "Nous répondons aux voyageurs avant et pendant le séjour, par téléphone ou par message."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1499856871958-5b9627545d1a.jpg",
+            "num": "05 · 06",
+            "kicker": "L'emplacement et le prix",
+            "titre": "Bien décrits,\n**bien ajustés.**",
+            "texte": "L'emplacement, on le met en valeur dans l'annonce. Le prix, on l'ajuste à la saison et aux événements."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1556020685-ae41abfc9365.jpg",
+            "cadrage": "center 60%",
+            "titre": "Vous visez\n**les 5 étoiles ?**",
+            "texte": "Parlons de votre logement.",
+            "cta": "Écrire sur WhatsApp"
+          }
+        ]
+      },
+      "legende": [
+        "Après chaque séjour, le voyageur ne donne pas une note, mais six. Les connaître, c'est savoir où agir.",
+        "",
+        "Propreté, précision de l'annonce, arrivée, communication, emplacement, rapport qualité-prix : faites défiler pour voir ce que nous faisons, concrètement, sur chacun de ces points.",
+        "",
+        "→ Vous voulez de meilleurs avis pour votre logement ? Écrivez-nous en message privé ou sur WhatsApp : {lien}."
+      ],
+      "hashtags": [
+        "airbnbparis",
+        "avisairbnb",
+        "locationcourteduree",
+        "conciergerieparis",
+        "proprietaire"
+      ],
+      "alt": "Carrousel Haveo, les 6 notes d'un avis Airbnb : propreté, précision, arrivée, communication, emplacement et rapport qualité-prix, avec ce que Haveo fait pour chacune.",
+      "contrat": "art. 3, annexe 3"
+    },
+    {
+      "id": "hiver",
+      "modele": "edito",
+      "jour": 24,
+      "contenu": {
+        "rubrique": "Saison",
+        "images": [
+          {
+            "type": "fond",
+            "photo": "photos/unsplash/1602874801007-bd458bb1b8b6.jpg",
+            "kicker": "Conseils d'hiver",
+            "titre": "Votre logement,\n**prêt pour l'hiver.**",
+            "grand": true,
+            "sous": "Quelques détails pour des voyageurs bien au chaud."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1519643381401-22c77e60520e.jpg",
+            "num": "01",
+            "kicker": "Le chauffage",
+            "titre": "Une pièce chaude\n**dès l'arrivée.**",
+            "texte": "Vérifiez le chauffage avant l'hiver, et expliquez son fonctionnement dans le livret d'accueil."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1616627561839-074385245ff6.jpg",
+            "num": "02",
+            "kicker": "Le linge",
+            "titre": "Couettes\n**et plaids.**",
+            "texte": "Une couette chaude par lit, une couverture en plus dans le placard, et un plaid sur le canapé."
+          },
+          {
+            "type": "texte",
+            "num": "03",
+            "kicker": "L'entrée",
+            "titre": "Où poser\n**son manteau ?**",
+            "texte": "Un paillasson, un porte-manteau, un endroit pour les chaussures mouillées : on y pense rarement, les voyageurs si."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1442512595331-e89e73853f31.jpg",
+            "num": "04",
+            "kicker": "Les boissons chaudes",
+            "titre": "Thé, café,\n**tisane.**",
+            "texte": "Un petit plaisir quand il fait froid dehors, et un mot de plus dans les avis."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1632829882891-5047ccc421bc.jpg",
+            "titre": "On prépare\n**votre logement ?**",
+            "texte": "Nous passons en revue l'équipement avec vous lors de la visite.",
+            "cta": "Écrire sur WhatsApp"
+          }
+        ]
+      },
+      "legende": [
+        "Pluie, froid, nuits courtes : en hiver, un logement bien préparé se remarque dès l'arrivée.",
+        "",
+        "Un chauffage qu'on sait régler, une couette chaude, un endroit où poser son manteau mouillé, du thé pour le soir. Faites défiler pour la liste complète, et enregistrez-la pour votre prochain passage dans le logement.",
+        "",
+        "→ Envie qu'on s'en occupe pour vous ? Écrivez-nous en message privé ou sur WhatsApp : {lien}."
+      ],
+      "hashtags": [
+        "airbnbparis",
+        "locationcourteduree",
+        "conseilsairbnb",
+        "hiver",
+        "proprietaire"
+      ],
+      "alt": "Carrousel Haveo, votre logement prêt pour l'hiver : chauffage vérifié et expliqué dans le livret d'accueil, couettes et plaids, entrée avec porte-manteau, thé et café. Photos de bougies, de linge chaud et d'une salle à manger enneigée.",
+      "contrat": "art. 3 (audit)"
+    },
+    {
+      "id": "regles-paris",
+      "modele": "edito",
+      "jour": 26,
+      "contenu": {
+        "rubrique": "Réglementation",
+        "images": [
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1509439581779-6298f75bf6e5.jpg",
+            "cadrage": "center 30%",
+            "kicker": "Louer à Paris",
+            "titre": "Les règles\n**à connaître.**",
+            "texte": "Trois points à vérifier avant de mettre votre logement en location courte durée."
+          },
+          {
+            "type": "texte",
+            "num": "01",
+            "kicker": "Le numéro d'enregistrement",
+            "titre": "Obligatoire\n**sur votre annonce.**",
+            "texte": "À Paris, un meublé de tourisme doit être déclaré en ligne auprès de la mairie. Le numéro obtenu doit apparaître sur chaque annonce."
+          },
+          {
+            "type": "texte",
+            "num": "02",
+            "kicker": "Résidence principale",
+            "titre": "90 jours\n**par an au maximum.**",
+            "texte": "Paris limite la location de votre résidence principale à 90 jours par an. Au-delà, il faut une autorisation."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1471623432079-b009d30b6729.jpg",
+            "num": "03",
+            "kicker": "Résidence secondaire",
+            "titre": "Une autorisation\n**préalable.**",
+            "texte": "Un logement qui n'est pas votre résidence principale demande un changement d'usage, souvent avec une compensation."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1585128792020-803d29415281.jpg",
+            "cadrage": "center 40%",
+            "titre": "Un doute sur\n**votre situation ?**",
+            "texte": "On vérifie avec vous les règles de votre commune avant de commencer.",
+            "cta": "Écrire sur WhatsApp",
+            "note": "Règles susceptibles d'évoluer : vérifiez-les auprès de votre mairie."
+          }
+        ]
+      },
+      "legende": [
+        "Louer en courte durée à Paris, c'est possible, à condition de connaître trois règles.",
+        "",
+        "Le numéro d'enregistrement sur l'annonce, la limite de 90 jours pour une résidence principale, l'autorisation de changement d'usage pour une résidence secondaire : faites défiler pour l'essentiel.",
+        "",
+        "Les règles changent d'une commune à l'autre en Île-de-France. Avant de commencer, on les vérifie avec vous pour votre adresse.",
+        "",
+        "→ Une question sur votre situation ? Écrivez-nous en message privé ou sur WhatsApp : {lien}."
+      ],
+      "hashtags": [
+        "airbnbparis",
+        "locationcourteduree",
+        "meubledetourisme",
+        "proprietaire",
+        "conciergerieparis"
+      ],
+      "alt": "Carrousel Haveo, louer à Paris, les règles à connaître : numéro d'enregistrement obligatoire sur l'annonce, résidence principale limitée à 90 jours par an, autorisation de changement d'usage pour une résidence secondaire.",
+      "contrat": ""
+    },
+    {
+      "id": "petites-attentions",
+      "modele": "edito",
+      "jour": 28,
+      "contenu": {
+        "rubrique": "Accueil",
+        "images": [
+          {
+            "type": "fond",
+            "photo": "photos/unsplash/1530610476181-d83430b64dcd.jpg",
+            "kicker": "Les petites attentions",
+            "titre": "La boulangerie du coin,\n**ça compte aussi.**",
+            "grand": true,
+            "sous": "Ce qui marque un séjour."
+          },
+          {
+            "type": "texte",
+            "num": "01",
+            "kicker": "Un mot d'accueil",
+            "titre": "Quelques lignes\n**personnelles.**",
+            "texte": "Un message de bienvenue, avec le prénom du voyageur. Ça ne coûte rien, et ça se remarque."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1509042239860-f550ce710b93.jpg",
+            "cadrage": "center 60%",
+            "num": "02",
+            "kicker": "Les bonnes adresses",
+            "titre": "Le quartier,\n**comme un habitant.**",
+            "texte": "Boulangerie, marché, café, pharmacie : les adresses qu'on donnerait à un ami."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1532372320572-cda25653a26d.jpg",
+            "num": "03",
+            "kicker": "Le livret d'accueil",
+            "titre": "Tout\n**au même endroit.**",
+            "texte": "Wi-Fi, chauffage, poubelles, transports : les réponses avant même les questions."
+          },
+          {
+            "type": "texte",
+            "num": "04",
+            "kicker": "Le premier soir",
+            "titre": "De quoi\n**se poser.**",
+            "texte": "Une bouteille d'eau au frais, un peu de café pour le lendemain matin. Le voyageur arrive fatigué, il le remarque."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1617806118233-18e1de247200.jpg",
+            "titre": "Les détails,\n**on s'en occupe.**",
+            "texte": "Parlons de votre logement.",
+            "cta": "Écrire sur WhatsApp"
+          }
+        ]
+      },
+      "legende": [
+        "Ce dont les voyageurs parlent dans leurs avis, ce n'est pas toujours le logement. C'est souvent un détail.",
+        "",
+        "Un mot d'accueil avec leur prénom, la boulangerie qu'on leur a conseillée, un livret qui répond à leurs questions avant qu'ils ne les posent. Faites défiler pour nos petites attentions préférées.",
+        "",
+        "Et vous, quel détail vous a marqué lors d'un séjour ? Dites-le-nous en commentaire."
+      ],
+      "hashtags": [
+        "airbnbparis",
+        "accueilvoyageurs",
+        "locationcourteduree",
+        "conciergerieparis",
+        "proprietaire"
+      ],
+      "alt": "Carrousel Haveo, les petites attentions : un mot d'accueil personnalisé, les bonnes adresses du quartier, un livret d'accueil complet, une bouteille d'eau et du café pour le premier soir. Photos de croissants, de cafés et d'un carnet.",
+      "contrat": "annexe 3 (livret d'accueil)"
+    },
+    {
+      "id": "erreurs",
+      "modele": "edito",
+      "jour": 30,
+      "contenu": {
+        "rubrique": "Conseils",
+        "images": [
+          {
+            "type": "texte",
+            "kicker": "Propriétaires",
+            "titre": "5 erreurs à éviter\n**en courte durée.**",
+            "grand": true
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1501045661006-fcebe0257c3f.jpg",
+            "num": "01",
+            "kicker": "Les photos",
+            "titre": "Des photos\n**trop sombres.**",
+            "texte": "Prises de jour, pièces rangées, lumières allumées : la première photo est celle que les voyageurs voient en premier."
+          },
+          {
+            "type": "texte",
+            "num": "02",
+            "kicker": "Le prix",
+            "titre": "Le même tarif\n**toute l'année.**",
+            "texte": "Salons, vacances, week-ends : la demande change, votre prix aussi."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1496181133206-80ce9b88a853.jpg",
+            "num": "03",
+            "kicker": "Les messages",
+            "titre": "Répondre\n**trop tard.**",
+            "texte": "Un voyageur qui attend une réponse réserve souvent ailleurs."
+          },
+          {
+            "type": "texte",
+            "num": "04",
+            "kicker": "L'arrivée",
+            "titre": "Des clés\n**à récupérer.**",
+            "texte": "Rendez-vous manqué, train en retard : l'arrivée autonome évite tout ça."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1620626011761-996317b8d101.jpg",
+            "num": "05",
+            "kicker": "Le ménage",
+            "titre": "Un ménage\n**trop rapide.**",
+            "texte": "Un cheveu dans la douche suffit à faire perdre une étoile."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1591088398332-8a7791972843.jpg",
+            "titre": "Vous vous reconnaissez ?\n**On en parle.**",
+            "texte": "Sans engagement, sur WhatsApp ou en message privé.",
+            "cta": "Écrire sur WhatsApp"
+          }
+        ]
+      },
+      "legende": [
+        "Photos sombres, prix figé, réponses tardives : ces erreurs coûtent des réservations sans qu'on s'en rende compte.",
+        "",
+        "Faites défiler pour les 5 qu'on voit le plus souvent chez les propriétaires qui louent seuls, et ce qu'on fait à la place.",
+        "",
+        "Laquelle vous a déjà joué des tours ? Dites-le-nous en commentaire, sans jugement."
+      ],
+      "hashtags": [
+        "airbnbparis",
+        "locationcourteduree",
+        "conseilsairbnb",
+        "proprietaire",
+        "conciergerieparis"
+      ],
+      "alt": "Carrousel Haveo, 5 erreurs à éviter en location courte durée : des photos trop sombres, le même tarif toute l'année, répondre trop tard, des clés à récupérer, un ménage trop rapide.",
+      "contrat": ""
+    },
+    {
+      "id": "voyageurs-pro",
+      "modele": "edito",
+      "jour": 32,
+      "contenu": {
+        "rubrique": "Voyageurs",
+        "images": [
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1499856871958-5b9627545d1a.jpg",
+            "kicker": "Voyageurs professionnels",
+            "titre": "Ils viennent à Paris\n**pour travailler.**",
+            "texte": "Et ils remplissent les nuits du lundi au jeudi."
+          },
+          {
+            "type": "texte",
+            "kicker": "Pourquoi eux",
+            "titre": "Toute l'année,\n**en semaine.**",
+            "texte": "Salons, rendez-vous, formations, missions : les voyageurs professionnels réservent aussi quand les touristes sont moins nombreux."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1496181133206-80ce9b88a853.jpg",
+            "num": "01",
+            "kicker": "Le bureau",
+            "titre": "Une table,\n**une bonne chaise.**",
+            "texte": "Et un Wi-Fi rapide, avec le code bien visible à l'entrée."
+          },
+          {
+            "type": "texte",
+            "num": "02",
+            "kicker": "L'arrivée",
+            "titre": "Un train\n**à 22 h ?**",
+            "texte": "Avec l'arrivée autonome, le voyageur entre à l'heure qui l'arrange, sans attendre personne."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1588046130717-0eb0c9a3ba15.jpg",
+            "cadrage": "center 45%",
+            "num": "03",
+            "kicker": "La nuit",
+            "titre": "Un sommeil\n**réparateur.**",
+            "texte": "Rideaux occultants et bonne literie : il se lève tôt le lendemain."
+          },
+          {
+            "type": "fin",
+            "photo": "photos/unsplash/1618219908412-a29a1bb7b86e.jpg",
+            "cadrage": "center 40%",
+            "titre": "Votre logement peut\n**les accueillir.**",
+            "texte": "Parlons-en.",
+            "cta": "Écrire sur WhatsApp"
+          }
+        ]
+      },
+      "legende": [
+        "En Île-de-France, beaucoup de voyageurs ne viennent pas en vacances. Ils viennent pour travailler.",
+        "",
+        "Salons, rendez-vous, formations : ils réservent en semaine, toute l'année, et cherchent un logement simple où bien dormir et travailler. Faites défiler pour voir ce qu'ils attendent, et comment y répondre.",
+        "",
+        "→ Votre logement est proche d'un quartier d'affaires ou d'un parc des expositions ? Écrivez-nous en message privé ou sur WhatsApp : {lien}."
+      ],
+      "hashtags": [
+        "airbnbparis",
+        "locationcourteduree",
+        "voyageaffaires",
+        "proprietaire",
+        "conciergerieparis"
+      ],
+      "alt": "Carrousel Haveo, accueillir les voyageurs professionnels : ils réservent en semaine toute l'année ; un bureau avec un Wi-Fi rapide, l'arrivée autonome à toute heure, une literie de qualité et des rideaux occultants.",
+      "contrat": "art. 3, annexe 3"
+    },
+    {
       "id": "logement-exemple",
       "modele": "edito",
-      "jour": 53,
+      "jour": 34,
       "contenu": {
         "rubrique": "[Quartier, ville]",
         "images": [
@@ -1121,7 +1656,7 @@
     }
   ],
   "suite": {
-    "titre": "La série suivante (sujets à valider)",
+    "titre": "La suite : le post n° 20",
     "piliers": [
       {
         "nom": "Logements et coulisses",
@@ -1146,68 +1681,12 @@
     ],
     "calendrier": [
       {
-        "jour": 53,
-        "pilier": "Conseils aux propriétaires",
+        "jour": 36,
+        "pilier": "Accueil",
         "format": "Carrousel",
-        "sujet": "Le numéro d'enregistrement à Paris : ce qu'il faut savoir",
-        "accroche": "Sans numéro d'enregistrement, pas d'annonce à Paris. Voici comment l'obtenir.",
-        "preparer": "Démarche, affichage sur l'annonce, limite de jours pour une résidence principale. Vérifier les règles en vigueur avant de publier."
-      },
-      {
-        "jour": 55,
-        "pilier": "Logements et coulisses",
-        "format": "Carrousel",
-        "sujet": "Le linge de lit, première impression des voyageurs",
-        "accroche": "Avant même d'ouvrir la fenêtre, vos voyageurs regardent le lit.",
-        "preparer": "Deux parures par couchage, draps blancs, lit fait comme à l'hôtel. Photos de chambres lumineuses."
-      },
-      {
-        "jour": 57,
-        "pilier": "Conseils aux propriétaires",
-        "format": "Carrousel",
-        "sujet": "Le livret d'accueil : les adresses qui changent un séjour",
-        "accroche": "La boulangerie du coin vaut parfois plus qu'un monument dans un avis.",
-        "preparer": "Boulangerie, supermarché ouvert tard, pharmacie, transports. Photos de Paris."
-      },
-      {
-        "jour": 59,
-        "pilier": "Logements et coulisses",
-        "format": "Carrousel",
-        "sujet": "Ce que les voyageurs regardent dans un avis 5 étoiles",
-        "accroche": "Propreté, arrivée, communication, literie : ce qui fait les cinq étoiles.",
-        "preparer": "Sans inventer d'avis : les critères notés par Airbnb, et ce que Haveo fait pour chacun."
-      },
-      {
-        "jour": 61,
-        "pilier": "Conseils aux propriétaires",
-        "format": "Photo",
-        "sujet": "Janvier à Paris : les salons remplissent aussi les logements",
-        "accroche": "Janvier n'est pas forcément une saison creuse à Paris.",
-        "preparer": "Salons et événements professionnels de début d'année. Vérifier les dates avant de publier."
-      },
-      {
-        "jour": 63,
-        "pilier": "Conseils aux propriétaires",
-        "format": "Carrousel",
-        "sujet": "5 détails qui rendent une annonce irrésistible",
-        "accroche": "Une annonce se joue souvent sur la première photo.",
-        "preparer": "Photos lumineuses, titre clair, accès expliqué, équipements listés, règles simples."
-      },
-      {
-        "jour": 65,
-        "pilier": "Offre et contact",
-        "format": "Photo",
-        "sujet": "Qui est derrière Haveo ?",
-        "accroche": "[Prénom], fondateur de Haveo : pourquoi j'ai lancé une conciergerie à Paris.",
-        "preparer": "Une vraie photo de toi et quelques lignes sur ton parcours, à fournir."
-      },
-      {
-        "jour": 67,
-        "pilier": "Offre et contact",
-        "format": "Post",
-        "sujet": "Rappel : le mois offert, pour les 5 premiers logements",
-        "accroche": "Plus que [X] places sur 5 pour le mois offert, jusqu'au 1er mars.",
-        "preparer": "Indiquer le nombre exact de places restantes, seulement s'il est vrai."
+        "sujet": "Le guide d'accueil Haveo",
+        "accroche": "Ce que vos voyageurs reçoivent avant d'arriver : le guide d'accueil, page par page.",
+        "preparer": "À faire une fois le guide d'accueil refait : quelques pages en images, avec ce qu'elles apportent au voyageur."
       }
     ],
     "reels": "Les Reels peuvent s'ajouter entre deux posts ; décoche « Afficher dans la grille du profil » pour ne pas changer l'ordre de la grille.",

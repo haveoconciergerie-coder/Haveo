@@ -612,7 +612,7 @@ footer .logo svg{height:42px;width:auto;display:block}
 .ed-fond .ed-foot{color:rgba(255,255,255,.85);border-top-color:rgba(255,255,255,.3)}
 .ed-fond .ed-cta{background:#FFFFFF;color:${C.vert}}
 /* clair : photo claire, texte foncé en haut */
-.ed-clair .ed-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 45%)}
+.ed-clair .ed-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 45%,rgba(255,255,255,0) 78%,rgba(255,255,255,.82) 100%)}
 .ed-clair .ed-in{padding-top:70px}
 .ed-clair .ed-foot{border-top-color:rgba(15,76,76,.18)}
 /* carte : photo en haut, encart blanc qui la chevauche */
