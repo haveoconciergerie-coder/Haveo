@@ -1143,12 +1143,12 @@
           },
           {
             "type": "carte",
-            "photo": "photos/unsplash/1617897903246-719242758050.jpg",
-            "cadrage": "center 55%",
-            "num": "07",
+            "photo": "photos/unsplash/1563241527-3004b7be0ffd.jpg",
+            "cadrage": "center 40%",
             "kicker": "Le marketing sensoriel",
             "titre": "Un logement aéré,\n**qui sent bon.**",
-            "texte": "On aère avant chaque arrivée, puis une odeur légère : un diffuseur à bâtonnets, du linge qui sent le propre. La première impression passe aussi par le nez."
+            "texte": "On aère avant chaque arrivée, et le linge doit sentir bon le propre. Un diffuseur à bâtonnets fait le reste. La première impression passe aussi par l'odorat.",
+            "num": "07"
           },
           {
             "type": "fin",
@@ -1173,7 +1173,7 @@
         "proprietaire",
         "conciergerieparis"
       ],
-      "alt": "Carrousel Haveo, les indispensables d'un Airbnb : deux parures de linge par lit, café et thé, produits d'accueil et sèche-cheveux, ustensiles de cuisine, Wi-Fi pour télétravailler, adaptateurs, parapluie et plaid, logement aéré avec une odeur légère. Photos d'objets et d'intérieurs lumineux.",
+      "alt": "Carrousel Haveo, les indispensables d'un Airbnb : deux parures de linge par lit, café et thé, produits d'accueil et sèche-cheveux, ustensiles de cuisine, Wi-Fi pour télétravailler, adaptateurs, parapluie et plaid, logement aéré, linge qui sent bon et diffuseur à bâtonnets. Photos d'objets et d'intérieurs lumineux.",
       "contrat": "art. 3 (audit)"
     },
     {
