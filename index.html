@@ -1119,10 +1119,10 @@
       .method-cards-container {
         flex-direction: column;
         overflow: visible;
-        gap: 20px;
+        gap: 28px;
         padding: 0 16px;
         margin-top: 32px;
-        contain: layout paint;
+        contain: layout;
       }
       .method-connect-line { display: none; }
       .method-connect-line--mobile {
@@ -1162,19 +1162,35 @@
         align-self: flex-end;
       }
       .method-pin-card .mpc-inner {
+        width: 100%;
         transform: rotate(2deg);
-        transition: transform 0.3s cubic-bezier(.16,1,.3,1);
+        transition: transform 0.3s cubic-bezier(.16,1,.3,1), width 0.3s cubic-bezier(.16,1,.3,1);
       }
       .mpc-card-right .mpc-inner {
         transform: rotate(-2deg);
       }
-      .method-pin-card.mob-open {
-        width: 100%;
+      /* Ouverture « en surimpression » : la carte garde sa place et sa hauteur (verrouillée en JS),
+         seul son contenu s'étend par-dessus les suivantes, donc aucune autre étape ne bouge. */
+      .method-pin-card.mob-open,
+      .method-pin-card.mob-closing {
+        z-index: 6;
       }
+      .method-pin-card.mob-open .mpc-inner,
+      .method-pin-card.mob-closing .mpc-inner {
+        position: absolute;
+        top: 0;
+      }
+      .mpc-card-left.mob-open .mpc-inner,
+      .mpc-card-left.mob-closing .mpc-inner { left: 0; }
+      .mpc-card-right.mob-open .mpc-inner,
+      .mpc-card-right.mob-closing .mpc-inner { right: 0; }
+      /* la dernière étape s'ouvre vers le haut pour ne pas dépasser le bas de la section */
+      .method-pin-card:last-child.mob-open .mpc-inner,
+      .method-pin-card:last-child.mob-closing .mpc-inner { top: auto; bottom: 0; }
       .method-pin-card.mob-open .mpc-inner {
+        width: 178.5714%;
         transform: rotate(0deg);
         box-shadow: 0 16px 32px rgba(0,0,0,0.12);
-        transition: transform 0.3s cubic-bezier(.16,1,.3,1);
       }
       .method-pin-card:hover .mpc-inner { transform: rotate(2deg); }
       .mpc-card-right:hover .mpc-inner { transform: rotate(-2deg); }
@@ -3478,8 +3494,7 @@
         cards.forEach(function(card) {
           var photo = card.querySelector('.mob-method-photo');
           if (!photo) return;
-          var inner = card.querySelector('.mpc-inner');
-          var innerH = inner.offsetHeight;
+          var innerH = card.offsetHeight;
           var photoH = photo.offsetHeight;
           photo.style.top = Math.max(0, (innerH - photoH) / 2) + 'px';
         });
@@ -3495,9 +3510,8 @@
 
         var points = [];
         cards.forEach(function(card) {
-          var inner = card.querySelector('.mpc-inner');
-          var cx = card.offsetLeft + inner.offsetLeft + inner.offsetWidth / 2;
-          var cy = card.offsetTop + inner.offsetTop + inner.offsetHeight / 2;
+          var cx = card.offsetLeft + card.offsetWidth / 2;
+          var cy = card.offsetTop + card.offsetHeight / 2;
           points.push({ x: cx, y: cy });
         });
         if (points.length < 2) return;
@@ -3529,9 +3543,26 @@
         }
       }
 
+      /* Verrouille la hauteur de la carte (fermée) pendant qu'elle est ouverte ou en cours de fermeture :
+         son contenu passe alors en surimpression sans pousser les autres étapes. */
+      function lockHeight(card) {
+        clearTimeout(card._unlockTimer);
+        if (!card.style.height) card.style.height = card.getBoundingClientRect().height + 'px';
+      }
+      function unlockLater(card) {
+        clearTimeout(card._unlockTimer);
+        card._unlockTimer = setTimeout(function() {
+          card.classList.remove('mob-closing');
+          if (!card.classList.contains('mob-open')) card.style.height = '';
+        }, reduced ? 0 : 360);
+      }
+
       function closeCard(card) {
         if (!card) return;
+        var wasOpen = card.classList.contains('mob-open');
+        if (wasOpen) card.classList.add('mob-closing');
         card.classList.remove('mob-open');
+        if (wasOpen) unlockLater(card);
         card.setAttribute('aria-expanded', 'false');
         var icon = card.querySelector('.mob-expand-icon');
         if (icon) icon.textContent = '+';
@@ -3541,6 +3572,8 @@
       }
 
       function openCardFn(card) {
+        lockHeight(card);
+        card.classList.remove('mob-closing');
         if (openCard && openCard !== card) closeCard(openCard);
         card.classList.add('mob-open');
         card.setAttribute('aria-expanded', 'true');
@@ -3550,12 +3583,15 @@
         if (photo) photo.classList.add('mob-photo-hidden');
         openCard = card;
 
-        var dur = reduced ? 0 : 420;
+        /* Aucun défilement automatique sauf si le texte ouvert est coupé en haut ou en bas de l'écran,
+           et alors on décale le minimum nécessaire. */
+        var dur = reduced ? 0 : 340;
         setTimeout(function() {
-          var rect = card.getBoundingClientRect();
-          if (rect.top < 80 || rect.bottom > window.innerHeight) {
-            card.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
-          }
+          var rect = card.querySelector('.mpc-inner').getBoundingClientRect();
+          var dy = 0;
+          if (rect.bottom > window.innerHeight - 16) dy = rect.bottom - window.innerHeight + 24;
+          if (rect.top - dy < 84) dy = rect.top - 96;
+          if (dy) window.scrollBy({ top: dy, behavior: reduced ? 'auto' : 'smooth' });
         }, dur);
       }
 
@@ -3597,6 +3633,7 @@
         var w = window.innerWidth;
         if (w === lastWidth) return;
         lastWidth = w;
+        if (openCard) closeCard(openCard);
         clearTimeout(resizeTimer);
         resizeTimer = setTimeout(function() {
           positionPhotos();
@@ -3634,7 +3671,9 @@
         cards.forEach(function(card) {
           card.removeEventListener('click', onCardClick);
           card.removeEventListener('keydown', onCardKeydown);
-          card.classList.remove('mob-open');
+          clearTimeout(card._unlockTimer);
+          card.style.height = '';
+          card.classList.remove('mob-open', 'mob-closing');
           card.setAttribute('aria-expanded', 'false');
           var photo = card.querySelector('.mob-method-photo');
           if (photo) photo.classList.remove('mob-photo-hidden');
