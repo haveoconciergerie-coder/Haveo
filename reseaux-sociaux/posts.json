@@ -1712,5 +1712,402 @@
       "Visites du profil",
       "Demandes d'estimation et de visite venues d'Instagram ou de Facebook"
     ]
+  },
+  "google": {
+    "intro": "Un post par semaine sur votre fiche Google, le même jour que le post Instagram. Les mêmes images et textes servent pour PagesJaunes et Apple Business Connect.",
+    "posts": [
+      {
+        "id": "presentation",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Conciergerie Airbnb",
+          "type": "fond",
+          "photo": "photos/unsplash/1615529182904-14819c35db37.jpg",
+          "kicker": "Paris & Île-de-France",
+          "titre": "Vous louez.\nHaveo s'occupe **du reste.**"
+        },
+        "texte": [
+          "Vous voulez louer votre logement sur Airbnb sans y passer vos soirées ? Haveo est une conciergerie de location courte durée, à Paris et en Île-de-France.",
+          "Annonce et photos, accueil des voyageurs, ménage et linge, prix ajustés selon la saison : nous nous occupons de tout, avec un seul interlocuteur. Vous gardez la main sur votre calendrier et vous êtes informé de chaque séjour.",
+          "Découvrez nos services et estimez les revenus de votre logement sur notre site."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 0
+      },
+      {
+        "id": "offre-1er-mois",
+        "type": "offre",
+        "image": {
+          "rubrique": "Offre de lancement",
+          "type": "carte",
+          "photo": "photos/unsplash/1631679706909-1844bbd07221.jpg",
+          "kicker": "5 premiers logements",
+          "titre": "Le 1er mois\n**offert.**",
+          "texte": "Aucun honoraire de conciergerie sur votre premier mois."
+        },
+        "texte": [
+          "Pour notre lancement, le premier mois est offert aux 5 premiers logements qui nous rejoignent.",
+          "Pendant ce mois, nous ne prenons aucun honoraire de conciergerie : vous testez notre accompagnement sans risque. Le contrat est sans engagement, résiliable à tout moment avec un préavis de 7 jours. La visite et l'audit de votre logement sont offerts eux aussi.",
+          "Le ménage, le linge et les consommables restent facturés à part, selon une grille connue à l'avance."
+        ],
+        "bouton": "Utiliser l'offre",
+        "lien": "https://haveo-conciergerie.fr",
+        "titreOffre": "Le 1er mois offert aux 5 premiers logements",
+        "debut": "2026-12-28",
+        "fin": "2027-03-01",
+        "conditions": "Offre réservée aux 5 premiers logements confiés à Haveo avant le 1er mars 2027. Aucun honoraire de conciergerie sur le premier mois de location ; ménage, linge et consommables facturés à part.",
+        "jour": 7
+      },
+      {
+        "id": "estimation",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Estimation",
+          "type": "carte",
+          "photo": "photos/unsplash/1502672260266-1c1ef2d93688.jpg",
+          "kicker": "Simulateur en ligne",
+          "titre": "Combien rapporterait\n**votre logement ?**",
+          "texte": "Votre estimation en 2 minutes, sur notre site."
+        },
+        "texte": [
+          "Combien pourrait rapporter votre logement en location courte durée ? Notre simulateur vous donne une première estimation en 2 minutes.",
+          "Il tient compte de la commune, de la surface, du nombre de couchages et des équipements. Pour aller plus loin, nous réalisons ensuite une étude de marché détaillée de votre logement, à partir des logements comparables autour de chez vous.",
+          "Estimation indicative et non contractuelle."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr/#simulateur",
+        "jour": 14
+      },
+      {
+        "id": "services",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Nos services",
+          "type": "carte",
+          "photo": "photos/unsplash/1616046229478-9901c5536a45.jpg",
+          "kicker": "Six services",
+          "titre": "Un seul interlocuteur,\n**tout est pris en charge.**"
+        },
+        "texte": [
+          "Une conciergerie Airbnb, c'est surtout un seul interlocuteur pour tout ce que demande votre location.",
+          "Chez Haveo, cela couvre six services : l'annonce et les photos, l'accueil et les clés, le ménage et le linge, la relation avec les voyageurs, les prix conseillés et le suivi des incidents. Vous choisissez ceux dont votre logement a besoin.",
+          "Tous nos services sont détaillés sur notre site."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr/nos-services.html",
+        "jour": 21
+      },
+      {
+        "id": "menage-linge",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Ménage et linge",
+          "type": "carte",
+          "photo": "photos/unsplash/1617325247661-675ab4b64ae2.jpg",
+          "kicker": "À chaque départ",
+          "titre": "Un logement\n**impeccable.**",
+          "texte": "Ménage contrôlé, draps et serviettes propres, produits d'accueil en place."
+        },
+        "texte": [
+          "La propreté, c'est la note que les voyageurs regardent en premier sur Airbnb.",
+          "Après chaque départ, le ménage est fait pièce par pièce et contrôlé. Les draps et les serviettes sont changés, le lit est refait avec soin et les produits d'accueil sont remis en place. Votre logement est prêt pour le voyageur suivant, comme une chambre d'hôtel.",
+          "Parlons de votre logement : écrivez-nous depuis notre site."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr/nos-services.html",
+        "jour": 28
+      },
+      {
+        "id": "arrivee-autonome",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Accueil des voyageurs",
+          "type": "carte",
+          "photo": "photos/unsplash/1618219908412-a29a1bb7b86e.jpg",
+          "kicker": "Arrivée autonome",
+          "titre": "Arriver sans\n**attendre personne.**",
+          "texte": "Codes, vidéo du trajet, boîte à clés ou serrure connectée."
+        },
+        "texte": [
+          "Vos voyageurs peuvent arriver à l'heure qui leur convient, sans attendre personne.",
+          "La veille, ils reçoivent l'adresse, les codes d'accès et le livret d'accueil, avec une courte vidéo du trajet jusqu'à la porte. Ils entrent seuls, par une boîte à clés ou une serrure connectée choisie avec vous. Un accueil en personne reste possible si votre logement le demande.",
+          "Pendant tout le séjour, ils peuvent nous joindre par téléphone ou par message."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 35
+      },
+      {
+        "id": "annonce-photos",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Annonce et photos",
+          "type": "carte",
+          "photo": "photos/unsplash/1493809842364-78817add7ffb.jpg",
+          "kicker": "Votre annonce",
+          "titre": "Une annonce qui\n**donne envie.**",
+          "texte": "Photos, description, livret d'accueil : nous préparons tout."
+        },
+        "texte": [
+          "Sur Airbnb, la première photo décide souvent de la réservation.",
+          "Nous préparons votre annonce de A à Z : photos lumineuses, description fidèle, livret d'accueil et inventaire. Rien n'est publié sans votre accord.",
+          "Une annonce claire et honnête, c'est aussi de meilleurs avis : le logement ressemble à ce que le voyageur a vu."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 42
+      },
+      {
+        "id": "prix",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Prix conseillés",
+          "type": "carte",
+          "photo": "photos/unsplash/1499856871958-5b9627545d1a.jpg",
+          "kicker": "Prix conseillés",
+          "titre": "Le bon prix,\n**chaque nuit.**",
+          "texte": "Selon la saison, les week-ends et les événements."
+        },
+        "texte": [
+          "Salons, vacances scolaires, grands événements à Paris : la demande change toute l'année, votre prix aussi.",
+          "Nous ajustons le tarif de votre logement nuit par nuit, selon la saison, les week-ends et l'agenda parisien, toujours dans les limites que vous avez fixées.",
+          "Le but : remplir les creux sans brader les nuits les plus demandées."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 49
+      },
+      {
+        "id": "controle-10-points",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Ménage et contrôle",
+          "type": "carte",
+          "photo": "photos/unsplash/1584622650111-993a426fbf0a.jpg",
+          "kicker": "Avant chaque arrivée",
+          "titre": "**10 points**\ncontrôlés."
+        },
+        "texte": [
+          "Des cheveux dans la douche ou un Wi-Fi en panne, et c'est une étoile en moins sur l'avis.",
+          "Avant chaque arrivée, nous faisons le tour du logement et vérifions plus de 10 points : sols et surfaces, salle de bain, cuisine et vaisselle, lit et serviettes, produits d'accueil, Wi-Fi et équipements, clés et accès, et même l'odeur quand on pousse la porte.",
+          "Une ampoule grillée, un appareil en panne ? Vous êtes prévenu sous 24 h."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 56
+      },
+      {
+        "id": "entre-deux-voyageurs",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Les coulisses",
+          "type": "carte",
+          "photo": "photos/unsplash/1533090161767-e6ffed986c88.jpg",
+          "kicker": "Entre deux voyageurs",
+          "titre": "11 h → **16 h.**",
+          "texte": "Cinq heures pour que tout soit prêt."
+        },
+        "texte": [
+          "11 h, le voyageur part. 16 h, le suivant arrive. Entre les deux, cinq heures pour que tout soit parfait.",
+          "Nous faisons le tour du logement, puis le ménage pièce par pièce. Le linge est changé, les points de contrôle vérifiés, l'état des lieux pris en photos et en vidéo. Le voyageur suivant a reçu ses codes : il n'a plus qu'à pousser la porte.",
+          "Vous préférez ne plus vous en occuper ? Parlons-en."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 63
+      },
+      {
+        "id": "etat-des-lieux",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Après un séjour",
+          "type": "carte",
+          "photo": "photos/unsplash/1600488999585-e4364713b90a.jpg",
+          "kicker": "État des lieux",
+          "titre": "Photos et vidéos\n**horodatées.**",
+          "texte": "En cas de dégât, nous montons le dossier pour vous."
+        },
+        "texte": [
+          "Un dégât après un séjour ? Avec un état des lieux en photos, le dossier est simple à défendre.",
+          "Avant chaque arrivée, le logement est photographié et filmé, pièce par pièce, avec la date et l'heure. Si quelque chose est cassé ou abîmé, nous le constatons sous 48 h et déclarons le dommage à la plateforme ou au voyageur dans les délais.",
+          "Vous êtes informé à chaque étape, sans courir après."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 70
+      },
+      {
+        "id": "relation-voyageurs",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Relation voyageurs",
+          "type": "carte",
+          "photo": "photos/unsplash/1586953208448-b95a79798f07.jpg",
+          "kicker": "Avant et pendant le séjour",
+          "titre": "Des voyageurs\n**bien accompagnés.**"
+        },
+        "texte": [
+          "Une question à 22 h, un code qui ne fonctionne pas : vos voyageurs ont quelqu'un à qui parler.",
+          "Nous répondons aux voyageurs avant et pendant leur séjour, par téléphone ou par message, et réglons les petits imprévus. Vous n'êtes plus dérangé à chaque question, et tout incident vous est signalé sous 24 h.",
+          "La communication fait partie des notes que les voyageurs laissent sur Airbnb."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 77
+      },
+      {
+        "id": "zone",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Notre zone",
+          "type": "fond",
+          "photo": "photos/unsplash/1478391679764-b2d8b3cd1e94.jpg",
+          "kicker": "Où nous intervenons",
+          "titre": "Paris, et toute\n**l'Île-de-France.**"
+        },
+        "texte": [
+          "Haveo intervient à Paris et dans les huit départements d'Île-de-France.",
+          "Paris, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne, Yvelines, Essonne, Val-d'Oise et Seine-et-Marne : le même soin pour chaque logement, avec un seul interlocuteur.",
+          "Votre logement est en Île-de-France ? Estimez ses revenus sur notre site."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 84
+      },
+      {
+        "id": "regles-paris",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Réglementation",
+          "type": "carte",
+          "photo": "photos/unsplash/1509439581779-6298f75bf6e5.jpg",
+          "kicker": "Louer à Paris",
+          "titre": "Les règles\n**à connaître.**"
+        },
+        "texte": [
+          "Louer en courte durée à Paris, c'est possible, à condition de connaître trois règles.",
+          "Le logement doit être déclaré en mairie, et le numéro d'enregistrement doit apparaître sur chaque annonce. Une résidence principale peut être louée jusqu'à 90 jours par an à Paris. Une résidence secondaire demande une autorisation de changement d'usage.",
+          "Les règles changent d'une commune à l'autre : nous les vérifions avec vous avant de commencer. Règles susceptibles d'évoluer, à confirmer auprès de votre mairie."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 91
+      },
+      {
+        "id": "avis-voyageurs",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Avis voyageurs",
+          "type": "carte",
+          "photo": "photos/unsplash/1512918728675-ed5a9ecdebfd.jpg",
+          "kicker": "Avis Airbnb",
+          "titre": "Les 6 critères\n**notés par vos voyageurs.**"
+        },
+        "texte": [
+          "Après chaque séjour sur Airbnb, le voyageur ne donne pas une note, mais six.",
+          "Propreté, précision de l'annonce, arrivée, communication, emplacement et rapport qualité-prix. Chacun se travaille : ménage contrôlé, annonce fidèle, arrivée autonome bien expliquée, réponses rapides, prix ajusté à la saison.",
+          "De bonnes notes, c'est plus de visibilité dans les recherches et plus de réservations."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 98
+      },
+      {
+        "id": "hiver",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Saison",
+          "type": "carte",
+          "photo": "photos/unsplash/1616627561839-074385245ff6.jpg",
+          "kicker": "Conseils d'hiver",
+          "titre": "Votre logement,\n**prêt pour l'hiver.**"
+        },
+        "texte": [
+          "En hiver, un logement bien préparé se remarque dès l'arrivée.",
+          "Un chauffage qu'on sait régler, expliqué dans le livret d'accueil. Une couette chaude par lit et un plaid sur le canapé. Un porte-manteau et un endroit pour les chaussures mouillées. Du thé et du café pour le soir.",
+          "Lors de la visite, nous passons en revue l'équipement de votre logement avec vous."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 105
+      },
+      {
+        "id": "voyageurs-pro",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Voyageurs",
+          "type": "carte",
+          "photo": "photos/unsplash/1496181133206-80ce9b88a853.jpg",
+          "kicker": "Voyageurs professionnels",
+          "titre": "Ils viennent à Paris\n**pour travailler.**"
+        },
+        "texte": [
+          "En Île-de-France, beaucoup de voyageurs ne viennent pas en vacances : ils viennent pour travailler.",
+          "Salons, rendez-vous, formations : ils réservent en semaine, toute l'année, et cherchent un logement simple où bien dormir et travailler. Un bureau, un Wi-Fi rapide, une arrivée possible tard le soir et une bonne literie font la différence.",
+          "Votre logement est proche d'un quartier d'affaires ou d'un parc des expositions ? Parlons-en."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 112
+      },
+      {
+        "id": "residence-principale",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Résidence principale",
+          "type": "carte",
+          "photo": "photos/unsplash/1524758631624-e2822e304c36.jpg",
+          "kicker": "Pendant vos absences",
+          "titre": "Vous partez ?\n**Votre logement travaille.**"
+        },
+        "texte": [
+          "Vous partez en vacances ou en déplacement ? Votre résidence principale peut accueillir des voyageurs pendant votre absence.",
+          "À Paris, vous pouvez la louer jusqu'à 90 jours par an, et 120 jours au maximum ailleurs, selon les règles de votre commune. Nous nous occupons de l'annonce, de l'accueil et du ménage, et nous bloquons vos dates quand vous voulez profiter de votre logement : prévenez-nous simplement 7 jours avant.",
+          "Vous retrouvez votre logement propre, comme vous l'avez laissé."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 119
+      },
+      {
+        "id": "odeur-accueil",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Accueil",
+          "type": "carte",
+          "photo": "photos/unsplash/1563241527-3004b7be0ffd.jpg",
+          "kicker": "Le marketing sensoriel",
+          "titre": "Un logement aéré,\n**qui sent bon.**"
+        },
+        "texte": [
+          "La première impression d'un voyageur passe aussi par l'odorat.",
+          "Avant chaque arrivée, nous aérons le logement et vérifions que le linge sent bon le propre. Un diffuseur à bâtonnets fait le reste. Ajoutez un livret d'accueil clair et quelques bonnes adresses du quartier : ce sont ces détails qui reviennent dans les avis.",
+          "Parlons de votre logement."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 126
+      },
+      {
+        "id": "visite-audit",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Premier rendez-vous",
+          "type": "carte",
+          "photo": "photos/unsplash/1600210492486-724fe5c67fb0.jpg",
+          "kicker": "Visite et audit offerts",
+          "titre": "Parlons de\n**votre logement.**"
+        },
+        "texte": [
+          "Avant de commencer, nous venons voir votre logement avec vous. La visite et l'audit sont offerts.",
+          "Ensemble, nous passons en revue l'équipement, le mode d'arrivée des voyageurs et les règles de votre commune, puis nous vous présentons une estimation de vos revenus. Sans engagement : vous décidez ensuite.",
+          "Prenez contact depuis notre site."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 133
+      }
+    ]
   }
 }

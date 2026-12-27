@@ -181,6 +181,40 @@ for (const u of d.aLaUne || []) for (const [j, s] of (u.stories || []).entries()
   const { conseil, ...visible } = s;
   if (TEL.test(JSON.stringify(visible))) err(`Story « ${u.titre} » n° ${j + 1} : numéro de téléphone interdit (utilise le sticker « Lien » WhatsApp)`);
 }
+// Posts Google (fiche d'établissement), repris tels quels sur PagesJaunes et Apple Business Connect
+const TYPES_GOOGLE = { nouveaute: 'Nouveauté', offre: 'Offre' };
+const google = ((d.google && d.google.posts) || []).map((g, i) => ({
+  ...g, numero: i + 1,
+  fichier: `haveo-google-${pad2(i + 1)}-${g.id}.jpg`,
+  date: datePost(g.jour ?? i * 7),
+  description: typo(g.texte.join('\n\n')),
+}));
+{
+  const vus = new Set(), photos = new Map();
+  for (const g of google) {
+    const nom = `Post Google ${g.numero} (${g.id})`;
+    if (vus.has(g.id)) err(`${nom} : identifiant déjà utilisé`); vus.add(g.id);
+    if (!TYPES_GOOGLE[g.type]) err(`${nom} : type « ${g.type} » inconnu (nouveaute, offre)`);
+    const n = [...g.description].length;
+    if (n > 1500) err(`${nom} : description de ${n} caractères, Google en accepte 1 500`);
+    else if (n > 750) warn(`${nom} : description de ${n} caractères ; Google n'en montre que le début, vise moins de 750`);
+    if (TEL.test(g.description + JSON.stringify(g.image))) err(`${nom} : numéro de téléphone interdit (Google refuse les posts qui en contiennent)`);
+    if (/https?:\/\/|www\./.test(g.description)) err(`${nom} : pas de lien dans la description, utilise le bouton`);
+    if (/#\w/.test(g.description)) warn(`${nom} : les hashtags ne servent à rien sur Google`);
+    for (const mot of R.motsInterdits) {
+      const re = new RegExp(`(^|[^\\p{L}])${mot.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}])`, 'iu');
+      if (re.test(g.description + JSON.stringify(g.image))) err(`${nom} : « ${mot} » est dans la liste des mots à ne pas utiliser`);
+    }
+    if (g.type === 'offre') {
+      if (!g.titreOffre) err(`${nom} : une offre demande un titre (titreOffre)`);
+      else if ([...g.titreOffre].length > 58) err(`${nom} : titre d'offre de ${[...g.titreOffre].length} caractères, Google en accepte 58`);
+      if (!g.debut || !g.fin) err(`${nom} : une offre demande une date de début et de fin`);
+    }
+    const ph = g.image && g.image.photo;
+    if (ph) { if (photos.has(ph)) err(`${nom} : même photo que le post Google ${photos.get(ph)}`); else photos.set(ph, g.numero); }
+  }
+}
+
 if (/\[.*\]/.test(d.profil.lien)) warn(`profil.lien est vide (« ${d.profil.lien} ») : les légendes Facebook l'affichent tel quel`);
 const bio = d.profil.bio.join('\n');
 if ([...bio].length > 150) err(`La bio fait ${[...bio].length} caractères, Instagram en accepte 150`);
@@ -644,6 +678,14 @@ footer .logo svg{height:42px;width:auto;display:block}
 .ed-fin .ed-foot{background:#FFFFFF;margin:0;padding:26px 72px var(--bas)}
 .ed.st .ed-t1{font-size:132px}.ed.st .ed-t2{font-size:92px}.ed.st .ed-txt{font-size:34px}.ed.st .ed-points li{font-size:30px}
 .une.ed-une{background:#F3EEE6;color:${C.vert}}
+/* Google : 1600 × 1200 (4:3), photo à gauche et encart blanc qui la chevauche */
+.ed.gg{--top:56px;--bas:44px;width:1600px;height:1200px}
+.ed.gg.ed-carte .ed-ph{inset:0 auto 0 0;width:58%;height:100%}.ed.gg.ed-carte .ed-ph img{height:100%}
+.ed.gg.ed-carte .ed-in{justify-content:center;align-items:flex-end;padding:0 72px 100px}
+.ed.gg .ed-card{width:860px;min-height:0;padding:72px 72px 64px}.ed.gg .ed-kicker{font-size:22px;margin-bottom:30px}
+.ed.gg.ed-carte .ed-foot{position:absolute;right:0;bottom:0;width:560px;margin:0 72px 0 0}
+.ed.gg .ed-t1{font-size:120px}.ed.gg .ed-t2,.ed.gg.ed-carte .ed-t2{font-size:100px}.ed.gg .ed-txt,.ed.gg.ed-carte .ed-txt{font-size:34px;margin-top:28px}
+.ed.gg.ed-fond .ed-in{padding:0 80px 40px}.ed.gg.ed-fond .ed-t2{font-size:124px}.ed.gg.ed-fond .ed-in>*{max-width:1150px}
 .story{position:relative;width:1080px;height:1920px;overflow:hidden;display:flex;flex-direction:column;padding:260px 88px 0;background:var(--bg);color:var(--ink)}
 .story .wm{top:auto;bottom:260px;right:-200px;width:760px}
 .story .inner{justify-content:center}
@@ -681,6 +723,7 @@ const pageVisuels = `<!doctype html><html lang="fr"><head><meta charset="utf-8">
 ${posts.map(visuel).join('\n')}
 ${(d.aLaUne || []).map(couverture).join('\n')}
 ${(d.aLaUne || []).map((u, i) => (u.stories || []).map((s, j) => story(u, s, i, j)).join('\n')).join('\n')}
+${google.map((g, i) => { const r = edSlide(g.image, 0, 1, g.image.rubrique, `Post Google ${g.numero} (${g.id})`, false); return `<section class="ed gg ${r.cls}" id="g${i}">${r.html}</section>`; }).join('\n')}
 </body></html>`;
 
 if (erreurs.length) {
@@ -711,6 +754,7 @@ for (const u of unes) {
   if (!u.stories.length) warn(`À la une « ${u.titre} » : aucune story`);
 }
 fs.mkdirSync(path.join(SORTIE, 'stories'), { recursive: true });
+fs.mkdirSync(path.join(SORTIE, 'google'), { recursive: true });
 
 async function rendre() {
   let pw;
@@ -763,6 +807,7 @@ async function rendre() {
   });
   for (const [id, m] of pb) {
     if (id.startsWith('p')) warn(`Post ${id.slice(1).replace('-', ', image ')} : ${m}`);
+    else if (id.startsWith('g')) warn(`Post Google ${+id.slice(1) + 1} : ${m}`);
     else { const [i, j] = id.slice(1).split('-').map(Number); warn(`Story « ${unes[i].titre} » n° ${j + 1} : ${m}`); }
   }
 
@@ -773,6 +818,8 @@ async function rendre() {
       await page.locator('#u' + i).screenshot({ path: path.join(SORTIE, 'a-la-une', u.fichier) });
       for (const [j, s] of u.stories.entries()) await page.locator(`#s${i}-${j}`).screenshot({ path: path.join(SORTIE, 'stories', s.fichier), type: 'jpeg', quality: 92 });
     }
+    await page.setViewportSize({ width: 1600, height: 1200 });
+    for (const [i, g] of google.entries()) await page.locator('#g' + i).screenshot({ path: path.join(SORTIE, 'google', g.fichier), type: 'jpeg', quality: 92 });
   }
   await nav.close();
 }
@@ -809,6 +856,14 @@ function ecrireLegendes() {
     for (const e of SUITE.calendrier) L.push(`| ${e.date} | ${e.numero ?? 'hors grille'} | ${e.couleur ? NOM_COULEUR[e.couleur] : '–'} | ${e.format} | ${e.pilier} | ${e.sujet} |`);
     L.push('', SUITE.reels, '');
   }
+  if (google.length) {
+    L.push('---', '## Posts Google', '', d.google.intro || '', '', 'Visuels 1600 × 1200 (4:3) dans `google/`. Aucun numéro de téléphone ni lien dans le texte : le lien passe par le bouton.', '');
+    for (const g of google) {
+      L.push(`### Google ${g.numero} · ${g.date.texte} · ${TYPES_GOOGLE[g.type]}`, '', `Visuel : google/${g.fichier}`, '');
+      if (g.type === 'offre') L.push(`Titre de l'offre : ${g.titreOffre}`, `Dates : du ${g.debut} au ${g.fin}`, `Conditions : ${g.conditions || ''}`, '');
+      L.push('```', g.description, '```', '', `Bouton : ${g.bouton} → ${g.lien}`, '');
+    }
+  }
   fs.writeFileSync(path.join(SORTIE, 'legendes.md'), L.join('\n'));
 }
 
@@ -840,6 +895,8 @@ function ecrireApercu() {
     couleurs: [...R.couleurs, 'blanc'].filter((c) => posts.some((p) => p.couleur === c)).map((c) => ({ id: c, nom: NOM_COULEUR[c], hex: HEX_COULEUR[c] })),
     heure: R.heure,
     suite: SUITE ? { ...SUITE, calendrier: SUITE.calendrier.map((e) => ({ ...e, couleurNom: e.couleur ? NOM_COULEUR[e.couleur] : null, hex: e.couleur ? HEX_COULEUR[e.couleur] : null })) } : null,
+    google: google.map((g) => ({ numero: g.numero, id: g.id, type: TYPES_GOOGLE[g.type], date: g.date.texte, fichier: g.fichier, description: g.description, bouton: g.bouton, lien: g.lien, titreOffre: g.titreOffre || '', debut: g.debut || '', fin: g.fin || '', conditions: g.conditions || '', rubrique: g.image.rubrique })),
+    googleIntro: (d.google && d.google.intro) || '',
     unes: unes.map((u) => ({ titre: u.titre, couleur: u.couleur, fichier: u.fichier, stories: u.stories.map((s) => ({ fichier: s.fichier, conseil: s.conseil || '' })) })),
     posts: posts.map((p) => ({
       numero: p.numero, id: p.id, couleur: p.couleur, statut: p.statut, fichier: p.fichier, fichiers: p.fichiers,

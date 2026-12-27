@@ -261,6 +261,17 @@ h2{font-size:22px;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
         <div class="posts" id="posts"></div>
       </section>
 
+      <section class="block" id="google-bloc" hidden>
+        <h2>Posts Google</h2>
+        <p class="lede" id="google-intro"></p>
+        <ol class="tips">
+          <li><b>Sur Google</b> : fiche d'établissement › Ajouter une mise à jour (ou une offre pour le post « 1<sup>er</sup> mois offert »). Ajoute l'image, colle le texte, puis choisis le bouton indiqué avec son lien.</li>
+          <li><b>Le texte</b> : Google en accepte 1 500 caractères mais n'affiche que les premières lignes ; la première phrase doit donner envie. Pas de numéro de téléphone (Google refuse le post) ni de lien dans le texte.</li>
+          <li><b>PagesJaunes et Apple Business Connect</b> : même image (1600 × 1200) et même texte. Sur Apple, le texte d'une vitrine (« Showcase ») est plus court : garde seulement la première phrase.</li>
+        </ol>
+        <div class="posts" id="google"></div>
+      </section>
+
       <section class="block" id="suite" hidden>
         <h2 id="suite-titre"></h2>
         <p class="lede">Deux publications par semaine, organisées en quatre thèmes. Les numéros et les couleurs suivent la grille : les Reels n'y prennent pas de case.</p>
@@ -481,6 +492,30 @@ for (const p of D.posts) {
 }
 
 // ---------- La suite après le lancement ----------
+// ---------- Posts Google ----------
+if (D.google && D.google.length) {
+  $('#google-bloc').hidden = false;
+  $('#google-intro').textContent = D.googleIntro;
+  for (const g of D.google) {
+    const cap = el('div', { class: 'cap', tabindex: '0' }, g.description);
+    const copie = el('button', { class: 'btn primary', type: 'button', onclick: () => copier(g.description, copie, cap) }, 'Copier le texte');
+    const offre = g.titreOffre ? el('div', { class: 'cap' },
+      el('b', {}, "Titre de l'offre : "), g.titreOffre, '\n',
+      el('b', {}, 'Dates : '), `du ${g.debut.split('-').reverse().join('/')} au ${g.fin.split('-').reverse().join('/')}`, '\n',
+      el('b', {}, 'Conditions : '), g.conditions) : null;
+    $('#google').append(el('article', { class: 'post', id: 'google-' + g.numero },
+      el('div', { class: 'vis' }, el('img', { src: 'google/' + g.fichier, alt: '', loading: 'lazy' })),
+      el('div', { style: 'min-width:0' },
+        el('div', { class: 'meta' },
+          el('h3', {}, 'Google ' + g.numero),
+          el('span', { class: 'chip' }, g.date),
+          el('span', { class: 'chip' }, g.type)),
+        offre, cap,
+        el('div', { class: 'acts' }, copie, boutonImage('google/' + g.fichier, g.fichier),
+          el('span', { class: 'len' }, `${[...g.description].length} caractères · bouton « ${g.bouton} » → ${g.lien.replace('https://', '')}`)))));
+  }
+}
+
 if (D.suite) {
   const S = D.suite;
   $('#suite').hidden = false;
