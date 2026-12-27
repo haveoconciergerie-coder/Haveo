@@ -1178,9 +1178,9 @@
           {
             "type": "texte",
             "kicker": "Avis Airbnb",
-            "titre": "Les 6 notes\n**d'un avis.**",
+            "titre": "Les 6 critères\n**notés par vos voyageurs.**",
             "grand": true,
-            "sous": "Et ce que nous faisons pour chacune."
+            "sous": "Et ce que nous faisons pour chacun."
           },
           {
             "type": "carte",
@@ -1226,7 +1226,7 @@
             "cadrage": "center 60%",
             "titre": "Vous visez\n**les 5 étoiles ?**",
             "texte": "Parlons de votre logement.",
-            "cta": "Écrire sur WhatsApp"
+            "cta": "Écrivez-nous sur WhatsApp"
           }
         ]
       },
@@ -1244,7 +1244,7 @@
         "conciergerieparis",
         "proprietaire"
       ],
-      "alt": "Carrousel Haveo, les 6 notes d'un avis Airbnb : propreté, précision, arrivée, communication, emplacement et rapport qualité-prix, avec ce que Haveo fait pour chacune.",
+      "alt": "Carrousel Haveo, les 6 critères notés par les voyageurs sur Airbnb : propreté, précision, arrivée, communication, emplacement et rapport qualité-prix, avec ce que Haveo fait pour chacune.",
       "contrat": "art. 3, annexe 3"
     },
     {
@@ -1298,7 +1298,7 @@
             "photo": "photos/unsplash/1524758631624-e2822e304c36.jpg",
             "titre": "On prépare\n**votre logement ?**",
             "texte": "Nous passons en revue l'équipement avec vous lors de la visite.",
-            "cta": "Écrire sur WhatsApp"
+            "cta": "Écrivez-nous sur WhatsApp"
           }
         ]
       },
@@ -1362,7 +1362,7 @@
             "cadrage": "center 40%",
             "titre": "Un doute sur\n**votre situation ?**",
             "texte": "On vérifie avec vous les règles de votre commune avant de commencer.",
-            "cta": "Écrire sur WhatsApp",
+            "cta": "Écrivez-nous sur WhatsApp",
             "note": "Règles susceptibles d'évoluer : vérifiez-les auprès de votre mairie."
           }
         ]
@@ -1437,7 +1437,7 @@
             "photo": "photos/unsplash/1617806118233-18e1de247200.jpg",
             "titre": "Les détails,\n**on s'en occupe.**",
             "texte": "Parlons de votre logement.",
-            "cta": "Écrire sur WhatsApp"
+            "cta": "Écrivez-nous sur WhatsApp"
           }
         ]
       },
@@ -1514,7 +1514,7 @@
             "photo": "photos/unsplash/1591088398332-8a7791972843.jpg",
             "titre": "Vous vous reconnaissez ?\n**On en parle.**",
             "texte": "Sans engagement, sur WhatsApp ou en message privé.",
-            "cta": "Écrire sur WhatsApp"
+            "cta": "Écrivez-nous sur WhatsApp"
           }
         ]
       },
@@ -1583,7 +1583,7 @@
             "photo": "photos/unsplash/1600210492486-724fe5c67fb0.jpg",
             "titre": "Votre logement peut\n**les accueillir.**",
             "texte": "Parlons-en.",
-            "cta": "Écrire sur WhatsApp"
+            "cta": "Écrivez-nous sur WhatsApp"
           }
         ]
       },
