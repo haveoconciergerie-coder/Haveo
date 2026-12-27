@@ -1255,6 +1255,8 @@
         width: 100%;
         height: auto;
       }
+      /* Photos de pièces : un peu plus grandes que les gros plans sur le mobilier (30vw) */
+      .mob-method-photo.mob-photo-room { width: 35vw; }
       .mob-method-photo.mob-photo-right {
         left: calc(100% + 12px);
         transform: rotate(-2deg);
@@ -2519,9 +2521,9 @@
       </svg>
 
       <div class="method-pin-card mpc-card-left mpc-rotate-pos mpc-theme-coral reveal" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-1" aria-label="Étape 1 sur 6">
-        <picture class="mob-method-photo mob-photo-right" aria-hidden="true">
-          <source srcset="images/methode/salon.webp" type="image/webp">
-          <img src="images/methode/salon.jpg" alt="" width="1000" height="750" loading="lazy" decoding="async">
+        <picture class="mob-method-photo mob-photo-right mob-photo-room" aria-hidden="true">
+          <source srcset="images/methode/salon-fauteuil-orange.webp" type="image/webp">
+          <img src="images/methode/salon-fauteuil-orange.jpg" alt="" width="720" height="900" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -2542,9 +2544,9 @@
       </div>
 
       <div class="method-pin-card mpc-card-right mpc-rotate-neg mpc-theme-green reveal reveal-delay-1" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-2" aria-label="Étape 2 sur 6">
-        <picture class="mob-method-photo mob-photo-left" aria-hidden="true">
-          <source srcset="images/methode/salon-osier.webp" type="image/webp">
-          <img src="images/methode/salon-osier.jpg" alt="" width="860" height="860" loading="lazy" decoding="async">
+        <picture class="mob-method-photo mob-photo-left mob-photo-room" aria-hidden="true">
+          <source srcset="images/methode/salon-miroirs.webp" type="image/webp">
+          <img src="images/methode/salon-miroirs.jpg" alt="" width="1000" height="732" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -2566,8 +2568,8 @@
 
       <div class="method-pin-card mpc-card-left mpc-rotate-pos mpc-theme-gold reveal reveal-delay-2" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-3" aria-label="Étape 3 sur 6">
         <picture class="mob-method-photo mob-photo-right" aria-hidden="true">
-          <source srcset="images/methode/etageres-terracotta.webp" type="image/webp">
-          <img src="images/methode/etageres-terracotta.jpg" alt="" width="333" height="500" loading="lazy" decoding="async">
+          <source srcset="images/methode/etagere-gris.webp" type="image/webp">
+          <img src="images/methode/etagere-gris.jpg" alt="" width="800" height="1000" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -2589,8 +2591,8 @@
 
       <div class="method-pin-card mpc-card-right mpc-rotate-neg mpc-theme-coral reveal reveal-delay-1" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-4" aria-label="Étape 4 sur 6">
         <picture class="mob-method-photo mob-photo-left" aria-hidden="true">
-          <source srcset="images/methode/salon-miroirs.webp" type="image/webp">
-          <img src="images/methode/salon-miroirs.jpg" alt="" width="1000" height="732" loading="lazy" decoding="async">
+          <source srcset="images/methode/etageres-terracotta.webp" type="image/webp">
+          <img src="images/methode/etageres-terracotta.jpg" alt="" width="333" height="500" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -2611,7 +2613,7 @@
       </div>
 
       <div class="method-pin-card mpc-card-left mpc-rotate-pos mpc-theme-green reveal reveal-delay-2" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-5" aria-label="Étape 5 sur 6">
-        <picture class="mob-method-photo mob-photo-right" aria-hidden="true">
+        <picture class="mob-method-photo mob-photo-right mob-photo-room" aria-hidden="true">
           <source srcset="images/methode/chambre-lit-blanc.webp" type="image/webp">
           <img src="images/methode/chambre-lit-blanc.jpg" alt="" width="1000" height="667" loading="lazy" decoding="async">
         </picture>
@@ -2634,9 +2636,9 @@
       </div>
 
       <div class="method-pin-card mpc-card-right mpc-rotate-neg mpc-theme-gold reveal reveal-delay-1" role="button" tabindex="0" aria-expanded="false" aria-controls="mob-content-6" aria-label="Étape 6 sur 6">
-        <picture class="mob-method-photo mob-photo-left" aria-hidden="true">
-          <source srcset="images/methode/etagere-gris.webp" type="image/webp">
-          <img src="images/methode/etagere-gris.jpg" alt="" width="800" height="1000" loading="lazy" decoding="async">
+        <picture class="mob-method-photo mob-photo-left mob-photo-room" aria-hidden="true">
+          <source srcset="images/methode/salon-osier.webp" type="image/webp">
+          <img src="images/methode/salon-osier.jpg" alt="" width="860" height="860" loading="lazy" decoding="async">
         </picture>
         <div class="mpc-inner">
           <div class="mpc-pin"></div>
@@ -2661,32 +2663,32 @@
     <!-- Photos décoratives (desktop uniquement) -->
     <div class="method-photos" aria-hidden="true">
       <picture class="method-deco-photo">
-        <source srcset="images/methode/salon.webp" type="image/webp">
-        <img src="images/methode/salon.jpg" width="1000" height="750" alt="" loading="lazy" decoding="async">
-      </picture>
-      <picture class="method-deco-photo">
-        <source srcset="images/methode/salon-osier.webp" type="image/webp">
-        <img src="images/methode/salon-osier.jpg" width="860" height="860" alt="" loading="lazy" decoding="async">
-      </picture>
-      <picture class="method-deco-photo">
-        <source srcset="images/methode/pothos.webp" type="image/webp">
-        <img src="images/methode/pothos.jpg" width="334" height="500" alt="" loading="lazy" decoding="async">
-      </picture>
-      <picture class="method-deco-photo">
-        <source srcset="images/methode/etageres-terracotta.webp" type="image/webp">
-        <img src="images/methode/etageres-terracotta.jpg" width="333" height="500" alt="" loading="lazy" decoding="async">
+        <source srcset="images/methode/salon-fauteuil-orange.webp" type="image/webp">
+        <img src="images/methode/salon-fauteuil-orange.jpg" width="720" height="900" alt="" loading="lazy" decoding="async">
       </picture>
       <picture class="method-deco-photo">
         <source srcset="images/methode/salon-miroirs.webp" type="image/webp">
         <img src="images/methode/salon-miroirs.jpg" width="1000" height="732" alt="" loading="lazy" decoding="async">
       </picture>
       <picture class="method-deco-photo">
+        <source srcset="images/methode/pothos.webp" type="image/webp">
+        <img src="images/methode/pothos.jpg" width="334" height="500" alt="" loading="lazy" decoding="async">
+      </picture>
+      <picture class="method-deco-photo">
+        <source srcset="images/methode/etagere-gris.webp" type="image/webp">
+        <img src="images/methode/etagere-gris.jpg" width="800" height="1000" alt="" loading="lazy" decoding="async">
+      </picture>
+      <picture class="method-deco-photo">
+        <source srcset="images/methode/etageres-terracotta.webp" type="image/webp">
+        <img src="images/methode/etageres-terracotta.jpg" width="333" height="500" alt="" loading="lazy" decoding="async">
+      </picture>
+      <picture class="method-deco-photo">
         <source srcset="images/methode/chambre-lit-blanc.webp" type="image/webp">
         <img src="images/methode/chambre-lit-blanc.jpg" width="1000" height="667" alt="" loading="lazy" decoding="async">
       </picture>
       <picture class="method-deco-photo">
-        <source srcset="images/methode/etagere-gris.webp" type="image/webp">
-        <img src="images/methode/etagere-gris.jpg" width="400" height="500" alt="" loading="lazy" decoding="async">
+        <source srcset="images/methode/salon-osier.webp" type="image/webp">
+        <img src="images/methode/salon-osier.jpg" width="860" height="860" alt="" loading="lazy" decoding="async">
       </picture>
     </div>
   </section>
@@ -3992,13 +3994,13 @@
       var titleDiv = section.querySelector('.container');
 
       var CFG = [
-        { step:0, side:'r', ar:[1000,750],  wMin:340, wVw:0.28, wMax:540, oy:0,   px:-0.06 },
-        { step:1, side:'l', ar:[1,1],         wMin:260, wVw:0.20, wMax:380, oy:30,  px:0.07  },
+        { step:0, side:'r', ar:[720,900], wMin:260, wVw:0.22, wMax:360, oy:0, px:-0.06 },
+        { step:1, side:'l', ar:[1000,732], wMin:300, wVw:0.26, wMax:500, oy:30, px:0.07 },
         { step:1, side:'l', ar:[334,500],    wMin:140, wVw:0.10, wMax:200, oy:-60, px:0.10, inward:true },
-        { step:2, side:'r', ar:[333,500],    wMin:170, wVw:0.125, wMax:250, oy:0,   px:-0.08 },
-        { step:3, side:'l', ar:[1000,732],   wMin:300, wVw:0.24, wMax:460, oy:-20, px:0.05  },
-        { step:4, side:'r', ar:[1000,667],   wMin:300, wVw:0.22, wMax:440, oy:10,  px:-0.07 },
-        { step:5, side:'l', ar:[800,1000],   wMin:260, wVw:0.20, wMax:380, oy:0,   px:0.09  }
+        { step:2, side:'r', ar:[800,1000], wMin:260, wVw:0.2, wMax:380, oy:0, px:-0.08 },
+        { step:3, side:'l', ar:[333,500], wMin:170, wVw:0.125, wMax:250, oy:-20, px:0.05 },
+        { step:4, side:'r', ar:[1000,667], wMin:300, wVw:0.24, wMax:480, oy:10, px:-0.07 },
+        { step:5, side:'l', ar:[1,1], wMin:260, wVw:0.22, wMax:440, oy:0, px:0.09 }
       ];
 
       var state = [];
