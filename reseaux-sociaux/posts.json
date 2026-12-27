@@ -447,7 +447,7 @@
               "Sols et surfaces nettoyés",
               "Salle de bain impeccable",
               "Cuisine et vaisselle propres",
-              "Poubelles vidées, logement aéré"
+              "Poubelles vidées"
             ]
           },
           {
@@ -470,6 +470,14 @@
               "Clés et accès vérifiés"
             ],
             "texte": "Une ampoule grillée, un appareil en panne ? Vous êtes prévenu sous 24 h."
+          },
+          {
+            "type": "carte",
+            "photo": "photos/unsplash/1563241527-3004b7be0ffd.jpg",
+            "cadrage": "center 40%",
+            "kicker": "Le marketing sensoriel",
+            "titre": "Un logement aéré,\n**qui sent bon.**",
+            "texte": "On aère avant chaque arrivée et on vérifie que le linge sent bon le propre. Un diffuseur à bâtonnets fait le reste. La première impression passe aussi par l'odorat."
           },
           {
             "type": "fin",
@@ -495,7 +503,7 @@
         "locationcourteduree",
         "proprietaire"
       ],
-      "alt": "Carrousel Haveo, avant chaque arrivée, 10 points contrôlés : sols et surfaces, salle de bain, cuisine et vaisselle, poubelles et aération, lit fait et draps changés, serviettes, produits d'accueil, Wi-Fi et équipements, clés et accès. Une anomalie est signalée sous 24 heures.",
+      "alt": "Carrousel Haveo, avant chaque arrivée, 10 points contrôlés : sols et surfaces, salle de bain, cuisine et vaisselle, poubelles, lit fait et draps changés, serviettes, produits d'accueil, Wi-Fi et équipements, clés et accès, logement aéré qui sent bon. Une anomalie est signalée sous 24 heures.",
       "contrat": "art. 3 (ménage et linge, consommables), art. 5 (24 h)"
     },
     {
@@ -1142,15 +1150,6 @@
             ]
           },
           {
-            "type": "carte",
-            "photo": "photos/unsplash/1563241527-3004b7be0ffd.jpg",
-            "cadrage": "center 40%",
-            "kicker": "Le marketing sensoriel",
-            "titre": "Un logement aéré,\n**qui sent bon.**",
-            "texte": "On aère avant chaque arrivée, et le linge doit sentir bon le propre. Un diffuseur à bâtonnets fait le reste. La première impression passe aussi par l'odorat.",
-            "num": "07"
-          },
-          {
             "type": "fin",
             "photo": "photos/unsplash/1616046229478-9901c5536a45.jpg",
             "titre": "Il vous manque\n**quelque chose ?**",
@@ -1162,7 +1161,7 @@
       "legende": [
         "Un logement Airbnb bien équipé, ça se joue souvent sur des détails. Voici ceux que les voyageurs remarquent.",
         "",
-        "Le linge en double, un café pour le premier matin, des produits d'accueil, une cuisine où l'on peut vraiment cuisiner, un Wi-Fi qui permet de travailler, et un logement aéré qui sent bon dès qu'on pousse la porte. Rien de spectaculaire, mais c'est ce qui revient dans les avis.",
+        "Le linge en double, un café pour le premier matin, des produits d'accueil, une cuisine où l'on peut vraiment cuisiner, un Wi-Fi qui permet de travailler. Rien de spectaculaire, mais c'est ce qui revient dans les avis.",
         "",
         "Enregistrez ce post pour préparer votre logement. Et si vous louez déjà, dites-nous en commentaire ce que vos voyageurs vous demandent le plus souvent."
       ],
@@ -1173,7 +1172,7 @@
         "proprietaire",
         "conciergerieparis"
       ],
-      "alt": "Carrousel Haveo, les indispensables d'un Airbnb : deux parures de linge par lit, café et thé, produits d'accueil et sèche-cheveux, ustensiles de cuisine, Wi-Fi pour télétravailler, adaptateurs, parapluie et plaid, logement aéré, linge qui sent bon et diffuseur à bâtonnets. Photos d'objets et d'intérieurs lumineux.",
+      "alt": "Carrousel Haveo, les indispensables d'un Airbnb : deux parures de linge par lit, café et thé, produits d'accueil et sèche-cheveux, ustensiles de cuisine, Wi-Fi pour télétravailler, adaptateurs, parapluie et plaid. Photos d'objets et d'intérieurs lumineux.",
       "contrat": "art. 3 (audit)"
     },
     {
