@@ -584,7 +584,7 @@
           {
             "type": "clair",
             "photo": "photos/unsplash/1555041469-a586c61ea9bc.jpg",
-            "kicker": "6 idées reçues",
+            "kicker": "5 idées reçues",
             "titre": "Mythe ou\n**réalité ?**",
             "grand": true
           },
@@ -604,24 +604,17 @@
             "texte": "Airbnb interdit les fêtes. Et on peut aller plus loin avec un capteur de bruit, sans micro ni caméra : si le volume monte, on est prévenus et on intervient."
           },
           {
-            "type": "texte",
-            "num": "03",
-            "titre": "« La courte durée rapporte toujours plus que la location classique. »",
-            "ligne": "Ça dépend",
-            "texte": "Le quartier, la saison et le type de logement changent tout. C'est pour ça qu'on commence par une estimation de vos revenus, puis une étude de marché de votre logement."
-          },
-          {
             "type": "carte",
             "photo": "photos/unsplash/1631679706909-1844bbd07221.jpg",
             "cadrage": "center 65%",
-            "num": "04",
+            "num": "03",
             "titre": "« Un logement loué en courte durée s'abîme forcément. »",
             "ligne": "Faux",
             "texte": "Entre deux voyageurs, le logement est contrôlé : ménage soigné, état des lieux en photos, petits soucis repérés tout de suite. Il est souvent mieux suivi qu'en location classique."
           },
           {
             "type": "texte",
-            "num": "05",
+            "num": "04",
             "titre": "« On ne peut pas louer sa résidence principale en courte durée. »",
             "ligne": "Faux",
             "texte": "Vous pouvez la louer jusqu'à 120 jours par an, et certaines villes, comme Paris, ont baissé la limite à 90 jours. On vérifie avec vous les règles de votre commune."
@@ -630,7 +623,7 @@
             "type": "carte",
             "photo": "photos/unsplash/1519710164239-da123dc03ef4.jpg",
             "cadrage": "center 35%",
-            "num": "06",
+            "num": "05",
             "titre": "« Pour louer en courte durée, il faut être disponible tout le temps. »",
             "ligne": "Vrai",
             "texte": "Arrivées, ménage, messages des voyageurs : c'est un vrai travail. Sauf si on s'en occupe pour vous."
@@ -644,7 +637,7 @@
         ]
       },
       "legende": [
-        "Vous louez déjà, ou vous y pensez ? Voici 6 idées reçues qu'on entend souvent sur la location courte durée.",
+        "Vous louez déjà, ou vous y pensez ? Voici 5 idées reçues qu'on entend souvent sur la location courte durée.",
         "",
         "Faites défiler pour découvrir les réponses.",
         "",
@@ -657,7 +650,7 @@
         "proprietaire",
         "conciergerieairbnb"
       ],
-      "alt": "Carrousel Haveo, Mythe ou réalité ? Six idées reçues sur la location courte durée : zones touristiques seulement (faux), fêtes (faux), rapporte toujours plus (ça dépend), le logement s'abîme forcément (faux), résidence principale impossible à louer (faux, 120 jours par an, 90 à Paris), disponible tout le temps (vrai, sauf si on s'en occupe pour vous).",
+      "alt": "Carrousel Haveo, Mythe ou réalité ? Cinq idées reçues sur la location courte durée : zones touristiques seulement (faux), fêtes (faux), le logement s'abîme forcément (faux), résidence principale impossible à louer (faux, 120 jours par an, 90 à Paris), disponible tout le temps (vrai, sauf si on s'en occupe pour vous).",
       "contrat": ""
     },
     {
