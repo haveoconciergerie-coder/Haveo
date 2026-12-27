@@ -508,7 +508,7 @@ if (D.google && D.google.length) {
       el('div', { style: 'min-width:0' },
         el('div', { class: 'meta' },
           el('h3', {}, 'Google ' + g.numero),
-          el('span', { class: 'chip' }, g.date),
+          g.publie ? el('span', { class: 'chip' }, 'Publié') : el('span', { class: 'chip', style: 'background:#F26B5B;color:#fff' }, 'À publier'),
           el('span', { class: 'chip' }, g.type)),
         offre, cap,
         el('div', { class: 'acts' }, copie, boutonImage('google/' + g.fichier, g.fichier),

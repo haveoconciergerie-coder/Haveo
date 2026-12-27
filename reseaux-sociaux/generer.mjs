@@ -186,7 +186,6 @@ const TYPES_GOOGLE = { nouveaute: 'Nouveauté', offre: 'Offre' };
 const google = ((d.google && d.google.posts) || []).map((g, i) => ({
   ...g, numero: i + 1,
   fichier: `haveo-google-${pad2(i + 1)}-${g.id}.jpg`,
-  date: datePost(g.jour ?? i * 7),
   description: typo(g.texte.join('\n\n')),
 }));
 {
@@ -859,7 +858,7 @@ function ecrireLegendes() {
   if (google.length) {
     L.push('---', '## Posts Google', '', d.google.intro || '', '', 'Visuels 1600 × 1200 (4:3) dans `google/`. Aucun numéro de téléphone ni lien dans le texte : le lien passe par le bouton.', '');
     for (const g of google) {
-      L.push(`### Google ${g.numero} · ${g.date.texte} · ${TYPES_GOOGLE[g.type]}`, '', `Visuel : google/${g.fichier}`, '');
+      L.push(`### Google ${g.numero} · ${TYPES_GOOGLE[g.type]}${g.publie ? ' · publié' : ''}`, '', `Visuel : google/${g.fichier}`, '');
       if (g.type === 'offre') L.push(`Titre de l'offre : ${g.titreOffre}`, `Dates : du ${g.debut} au ${g.fin}`, `Conditions : ${g.conditions || ''}`, '');
       L.push('```', g.description, '```', '', `Bouton : ${g.bouton} → ${g.lien}`, '');
     }
@@ -895,7 +894,7 @@ function ecrireApercu() {
     couleurs: [...R.couleurs, 'blanc'].filter((c) => posts.some((p) => p.couleur === c)).map((c) => ({ id: c, nom: NOM_COULEUR[c], hex: HEX_COULEUR[c] })),
     heure: R.heure,
     suite: SUITE ? { ...SUITE, calendrier: SUITE.calendrier.map((e) => ({ ...e, couleurNom: e.couleur ? NOM_COULEUR[e.couleur] : null, hex: e.couleur ? HEX_COULEUR[e.couleur] : null })) } : null,
-    google: google.map((g) => ({ numero: g.numero, id: g.id, type: TYPES_GOOGLE[g.type], date: g.date.texte, fichier: g.fichier, description: g.description, bouton: g.bouton, lien: g.lien, titreOffre: g.titreOffre || '', debut: g.debut || '', fin: g.fin || '', conditions: g.conditions || '', rubrique: g.image.rubrique })),
+    google: google.map((g) => ({ numero: g.numero, id: g.id, type: TYPES_GOOGLE[g.type], publie: !!g.publie, fichier: g.fichier, description: g.description, bouton: g.bouton, lien: g.lien, titreOffre: g.titreOffre || '', debut: g.debut || '', fin: g.fin || '', conditions: g.conditions || '', rubrique: g.image.rubrique })),
     googleIntro: (d.google && d.google.intro) || '',
     unes: unes.map((u) => ({ titre: u.titre, couleur: u.couleur, fichier: u.fichier, stories: u.stories.map((s) => ({ fichier: s.fichier, conseil: s.conseil || '' })) })),
     posts: posts.map((p) => ({

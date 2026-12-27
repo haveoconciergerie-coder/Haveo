@@ -1714,7 +1714,7 @@
     ]
   },
   "google": {
-    "intro": "Un post par semaine sur votre fiche Google, le même jour que le post Instagram. Les mêmes images et textes servent pour PagesJaunes et Apple Business Connect.",
+    "intro": "Les posts 1 à 20 sont publiés. Pour la suite, un post tous les 3 ou 4 jours. Les mêmes images et textes servent pour PagesJaunes et Apple Business Connect.",
     "posts": [
       {
         "id": "presentation",
@@ -1733,7 +1733,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 0
+        "publie": true
       },
       {
         "id": "offre-1er-mois",
@@ -1757,7 +1757,7 @@
         "debut": "2026-12-28",
         "fin": "2027-03-01",
         "conditions": "Pour les 5 premiers logements confiés, un par propriétaire, jusqu'au 1er mars 2027. Aucun honoraire de conciergerie sur le premier mois de location, puis 20 % des nuitées. Ménage, linge et consommables facturés à part.",
-        "jour": 7
+        "publie": true
       },
       {
         "id": "estimation",
@@ -1777,7 +1777,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr/#simulateur",
-        "jour": 14
+        "publie": true
       },
       {
         "id": "services",
@@ -1796,7 +1796,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr/nos-services.html",
-        "jour": 21
+        "publie": true
       },
       {
         "id": "hiver",
@@ -1815,7 +1815,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 28
+        "publie": true
       },
       {
         "id": "menage-linge",
@@ -1835,7 +1835,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr/nos-services.html",
-        "jour": 35
+        "publie": true
       },
       {
         "id": "arrivee-autonome",
@@ -1855,7 +1855,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 42
+        "publie": true
       },
       {
         "id": "annonce-photos",
@@ -1875,7 +1875,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 49
+        "publie": true
       },
       {
         "id": "prix",
@@ -1895,7 +1895,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 56
+        "publie": true
       },
       {
         "id": "controle-10-points",
@@ -1914,7 +1914,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 63
+        "publie": true
       },
       {
         "id": "entre-deux-voyageurs",
@@ -1934,7 +1934,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 70
+        "publie": true
       },
       {
         "id": "etat-des-lieux",
@@ -1954,7 +1954,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 77
+        "publie": true
       },
       {
         "id": "relation-voyageurs",
@@ -1973,7 +1973,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 84
+        "publie": true
       },
       {
         "id": "zone",
@@ -1992,7 +1992,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 91
+        "publie": true
       },
       {
         "id": "regles-paris",
@@ -2011,7 +2011,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 98
+        "publie": true
       },
       {
         "id": "avis-voyageurs",
@@ -2030,7 +2030,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 105
+        "publie": true
       },
       {
         "id": "voyageurs-pro",
@@ -2049,7 +2049,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 112
+        "publie": true
       },
       {
         "id": "residence-principale",
@@ -2068,7 +2068,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 119
+        "publie": true
       },
       {
         "id": "odeur-accueil",
@@ -2087,7 +2087,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 126
+        "publie": true
       },
       {
         "id": "visite-audit",
@@ -2106,7 +2106,194 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 133
+        "publie": true
+      },
+      {
+        "id": "indispensables",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Équipement",
+          "type": "carte",
+          "photo": "photos/unsplash/1509042239860-f550ce710b93.jpg",
+          "kicker": "Check-list propriétaire",
+          "titre": "Les indispensables\n**d'un Airbnb.**",
+          "texte": "Linge en double, café, produits d'accueil, Wi-Fi."
+        },
+        "texte": [
+          "Il manque une poêle ou un sèche-cheveux, et c'est le premier message que vous recevez.",
+          "Les indispensables d'un logement en location courte durée : deux parures de draps par lit et deux serviettes par voyageur, une machine à café avec du thé et du sucre, savon, shampoing et papier toilette en réserve, une cuisine où l'on peut préparer un vrai repas, et un Wi-Fi assez rapide pour télétravailler.",
+          "Lors de la visite, nous passons votre logement en revue avec vous."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr"
+      },
+      {
+        "id": "tarifs",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Tarifs",
+          "type": "carte",
+          "photo": "photos/unsplash/1567225557594-88d73e55f2cb.jpg",
+          "kicker": "Nos tarifs",
+          "titre": "Combien coûte\n**une conciergerie ?**",
+          "texte": "20 % du montant des nuitées."
+        },
+        "texte": [
+          "Combien coûte une conciergerie Airbnb chez Haveo ? 20 % du montant des nuitées.",
+          "Nos honoraires suivent vos revenus : sans nuitée louée, pas d'honoraires de conciergerie. Le ménage, le linge et les consommables sont facturés à part, selon une grille connue à l'avance. Chaque mois, vous recevez une facture détaillée, séjour par séjour.",
+          "Pour vous faire une idée de vos revenus, essayez notre simulateur."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr/#simulateur"
+      },
+      {
+        "id": "petites-attentions",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Accueil",
+          "type": "carte",
+          "photo": "photos/unsplash/1530610476181-d83430b64dcd.jpg",
+          "kicker": "Les petites attentions",
+          "titre": "La boulangerie du coin,\n**ça compte aussi.**"
+        },
+        "texte": [
+          "Dans les avis, ce sont souvent les petits détails qui reviennent.",
+          "Un mot de bienvenue avec le prénom du voyageur. Une bouteille d'eau au frais et du café pour le lendemain matin. Et les adresses qu'on donnerait à un ami : la boulangerie, le marché, la pharmacie, le café du coin.",
+          "Ça ne coûte presque rien. Le voyageur arrive fatigué, et il le remarque."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr"
+      },
+      {
+        "id": "fetes",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Tranquillité",
+          "type": "carte",
+          "photo": "photos/unsplash/1583847268964-b28dc8f51f92.jpg",
+          "kicker": "Idée reçue",
+          "titre": "Et si les voyageurs\n**font la fête ?**",
+          "texte": "Airbnb les interdit, et on peut aller plus loin."
+        },
+        "texte": [
+          "Peur qu'un voyageur organise une fête chez vous ? C'est la crainte qu'on entend le plus souvent.",
+          "Airbnb interdit les fêtes dans les logements, et le voyageur accepte le règlement intérieur en réservant. On peut aller plus loin avec un capteur de bruit, sans micro ni caméra : si le volume monte, nous sommes prévenus et nous intervenons.",
+          "Parlons de votre logement et de ce qui vous rassure."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr"
+      },
+      {
+        "id": "profiter-logement",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Vos dates",
+          "type": "carte",
+          "photo": "photos/unsplash/1618221118493-9cfa1a1c00da.jpg",
+          "kicker": "Votre calendrier",
+          "titre": "Profitez de\n**votre logement.**",
+          "texte": "Prévenez-nous 7 jours avant, nous bloquons les dates."
+        },
+        "texte": [
+          "Confier son logement à une conciergerie, ce n'est pas renoncer à en profiter.",
+          "Un week-end en famille, des amis de passage, quelques jours chez vous : prévenez-nous 7 jours avant et nous bloquons les dates dans le calendrier. Le reste du temps, votre logement accueille des voyageurs.",
+          "Vous gardez la main sur votre calendrier, toute l'année."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr"
+      },
+      {
+        "id": "livret-accueil",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Accueil",
+          "type": "carte",
+          "photo": "photos/unsplash/1532372320572-cda25653a26d.jpg",
+          "kicker": "Le livret d'accueil",
+          "titre": "Les réponses,\n**avant les questions.**"
+        },
+        "texte": [
+          "« Quel est le code du Wi-Fi ? » Avec un bon livret d'accueil, le voyageur n'a pas besoin de demander.",
+          "Nous préparons pour votre logement un livret clair : Wi-Fi, chauffage, électroménager, poubelles, transports, règles du logement et consignes de départ, avec les bonnes adresses du quartier. Il est envoyé avant l'arrivée, avec les codes d'accès.",
+          "Moins de questions pour vous, un séjour plus simple pour eux."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr"
+      },
+      {
+        "id": "hors-quartiers-touristiques",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Idée reçue",
+          "type": "carte",
+          "photo": "photos/unsplash/1555041469-a586c61ea9bc.jpg",
+          "kicker": "Mythe ou réalité",
+          "titre": "Pas besoin d'être\n**près de la tour Eiffel.**"
+        },
+        "texte": [
+          "Votre logement n'est pas dans un quartier touristique ? Il peut quand même se louer.",
+          "En Île-de-France, on voyage pour bien d'autres raisons : déplacements professionnels, salons, formations, visites en famille, week-ends au calme. Un logement proche d'une gare, d'un quartier d'affaires ou d'un parc des expositions trouve aussi ses voyageurs.",
+          "Estimez ce que pourrait rapporter le vôtre sur notre site."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr/#simulateur"
+      },
+      {
+        "id": "lit-hotel",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Confort",
+          "type": "carte",
+          "photo": "photos/unsplash/1631049307264-da0ec9d70304.jpg",
+          "kicker": "La literie",
+          "titre": "Un lit\n**comme à l'hôtel.**",
+          "texte": "Draps changés et lit refait avec soin, à chaque départ."
+        },
+        "texte": [
+          "Après une journée de travail ou de visites, c'est le lit que vos voyageurs retiennent.",
+          "Ce qui fait un bon lit : un matelas confortable protégé par une alèse, deux oreillers par personne, une couette adaptée à la saison et des rideaux qui font vraiment le noir. À chaque départ, nous changeons les draps et les serviettes, et refaisons le lit avec soin.",
+          "Une bonne nuit, c'est aussi une meilleure note dans les avis."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr"
+      },
+      {
+        "id": "erreurs",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Conseils",
+          "type": "carte",
+          "photo": "photos/unsplash/1588046130717-0eb0c9a3ba15.jpg",
+          "kicker": "Propriétaires",
+          "titre": "5 erreurs\n**à éviter.**",
+          "texte": "Celles qui coûtent des réservations et des étoiles."
+        },
+        "texte": [
+          "Certaines erreurs coûtent des réservations sans qu'on s'en rende compte.",
+          "Des photos sombres, prises le soir. Le même prix toute l'année, alors que la demande change avec les salons et les vacances. Des messages qui attendent une réponse pendant des heures. Une remise des clés qui dépend d'un rendez-vous. Et un ménage trop rapide : un cheveu dans la douche suffit à faire perdre une étoile.",
+          "Vous vous reconnaissez ? Parlons-en, sans engagement."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr"
+      },
+      {
+        "id": "vous-gardez-la-main",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Transparence",
+          "type": "carte",
+          "photo": "photos/unsplash/1513694203232-719a280e022f.jpg",
+          "kicker": "Sans engagement",
+          "titre": "Vous gardez\n**la main.**",
+          "texte": "Facture détaillée chaque mois, résiliable à tout moment."
+        },
+        "texte": [
+          "Confier son logement, c'est aussi savoir ce qui s'y passe.",
+          "Rien n'est publié sans votre accord, et les prix restent dans les limites que vous fixez. Tout incident vous est signalé sous 24 h, et chaque mois vous recevez une facture détaillée, séjour par séjour. Le contrat est sans engagement, résiliable à tout moment avec un préavis de 7 jours.",
+          "Parlons de votre logement."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr"
       }
     ]
   }
