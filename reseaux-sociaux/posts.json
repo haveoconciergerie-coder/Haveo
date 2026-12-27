@@ -1799,6 +1799,25 @@
         "jour": 21
       },
       {
+        "id": "hiver",
+        "type": "nouveaute",
+        "image": {
+          "rubrique": "Saison",
+          "type": "carte",
+          "photo": "photos/unsplash/1616627561839-074385245ff6.jpg",
+          "kicker": "Conseils d'hiver",
+          "titre": "Votre logement,\n**prêt pour l'hiver.**"
+        },
+        "texte": [
+          "En hiver, un logement bien préparé se remarque dès l'arrivée.",
+          "Un chauffage qu'on sait régler, expliqué dans le livret d'accueil. Une couette chaude par lit et un plaid sur le canapé. Un porte-manteau et un endroit pour les chaussures mouillées. Du thé et du café pour le soir.",
+          "Lors de la visite, nous passons en revue l'équipement de votre logement avec vous."
+        ],
+        "bouton": "En savoir plus",
+        "lien": "https://haveo-conciergerie.fr",
+        "jour": 28
+      },
+      {
         "id": "menage-linge",
         "type": "nouveaute",
         "image": {
@@ -1816,7 +1835,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr/nos-services.html",
-        "jour": 28
+        "jour": 35
       },
       {
         "id": "arrivee-autonome",
@@ -1836,7 +1855,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 35
+        "jour": 42
       },
       {
         "id": "annonce-photos",
@@ -1856,7 +1875,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 42
+        "jour": 49
       },
       {
         "id": "prix",
@@ -1876,7 +1895,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 49
+        "jour": 56
       },
       {
         "id": "controle-10-points",
@@ -1895,7 +1914,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 56
+        "jour": 63
       },
       {
         "id": "entre-deux-voyageurs",
@@ -1915,7 +1934,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 63
+        "jour": 70
       },
       {
         "id": "etat-des-lieux",
@@ -1935,7 +1954,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 70
+        "jour": 77
       },
       {
         "id": "relation-voyageurs",
@@ -1954,7 +1973,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 77
+        "jour": 84
       },
       {
         "id": "zone",
@@ -1973,7 +1992,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 84
+        "jour": 91
       },
       {
         "id": "regles-paris",
@@ -1992,7 +2011,7 @@
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
-        "jour": 91
+        "jour": 98
       },
       {
         "id": "avis-voyageurs",
@@ -2008,25 +2027,6 @@
           "Après chaque séjour sur Airbnb, le voyageur ne donne pas une note, mais six.",
           "Propreté, précision de l'annonce, arrivée, communication, emplacement et rapport qualité-prix. Chacun se travaille : ménage contrôlé, annonce fidèle, arrivée autonome bien expliquée, réponses rapides, prix ajusté à la saison.",
           "De bonnes notes, c'est plus de visibilité dans les recherches et plus de réservations."
-        ],
-        "bouton": "En savoir plus",
-        "lien": "https://haveo-conciergerie.fr",
-        "jour": 98
-      },
-      {
-        "id": "hiver",
-        "type": "nouveaute",
-        "image": {
-          "rubrique": "Saison",
-          "type": "carte",
-          "photo": "photos/unsplash/1616627561839-074385245ff6.jpg",
-          "kicker": "Conseils d'hiver",
-          "titre": "Votre logement,\n**prêt pour l'hiver.**"
-        },
-        "texte": [
-          "En hiver, un logement bien préparé se remarque dès l'arrivée.",
-          "Un chauffage qu'on sait régler, expliqué dans le livret d'accueil. Une couette chaude par lit et un plaid sur le canapé. Un porte-manteau et un endroit pour les chaussures mouillées. Du thé et du café pour le soir.",
-          "Lors de la visite, nous passons en revue l'équipement de votre logement avec vous."
         ],
         "bouton": "En savoir plus",
         "lien": "https://haveo-conciergerie.fr",
