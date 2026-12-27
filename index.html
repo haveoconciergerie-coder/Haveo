@@ -317,7 +317,7 @@
        HERO
        ============================================ */
     :root {
-      --hero-overlay: 0.40;
+      --hero-overlay: 0.56;
     }
     .hero {
       min-height: 100vh;
@@ -344,14 +344,14 @@
     }
     @media (max-width: 768px) {
       .hero-bg img {
-        object-position: 60% center;
+        object-position: 50% center;
       }
       display: block;
     }
     .hero-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(to right, rgba(15, 76, 76, 0.7) 0%, rgba(15, 76, 76, var(--hero-overlay)) 50%, rgba(15, 76, 76, 0.15) 100%);
+      background: linear-gradient(to right, rgba(15, 76, 76, 0.72) 0%, rgba(15, 76, 76, var(--hero-overlay)) 50%, rgba(15, 76, 76, 0.42) 100%);
       z-index: 1;
     }
     .hero-content {
@@ -2093,8 +2093,8 @@
   <section class="hero" id="hero">
     <div class="hero-bg">
       <picture>
-        <source srcset="images/hero-accueil-1200.webp 1200w, images/hero-accueil-2400.webp 2400w" sizes="100vw" type="image/webp">
-        <img src="images/hero-accueil.jpg" alt="Salon lumineux d'un duplex parisien avec escalier suspendu" width="2400" height="1340" fetchpriority="high">
+        <source srcset="images/hero-salon-1200.webp 1200w, images/hero-salon-2400.webp 2400w" sizes="100vw" type="image/webp">
+        <img src="images/hero-salon.jpg" alt="Salon lumineux avec canapé gris, suspensions en rotin et plantes" width="2400" height="1600" fetchpriority="high">
       </picture>
     </div>
     <div class="hero-overlay"></div>
