@@ -2221,22 +2221,24 @@
         "lien": "https://haveo-conciergerie.fr"
       },
       {
-        "id": "hors-quartiers-touristiques",
+        "id": "etat-logement",
         "type": "nouveaute",
         "image": {
           "rubrique": "Idée reçue",
           "type": "carte",
           "photo": "photos/unsplash/1555041469-a586c61ea9bc.jpg",
           "kicker": "Mythe ou réalité",
-          "titre": "Pas besoin d'être\n**près de la tour Eiffel.**"
+          "titre": "Courte durée,\n**logement abîmé ?**",
+          "texte": "Faux. Il est vérifié après chaque séjour."
         },
         "texte": [
-          "Votre logement n'est pas dans un quartier touristique ? Il peut quand même se louer.",
-          "En Île-de-France, on voyage pour bien d'autres raisons : déplacements professionnels, salons, formations, visites en famille, week-ends au calme. Un logement proche d'une gare, d'un quartier d'affaires ou d'un parc des expositions trouve aussi ses voyageurs.",
-          "Estimez ce que pourrait rapporter le vôtre sur notre site."
+          "Un logement loué en courte durée s'abîme forcément ? C'est souvent l'inverse.",
+          "En courte durée, le logement est vérifié après chaque séjour : ménage complet, état des lieux en photos et vidéos horodatées, petits soucis repérés tout de suite et signalés sous 24 h. Un dégât est constaté sous 48 h et déclaré à la plateforme ou au voyageur.",
+          "En longue durée, le même locataire reste parfois plusieurs années. L'état du logement se découvre surtout à l'état des lieux de sortie, quand l'usure est déjà là.",
+          "Parlons de votre logement."
         ],
         "bouton": "En savoir plus",
-        "lien": "https://haveo-conciergerie.fr/#simulateur"
+        "lien": "https://haveo-conciergerie.fr"
       },
       {
         "id": "lit-hotel",
