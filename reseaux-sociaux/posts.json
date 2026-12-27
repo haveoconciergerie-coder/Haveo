@@ -777,7 +777,7 @@
             "type": "fin",
             "photo": "photos/unsplash/1616486338812-3dadae4b4ace.jpg",
             "titre": "Estimez vos\n**revenus.**",
-            "texte": "Le simulateur est gratuit et sans engagement.",
+            "texte": "Votre estimation en 2 minutes, sur notre site.",
             "cta": "Lien en bio",
             "note": "Estimation indicative et non contractuelle."
           }
@@ -788,7 +788,7 @@
         "",
         "Le quartier, la saison et les événements changent tout. Pour vous donner un vrai chiffre, nous procédons en deux temps : une estimation en ligne, puis une étude de marché détaillée de votre logement.",
         "",
-        "→ Commencez par le simulateur, c'est gratuit : {lien}.",
+        "→ Commencez par le simulateur, il suffit de 2 minutes : {lien}.",
         "",
         "Estimation indicative et non contractuelle, sans garantie de revenus."
       ],
