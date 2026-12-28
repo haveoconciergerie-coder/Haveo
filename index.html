@@ -433,43 +433,6 @@
       margin-left: auto;
       margin-right: auto;
     }
-    .hero-subtitle-soft {
-      font-size: clamp(0.95rem, 1.8vw, 1.1rem);
-      color: rgba(255, 255, 255, 0.6);
-      font-weight: 400;
-      margin-bottom: 12px;
-      max-width: 560px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .hero-tagline {
-      font-size: 1rem;
-      color: rgba(255, 255, 255, 0.7);
-      font-weight: 600;
-      margin-bottom: 20px;
-      letter-spacing: 0.04em;
-    }
-    .hero-proof {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: rgba(255, 255, 255, 0.85);
-      margin-bottom: 32px;
-      letter-spacing: 0.01em;
-    }
-    .hero-proof::before {
-      content: '✓';
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.18);
-      font-size: 0.7rem;
-    }
     @media (max-width: 639px) {
       .hero-badge { flex-direction: column; text-align: center; border-radius: 28px; padding: 10px 20px; }
       .hero-badge-sep { display: none; }
@@ -2065,7 +2028,7 @@
       <a href="#" class="logo">haveo<span>.</span></a>
       <ul class="nav-links">
         <li><a href="#simulateur">Simulateur</a></li>
-        <li><a href="nos-services.html">Nos services</a></li>
+        <li><a href="nos-services">Nos services</a></li>
         <li><a href="#tarifs">Tarifs</a></li>
         <li><a href="#methode">Méthode</a></li>
         <li><a href="zones/">Zones d'intervention</a></li>
@@ -2078,7 +2041,7 @@
     </div>
     <div class="mobile-menu" id="mobileMenu">
       <a href="#simulateur">Simulateur</a>
-      <a href="nos-services.html">Nos services</a>
+      <a href="nos-services">Nos services</a>
       <a href="#tarifs">Tarifs</a>
       <a href="#methode">Méthode</a>
       <a href="zones/">Zones d'intervention</a>
@@ -2385,7 +2348,7 @@
             </div>
             <div class="consent-group">
               <input type="checkbox" id="sim-consent" required>
-              <label for="sim-consent">J'accepte que mes données soient utilisées par Haveo pour me recontacter. <a href="mentions-legales.html#confidentialite">Politique de confidentialité</a></label>
+              <label for="sim-consent">J'accepte que mes données soient utilisées par Haveo pour me recontacter. <a href="mentions-legales#confidentialite">Politique de confidentialité</a></label>
             </div>
             <div class="form-error" id="err-consent" style="margin-top:4px;">Veuillez accepter la politique de confidentialité.</div>
             <div class="sim-nav">
@@ -2444,21 +2407,21 @@
           <span class="section-label">Nos services</span>
           <h2 class="svc-title">Tout ce qu'il faut pour réussir sur Airbnb</h2>
         </div>
-        <a href="nos-services.html" class="services-header-link">Découvrir tous nos services →</a>
+        <a href="nos-services" class="services-header-link">Découvrir tous nos services →</a>
       </div>
       <div class="services-list" id="servicesList"></div>
       <noscript><ul>
-        <li><a href="nos-services.html#communication-voyageurs">Vos voyageurs nous appellent, pas vous</a></li>
-        <li><a href="nos-services.html#communication-voyageurs">Réponse en moins de 30 minutes</a></li>
-        <li><a href="nos-services.html#arrivees-departs">Arrivées et départs simplifiés</a></li>
-        <li><a href="nos-services.html#menage-linge">Ménage professionnel</a></li>
-        <li><a href="nos-services.html#maintenance">Entretien et maintenance</a></li>
-        <li><a href="nos-services.html#optimisation-annonces">Annonce optimisée</a></li>
-        <li><a href="nos-services.html#photographie-decoration">Photos de qualité</a></li>
-        <li><a href="nos-services.html#photographie-decoration">Optimisation de la décoration</a></li>
-        <li><a href="nos-services.html#tarification-dynamique">Tarification dynamique</a></li>
-        <li><a href="nos-services.html#tarification-dynamique">Taux d'occupation maximisé</a></li>
-        <li><a href="nos-services.html#travaux-renovation">Travaux et rénovation</a></li>
+        <li><a href="nos-services#communication-voyageurs">Vos voyageurs nous appellent, pas vous</a></li>
+        <li><a href="nos-services#communication-voyageurs">Réponse en moins de 30 minutes</a></li>
+        <li><a href="nos-services#arrivees-departs">Arrivées et départs simplifiés</a></li>
+        <li><a href="nos-services#menage-linge">Ménage professionnel</a></li>
+        <li><a href="nos-services#maintenance">Entretien et maintenance</a></li>
+        <li><a href="nos-services#optimisation-annonces">Annonce optimisée</a></li>
+        <li><a href="nos-services#photographie-decoration">Photos de qualité</a></li>
+        <li><a href="nos-services#photographie-decoration">Optimisation de la décoration</a></li>
+        <li><a href="nos-services#tarification-dynamique">Tarification dynamique</a></li>
+        <li><a href="nos-services#tarification-dynamique">Taux d'occupation maximisé</a></li>
+        <li><a href="nos-services#travaux-renovation">Travaux et rénovation</a></li>
       </ul></noscript>
     </div>
   </section>
@@ -2755,7 +2718,7 @@
             </div>
             <div class="consent-group">
               <input type="checkbox" id="audit-consent" required>
-              <label for="audit-consent">J'accepte que mes données soient utilisées par Haveo pour me recontacter. <a href="mentions-legales.html#confidentialite">Politique de confidentialité</a></label>
+              <label for="audit-consent">J'accepte que mes données soient utilisées par Haveo pour me recontacter. <a href="mentions-legales#confidentialite">Politique de confidentialité</a></label>
             </div>
             <div class="form-error" id="err-audit-consent" style="margin-top:4px;">Veuillez accepter la politique de confidentialité.</div>
             <div style="margin-top:28px;">
@@ -2977,7 +2940,7 @@
           <ul class="footer-links">
             <li><a href="zones/">Zones d'intervention</a></li>
             <li><a href="#simulateur">Simulateur</a></li>
-            <li><a href="nos-services.html">Nos services</a></li>
+            <li><a href="nos-services">Nos services</a></li>
             <li><a href="#tarifs">Tarifs</a></li>
             <li><a href="#methode">Méthode</a></li>
             <li><a href="#audit">Nous contacter</a></li>
@@ -3003,8 +2966,8 @@
       <div class="footer-bottom">
         <span>&copy; 2026 Haveo Conciergerie. Tous droits réservés.</span>
         <div class="footer-legal">
-          <a href="mentions-legales.html#top">Mentions légales</a>
-          <a href="mentions-legales.html#confidentialite">Politique de confidentialité</a>
+          <a href="mentions-legales#top">Mentions légales</a>
+          <a href="mentions-legales#confidentialite">Politique de confidentialité</a>
           <a href="#" id="manageCookies">Gérer les cookies</a>
         </div>
       </div>
@@ -3117,17 +3080,17 @@
     };
 
     const SERVICES = [
-      { title: 'Vos voyageurs nous appellent, pas vous', desc: 'Nous sommes le point de contact unique de vos voyageurs, 7j/7.', icon: 'phone', href: 'nos-services.html#communication-voyageurs' },
-      { title: 'Réponse en moins de 30 minutes', desc: 'Réactivité garantie en journée pour toutes les demandes voyageurs.', icon: 'clock', href: 'nos-services.html#communication-voyageurs' },
-      { title: 'Arrivées et départs simplifiés', desc: 'Accueil fluide, instructions d\'accès et coordination des rotations sans vous déplacer.', icon: 'key', href: 'nos-services.html#arrivees-departs' },
-      { title: 'Ménage professionnel', desc: 'Nettoyage hôtelier entre chaque séjour, changement et entretien du linge, produits d\'accueil.', icon: 'sparkle', href: 'nos-services.html#menage-linge' },
-      { title: 'Entretien et maintenance', desc: 'Avant et après chaque séjour : petites réparations, suivi technique et rapport photo.', icon: 'wrench', href: 'nos-services.html#maintenance' },
-      { title: 'Annonce optimisée', desc: 'Rédaction soignée et diffusion multi-plateformes pour maximiser la visibilité.', icon: 'doc', href: 'nos-services.html#optimisation-annonces' },
-      { title: 'Photos de qualité', desc: 'Photos lumineuses et soignées, de qualité professionnelle, pour mettre en valeur votre logement.', icon: 'camera', href: 'nos-services.html#photographie-decoration' },
-      { title: 'Optimisation de la décoration', desc: 'Conseils et aménagements pour rendre votre logement plus attractif.', icon: 'palette', href: 'nos-services.html#photographie-decoration' },
-      { title: 'Tarification dynamique', desc: 'Prix ajustés chaque nuit par nos algorithmes pour optimiser vos revenus.', icon: 'chart', href: 'nos-services.html#tarification-dynamique' },
-      { title: "Taux d'occupation maximisé", desc: 'Stratégie de pricing et visibilité pour remplir votre calendrier.', icon: 'calendar', href: 'nos-services.html#tarification-dynamique' },
-      { title: 'Travaux et rénovation', desc: 'Peinture, sols, plomberie, électricité, cuisine sur mesure, décoration : nous vous mettons en relation avec des artisans partenaires de confiance pour valoriser votre bien avant sa mise en location.', icon: 'renovation', href: 'nos-services.html#travaux-renovation', featured: true }
+      { title: 'Vos voyageurs nous appellent, pas vous', desc: 'Nous sommes le point de contact unique de vos voyageurs, 7j/7.', icon: 'phone', href: 'nos-services#communication-voyageurs' },
+      { title: 'Réponse en moins de 30 minutes', desc: 'Réactivité garantie en journée pour toutes les demandes voyageurs.', icon: 'clock', href: 'nos-services#communication-voyageurs' },
+      { title: 'Arrivées et départs simplifiés', desc: 'Accueil fluide, instructions d\'accès et coordination des rotations sans vous déplacer.', icon: 'key', href: 'nos-services#arrivees-departs' },
+      { title: 'Ménage professionnel', desc: 'Nettoyage hôtelier entre chaque séjour, changement et entretien du linge, produits d\'accueil.', icon: 'sparkle', href: 'nos-services#menage-linge' },
+      { title: 'Entretien et maintenance', desc: 'Avant et après chaque séjour : petites réparations, suivi technique et rapport photo.', icon: 'wrench', href: 'nos-services#maintenance' },
+      { title: 'Annonce optimisée', desc: 'Rédaction soignée et diffusion multi-plateformes pour maximiser la visibilité.', icon: 'doc', href: 'nos-services#optimisation-annonces' },
+      { title: 'Photos de qualité', desc: 'Photos lumineuses et soignées, de qualité professionnelle, pour mettre en valeur votre logement.', icon: 'camera', href: 'nos-services#photographie-decoration' },
+      { title: 'Optimisation de la décoration', desc: 'Conseils et aménagements pour rendre votre logement plus attractif.', icon: 'palette', href: 'nos-services#photographie-decoration' },
+      { title: 'Tarification dynamique', desc: 'Prix ajustés chaque nuit par nos algorithmes pour optimiser vos revenus.', icon: 'chart', href: 'nos-services#tarification-dynamique' },
+      { title: "Taux d'occupation maximisé", desc: 'Stratégie de pricing et visibilité pour remplir votre calendrier.', icon: 'calendar', href: 'nos-services#tarification-dynamique' },
+      { title: 'Travaux et rénovation', desc: 'Peinture, sols, plomberie, électricité, cuisine sur mesure, décoration : nous vous mettons en relation avec des artisans partenaires de confiance pour valoriser votre bien avant sa mise en location.', icon: 'renovation', href: 'nos-services#travaux-renovation', featured: true }
     ];
 
     const ICONS = {
@@ -4158,7 +4121,7 @@
     <div class="cookie-inner">
       <p class="cookie-text">
         Ce site utilise des cookies pour mesurer l'audience et améliorer votre expérience.
-        <a href="mentions-legales.html#confidentialite">En savoir plus</a>
+        <a href="mentions-legales#confidentialite">En savoir plus</a>
       </p>
       <div class="cookie-buttons">
         <button class="cookie-btn cookie-btn-refuse" id="cookieRefuse">Refuser</button>

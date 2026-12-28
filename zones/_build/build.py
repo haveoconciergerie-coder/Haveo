@@ -34,6 +34,10 @@ def short(s, n=155):
     return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
 # ---------- blocs communs ----------
+def zr(z):
+    """Lien vers le hub des zones : « ./ » quand on est sur le hub lui-même."""
+    return z or "./"
+
 def head(title, desc, zroot, canonical_path, jsonld=None, extra=""):
     robots = '<meta name="robots" content="noindex, nofollow">\n' if PREVIEW else ""
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>\n' for j in (jsonld or []))
@@ -62,21 +66,21 @@ def head(title, desc, zroot, canonical_path, jsonld=None, extra=""):
 """
 
 def nav(site, zroot):
-    links = [("Simulateur", "index.html#simulateur"), ("Méthode", "index.html#methode"), ("Tarifs", "index.html#tarifs"),
-             ("Services", "nos-services.html"), ("Zones d'intervention", None), ("FAQ", "index.html#faq")]
+    links = [("Simulateur", "#simulateur"), ("Méthode", "#methode"), ("Tarifs", "#tarifs"),
+             ("Services", "nos-services"), ("Zones d'intervention", None), ("FAQ", "#faq")]
     desk = "".join(
-        f'<li><a href="{zroot}index.html" class="active">{n}</a></li>' if h is None else f'<li><a href="{site}{h}">{n}</a></li>' for n, h in links)
+        f'<li><a href="{zr(zroot)}" class="active">{n}</a></li>' if h is None else f'<li><a href="{site}{h}">{n}</a></li>' for n, h in links)
     mob = "".join(
-        f'<a href="{zroot}index.html" style="font-weight:800;">{n}</a>' if h is None else f'<a href="{site}{h}">{n}</a>' for n, h in links)
+        f'<a href="{zr(zroot)}" style="font-weight:800;">{n}</a>' if h is None else f'<a href="{site}{h}">{n}</a>' for n, h in links)
     return f"""<a href="#contenu" class="skip-link">Aller au contenu principal</a>
 <nav class="nav" id="navbar" aria-label="Navigation principale">
   <div class="container nav-inner">
-    <a href="{site}index.html" class="logo">haveo<span>.</span></a>
+    <a href="{site}" class="logo">haveo<span>.</span></a>
     <ul class="nav-links">{desk}</ul>
-    <a href="{site}index.html#simulateur" class="btn btn-coral nav-cta">Estimer mes revenus</a>
+    <a href="{site}#simulateur" class="btn btn-coral nav-cta">Estimer mes revenus</a>
     <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
   </div>
-  <div class="mobile-menu" id="mobileMenu">{mob}<a href="{site}index.html#simulateur" class="btn btn-coral" style="margin-top:12px;">Estimer mes revenus</a></div>
+  <div class="mobile-menu" id="mobileMenu">{mob}<a href="{site}#simulateur" class="btn btn-coral" style="margin-top:12px;">Estimer mes revenus</a></div>
 </nav>
 """
 
@@ -87,7 +91,7 @@ PHOTO_NOTES = {   # images retravaillées numériquement : à signaler comme tel
 }
 
 def footer(site, zroot, note=""):
-    deps = "".join(f'<li><a href="{zroot}{s}/index.html">{e(BY[s]["name"])}</a></li>' for s in ORDER)
+    deps = "".join(f'<li><a href="{zroot}{s}/">{e(BY[s]["name"])}</a></li>' for s in ORDER)
     return f"""<footer class="footer" id="contact">
   <div class="container">
     <div class="footer-grid">
@@ -99,13 +103,13 @@ def footer(site, zroot, note=""):
       <div>
         <h3>Navigation</h3>
         <ul class="footer-links">
-          <li><a href="{zroot}index.html">Zones d'intervention</a></li>
-          <li><a href="{site}index.html#simulateur">Simulateur</a></li>
-          <li><a href="{site}index.html#methode">Méthode</a></li>
-          <li><a href="{site}index.html#tarifs">Tarifs</a></li>
-          <li><a href="{site}nos-services.html">Nos services</a></li>
-          <li><a href="{site}index.html#audit">Nous contacter</a></li>
-          <li><a href="{site}index.html#faq">FAQ</a></li>
+          <li><a href="{zr(zroot)}">Zones d'intervention</a></li>
+          <li><a href="{site}#simulateur">Simulateur</a></li>
+          <li><a href="{site}#methode">Méthode</a></li>
+          <li><a href="{site}#tarifs">Tarifs</a></li>
+          <li><a href="{site}nos-services">Nos services</a></li>
+          <li><a href="{site}#audit">Nous contacter</a></li>
+          <li><a href="{site}#faq">FAQ</a></li>
         </ul>
       </div>
       <div>
@@ -115,16 +119,16 @@ def footer(site, zroot, note=""):
       <div>
         <h3>Nos prestations</h3>
         <ul class="footer-links">
-          <li><a href="{site}nos-services.html#communication-voyageurs">Communication voyageurs</a></li>
-          <li><a href="{site}nos-services.html#menage-linge">Ménage et linge</a></li>
-          <li><a href="{site}nos-services.html#optimisation-annonces">Annonces</a></li>
-          <li><a href="{site}nos-services.html#tarification-dynamique">Tarification dynamique</a></li>
+          <li><a href="{site}nos-services#communication-voyageurs">Communication voyageurs</a></li>
+          <li><a href="{site}nos-services#menage-linge">Ménage et linge</a></li>
+          <li><a href="{site}nos-services#optimisation-annonces">Annonces</a></li>
+          <li><a href="{site}nos-services#tarification-dynamique">Tarification dynamique</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Haveo Conciergerie. Tous droits réservés.</span>
-      <div class="footer-legal"><a href="{site}mentions-legales.html#top">Mentions légales</a><a href="{site}mentions-legales.html#confidentialite">Politique de confidentialité</a><a href="#" id="manageCookies">Gérer les cookies</a></div>
+      <div class="footer-legal"><a href="{site}mentions-legales#top">Mentions légales</a><a href="{site}mentions-legales#confidentialite">Politique de confidentialité</a><a href="#" id="manageCookies">Gérer les cookies</a></div>
     </div>
     {f'<p class="photo-note">{e(note)}</p>' if note else ''}
   </div>
@@ -132,7 +136,7 @@ def footer(site, zroot, note=""):
 {'<div class="wip">Version de travail · non publiée</div>' if PREVIEW else ''}
 <div class="cookie-banner" id="cookieBanner">
   <div class="cookie-inner">
-    <p class="cookie-text">Ce site utilise des cookies pour mesurer l'audience et améliorer votre expérience. <a href="{site}mentions-legales.html#confidentialite">En savoir plus</a></p>
+    <p class="cookie-text">Ce site utilise des cookies pour mesurer l'audience et améliorer votre expérience. <a href="{site}mentions-legales#confidentialite">En savoir plus</a></p>
     <div class="cookie-buttons"><button class="cookie-btn cookie-btn-refuse" id="cookieRefuse">Refuser</button><button class="cookie-btn cookie-btn-accept" id="cookieAccept">Accepter</button></div>
   </div>
 </div>
@@ -143,8 +147,8 @@ def footer(site, zroot, note=""):
 """
 
 def btns(site, cls_primary="btn btn-coral", cls_second="btn btn-outline-green"):
-    return (f'<a href="{site}index.html#simulateur" class="{cls_primary}">Simuler mes revenus</a>'
-            f'<a href="{site}index.html#audit" class="{cls_second}">Premier échange</a>')
+    return (f'<a href="{site}#simulateur" class="{cls_primary}">Simuler mes revenus</a>'
+            f'<a href="{site}#audit" class="{cls_second}">Premier échange</a>')
 
 def crumbs(items):
     lis = ""
@@ -354,7 +358,7 @@ def market_html():
             + f'<p class="faq-src">Sources : {src_links(f["src"])}.</p></div>')
 
 def more_zones(d, zroot, city_items, city_title, current=None):
-    others = "".join(f'<li><a href="{zroot}{o}/index.html">{e(BY[o]["name"])}</a></li>' for o in ORDER if o != d["slug"])
+    others = "".join(f'<li><a href="{zroot}{o}/">{e(BY[o]["name"])}</a></li>' for o in ORDER if o != d["slug"])
     return (f'<div class="more-zones"><h3>{city_title}</h3><ul class="chips">{city_items}</ul>'
             f'<h3>Autres zones d\'intervention</h3><ul class="chips">{others}</ul></div>')
 
@@ -392,10 +396,10 @@ def build_hub():
         d = BY[s]
         names = [c["short"] for c in d["cities"]]
         cap = ", ".join(names[:3]) + ("…" if len(names) > 3 else "")
-        slides.append(dict(name=d["name"], caption=cap, href=f'{s}/index.html', card=f'img/deps/{s}-card.webp?v=5', alt=ALT[s]))
+        slides.append(dict(name=d["name"], caption=cap, href=f'{s}/', card=f'img/deps/{s}-card.webp?v=5', alt=ALT[s]))
     fallback = "".join(f'<a href="{x["href"]}"><img src="{x["card"]}" alt="{e(x["alt"])}" loading="lazy" width="800" height="1000"><span>{e(x["name"])}</span></a>' for x in slides)
     grid = "".join(
-        f'<li><a href="{s}/index.html"><span class="dep-name">{e(BY[s]["name"])}</span>'
+        f'<li><a href="{s}/"><span class="dep-name">{e(BY[s]["name"])}</span>'
         f'<span class="dep-cities">{e(", ".join(c["short"] for c in BY[s]["cities"][:4]))}…</span></a></li>' for s in ORDER)
     title = "Zones d'intervention en Île-de-France | Haveo"
     desc = "Haveo intervient à Paris et dans toute l'Île-de-France. Choisissez votre ville et estimez vos revenus en location courte durée."
@@ -434,7 +438,7 @@ def build_hub():
     <h2>Toutes les zones</h2>
     <p class="section-intro">Choisissez votre zone pour voir les villes et quartiers où Haveo vous accompagne.</p>
     <ul class="dep-grid">{grid}</ul>
-    <div class="hub-note"><span>Votre commune n'est pas dans la liste ?</span><a class="btn btn-outline-white" href="../index.html#audit">Parlons-en</a></div>
+    <div class="hub-note"><span>Votre commune n'est pas dans la liste ?</span><a class="btn btn-outline-white" href="../#audit">Parlons-en</a></div>
   </div>
 </section>
 </main>
@@ -456,7 +460,7 @@ def build_dep(d):
                f'<div class="ph"><span class="ph-tag">Image à ajouter</span><span class="ph-name">{e(c["name"])}</span>'
                f'<span class="ph-file">zones/img/villes/{s}-{c["slug"]}.webp</span></div>')
         side = "cr--text-left" if i % 2 == 0 else "cr--text-right"   # 1re ville : texte à gauche, image à droite
-        href = f'{c["slug"]}.html'
+        href = f'{c["slug"]}'
         rows += f"""<article class="cr {side} reveal">
   <a class="cr-visual" href="{href}" aria-label="Découvrir {e(c['name'])}">{vis}</a>
   <div class="cr-text">
@@ -480,7 +484,7 @@ def build_dep(d):
 {hero(eyebrow, d['name'], f"../img/deps/{s}.webp?v=4", ALT[s])}
 <main id="contenu" class="zh-panel">
   <div class="zh-grip" aria-hidden="true"></div>
-  <div class="container">{crumbs([("Accueil", site + "index.html"), ("Zones d'intervention", zroot + "index.html"), (d['name'], None)])}</div>
+  <div class="container">{crumbs([("Accueil", site), ("Zones d'intervention", zr(zroot)), (d['name'], None)])}</div>
   <section class="z-intro container">
     <h2 class="reveal">{e(d['tag'])}</h2>
     <p class="section-intro reveal">{e(d['intro'])}</p>
@@ -505,7 +509,7 @@ def build_dep(d):
       <h2>Votre logement est {e(loc(d))} ? Parlons-en.</h2>
       <p>Estimez vos revenus avec le simulateur, puis échangeons sur votre logement, sans engagement.</p>
       <div class="z-cta">{btns(site, "btn btn-coral", "btn btn-outline-white")}</div>
-      {more_zones(d, zroot, "".join(f'<li><a href="{c["slug"]}.html">{e(c["short"])}</a></li>' for c in cities), e(d["cities_title"]))}
+      {more_zones(d, zroot, "".join(f'<li><a href="{c["slug"]}">{e(c["short"])}</a></li>' for c in cities), e(d["cities_title"]))}
     </div>
   </section>
 {footer(site, zroot)}"""
@@ -520,24 +524,24 @@ def build_city(d, i):
     at, of = at_of(d, c)
     img = city_img(d, c)
     spots = "".join(f"<li>{e(p)}</li>" for p in c["spots"])
-    sibs = "".join(f'<li><a href="{x["slug"]}.html">{e(x["short"])}</a></li>' for j, x in enumerate(d["cities"]) if j != i)
-    others = "".join(f'<li><a href="{zroot}{o}/index.html">{e(BY[o]["name"])}</a></li>' for o in ORDER if o != s)
+    sibs = "".join(f'<li><a href="{x["slug"]}">{e(x["short"])}</a></li>' for j, x in enumerate(d["cities"]) if j != i)
+    others = "".join(f'<li><a href="{zroot}{o}/">{e(BY[o]["name"])}</a></li>' for o in ORDER if o != s)
     faq_items = city_faq(d, c)
     title = TITRE_VILLE.get(c["slug"]) or f"Conciergerie Airbnb à {c['name']} | Haveo"
     desc = city_desc(d, c)
     svc_name = title.replace(" | Haveo", "")
-    items = [("Accueil", ""), ("Zones d'intervention", "zones/"), (d["name"], f"zones/{s}/"), (c["name"], f"zones/{s}/{c['slug']}.html")]
+    items = [("Accueil", ""), ("Zones d'intervention", "zones/"), (d["name"], f"zones/{s}/"), (c["name"], f"zones/{s}/{c['slug']}")]
     ld = [breadcrumb_ld(items), faq_ld(faq_items),
           {"@context": "https://schema.org", "@type": "Service", "name": svc_name,
            "provider": {"@type": "Organization", "name": "Haveo Conciergerie", "url": SITE_URL},
            "areaServed": {"@type": "Place", "name": c["name"]}, "description": desc}]
     sib_title = "Autres quartiers où Haveo intervient" if paris else f"Haveo intervient aussi {('à' if paris else 'à')} proximité"
-    page = head(title, desc, zroot, f"zones/{s}/{c['slug']}.html", ld) + f"""<body>
+    page = head(title, desc, zroot, f"zones/{s}/{c['slug']}", ld) + f"""<body>
 {nav(site, zroot)}
 {hero(d['name'], c['name'], f"../{img}" if img else None, c['name'])}
 <main id="contenu" class="zh-panel">
   <div class="zh-grip" aria-hidden="true"></div>
-  <div class="container">{crumbs([("Accueil", site + "index.html"), ("Zones d'intervention", zroot + "index.html"), (d['name'], "index.html"), (c['name'], None)])}</div>
+  <div class="container">{crumbs([("Accueil", site), ("Zones d'intervention", zr(zroot)), (d['name'], "./"), (c['name'], None)])}</div>
   <section class="z-intro container">
     <h2 class="reveal">{e(c['tag'])}</h2>
     <p class="section-intro reveal">{e(c['intro'])}</p>
@@ -574,7 +578,7 @@ def build_city(d, i):
       <div class="z-cta">{btns(site, "btn btn-coral", "btn btn-outline-white")}</div>
       <div class="more-zones">
         <h3>{sib_title}</h3>
-        <ul class="chips">{sibs}<li><a href="index.html">{'Tous les quartiers d\'intervention' if paris else 'Toutes les villes de la zone'}</a></li></ul>
+        <ul class="chips">{sibs}<li><a href="./">{'Tous les quartiers d\'intervention' if paris else 'Toutes les villes de la zone'}</a></li></ul>
         <h3>Autres zones d'intervention</h3>
         <ul class="chips">{others}</ul>
       </div>
