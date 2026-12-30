@@ -1306,6 +1306,22 @@
       height: 4px;
       background: linear-gradient(90deg, var(--coral), var(--gold));
     }
+    .pricing-card::before { z-index: 1; }
+    .pricing-photo {
+      display: block;
+      margin: -48px -40px 32px;
+      height: 200px;
+    }
+    .pricing-photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 45%;
+    }
+    @media (max-width: 639px) {
+      .pricing-photo { height: 160px; }
+    }
     .pricing-badge {
       display: inline-flex;
       align-items: center;
@@ -2435,6 +2451,10 @@
       <h2 class="reveal">Un tarif simple et transparent</h2>
 
       <div class="pricing-card reveal">
+        <picture class="pricing-photo">
+          <source srcset="images/tarif-ecriture.webp" type="image/webp">
+          <img src="images/tarif-ecriture.jpg" alt="" width="1040" height="693" loading="lazy" decoding="async">
+        </picture>
         <div class="pricing-badge">1er mois d'honoraires offert*</div>
         <div class="pricing-price"><span>20 %</span> des revenus locatifs</div>
         <p class="pricing-subtitle">TVA non applicable</p>
