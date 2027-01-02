@@ -3002,7 +3002,8 @@
        CONFIGURATION (modifier ici)
        ============================================ */
 
-    const FORM_ENDPOINT = 'https://formsubmit.co/ajax/haveo.conciergerie+site@gmail.com';
+    const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
+    const FORM_ACCESS_KEY = '11f799ec-c6a0-48ea-8c10-03451d78809b'; /* clé publique Web3Forms */
 
     const CITIES = [
       'Paris',
@@ -3860,14 +3861,19 @@
 
     async function submitForm(data, type, formEl) {
       if (formEl && formEl.querySelector('[name="_honey"]') && formEl.querySelector('[name="_honey"]').value) return;
+      const fields = {};
+      Object.entries(data).forEach(([key, value]) => {
+        fields[key] = Array.isArray(value) ? value.join(', ') : value;
+      });
       try {
         await fetch(FORM_ENDPOINT, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify({
-            ...data,
-            _subject: type === 'audit' ? 'Nouvelle demande de contact – Haveo' : 'Nouvelle estimation – Haveo',
-            _template: 'table'
+            access_key: FORM_ACCESS_KEY,
+            subject: type === 'audit' ? 'Nouvelle demande de contact – Haveo' : 'Nouvelle estimation – Haveo',
+            from_name: 'Site Haveo',
+            ...fields
           })
         });
       } catch (e) {

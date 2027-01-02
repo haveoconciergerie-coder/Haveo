@@ -9,10 +9,11 @@ A faire une fois le site en ligne sur un hebergeur (GitHub Pages, Netlify, etc.)
 - Remplacer l'URL par la vraie URL du site (ex: https://haveo-conciergerie.fr)
 - L'ID de mesure est deja dans le code : G-SELVF2RX1X
 
-## 2. FormSubmit — Confirmer l'email
-- La premiere fois qu'un visiteur soumettra un formulaire (simulateur ou audit), FormSubmit enverra un email de confirmation a haveo.conciergerie@gmail.com
-- Ouvrir cet email et cliquer sur le lien de verification
-- Apres ca, toutes les soumissions arriveront automatiquement par email
+## 2. Web3Forms — formulaires
+- Les deux formulaires (simulateur et contact) envoient a Web3Forms, qui transmet a haveo.conciergerie@gmail.com
+- La cle d'acces (publique) est dans index.html : FORM_ACCESS_KEY
+- Tableau de bord : https://app.web3forms.com
+- Apres toute modification, envoyer un test depuis le site en ligne (pas depuis un apercu)
 
 ## 3. HTTPS
 - GitHub Pages active HTTPS automatiquement
